@@ -1,3 +1,23 @@
 # Once theinstantleader.com and www.theinstantleader.com are both
 # attached in Cloudflare Pages, send www visitors to the apex:
 https://www.theinstantleader.com/* https://theinstantleader.com/:splat 301
+
+# Former Framer path for Coach in Your Pocket
+/cfc-managers /coach-in-your-pocket 301
+/cfc-managers/ /coach-in-your-pocket 301
+
+# Old Framer contact page
+/contact-us https://book.andylee.me/lite/free-20-minute-call 301
+/contact-us/ https://book.andylee.me/lite/free-20-minute-call 301
+
+# Temporary targets. /membership is already a 404 on the live Framer
+# site (the membership sales page is /join-membership-community).
+# /course is a leftover template, not a current Instant Leader course.
+# /books is the Lead Now landing page. The flipbook lives at /book/,
+# which is a different page, so this goes to the homepage.
+/membership / 301
+/membership/ / 301
+/course / 301
+/course/ / 301
+/books / 301
+/books/ / 301
