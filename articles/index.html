@@ -57,11 +57,49 @@
   var list = document.getElementById("theme-list");
   var empty = document.getElementById("no-matches");
   var search = document.getElementById("article-search");
+  var icons = {
+    communicating: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 6.5h10.5a2 2 0 0 1 2 2V14a2 2 0 0 1-2 2H9l-3.5 2.5V16H5a2 2 0 0 1-2-2V8.5a2 2 0 0 1 2-2z"/><path d="M14 9.5h5a2 2 0 0 1 2 2V16a2 2 0 0 1-2 2h-.5v2.2L16 18h-2"/></svg>',
+    confidence: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="3.2"/><path d="M6.5 19.5c.8-3 2.9-4.5 5.5-4.5s4.7 1.5 5.5 4.5"/><path d="M12 3.2v1.3M5.8 6.2l.9.9M18.2 6.2l-.9.9"/></svg>',
+    "emotional-intelligence": '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 19s-6.2-3.7-6.2-8.1A3.4 3.4 0 0 1 12 8.2a3.4 3.4 0 0 1 6.2 2.7C18.2 15.3 12 19 12 19z"/></svg>',
+    "without-authority": '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="2.4"/><circle cx="16" cy="9" r="2.1"/><path d="M3.8 18.5c.6-2.6 2.3-3.9 4.2-3.9s3.6 1.3 4.2 3.9M13 18.2c.4-1.8 1.6-2.8 3-2.8 1.5 0 2.7 1 3.2 2.8"/></svg>',
+    wherever: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s6-5.1 6-9.2A6 6 0 0 0 6 11.8C6 15.9 12 21 12 21z"/><circle cx="12" cy="11.6" r="2"/></svg>'
+  };
+  var bands = {
+    communicating: {
+      src: "/assets/andy-coaching.jpg",
+      width: 1600,
+      height: 1067,
+      alt: "Andy Lee in conversation, listening with a notebook",
+      position: "center 42%"
+    },
+    confidence: {
+      src: "/assets/andy-family-yellow.jpg",
+      width: 1600,
+      height: 1200,
+      alt: "Andy Lee with his wife and son",
+      position: "center 28%"
+    },
+    "emotional-intelligence": {
+      src: "/assets/andy-conversation.png",
+      width: 1248,
+      height: 832,
+      alt: "Andy Lee talking with someone on a sofa",
+      position: "center 36%"
+    }
+  };
+
+  function icon(id) {
+    var span = document.createElement("span");
+    span.className = "theme-icon";
+    span.innerHTML = icons[id] || "";
+    return span;
+  }
 
   ARTICLE_THEMES.forEach(function (theme) {
     var link = document.createElement("a");
     link.href = "#theme-" + theme.id;
-    link.textContent = theme.label;
+    link.appendChild(icon(theme.id));
+    link.appendChild(document.createTextNode(theme.label));
     jump.appendChild(link);
 
     var section = document.createElement("section");
@@ -71,7 +109,8 @@
 
     var heading = document.createElement("h2");
     heading.id = "label-" + theme.id;
-    heading.textContent = theme.label;
+    heading.appendChild(icon(theme.id));
+    heading.appendChild(document.createTextNode(theme.label));
     section.appendChild(heading);
 
     var grid = document.createElement("div");
@@ -100,6 +139,21 @@
       grid.appendChild(card);
     });
     section.appendChild(grid);
+    if (bands[theme.id]) {
+      var photo = bands[theme.id];
+      var figure = document.createElement("figure");
+      figure.className = "band";
+      var image = document.createElement("img");
+      image.src = photo.src;
+      image.width = photo.width;
+      image.height = photo.height;
+      image.alt = photo.alt;
+      image.loading = "lazy";
+      image.decoding = "async";
+      image.style.objectPosition = photo.position;
+      figure.appendChild(image);
+      section.appendChild(figure);
+    }
     list.appendChild(section);
   });
 

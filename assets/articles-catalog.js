@@ -24,22 +24,16 @@ const ARTICLE_THEMES = [
         excerpt: "Have you ever walked away from a high-stakes conversation feeling like you were speaking entirely different languages?"
       },
       {
-        slug: "the-one-question-that-resolves-conflict-before-it-begins",
-        title: "The One Question That Resolves Conflict Before It Begins",
-        date: "29 Apr 2025",
-        excerpt: "Ever faced a conflict where it felt like you and the other person were speaking different languages?"
-      }
-    ]
-  },
-  {
-    id: "feedback",
-    label: "Giving and receiving feedback",
-    articles: [
-      {
         slug: "the-power-of-feedback",
         title: "The Power of Feedback",
         date: "12 Aug 2025",
         excerpt: "Leadership, at its core, is about impact."
+      },
+      {
+        slug: "the-one-question-that-resolves-conflict-before-it-begins",
+        title: "The One Question That Resolves Conflict Before It Begins",
+        date: "29 Apr 2025",
+        excerpt: "Ever faced a conflict where it felt like you and the other person were speaking different languages?"
       }
     ]
   },
