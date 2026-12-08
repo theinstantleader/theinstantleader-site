@@ -61,7 +61,7 @@ main { padding:48px 0 72px; }
 .theme-icon svg { width:22px; height:22px; fill:none; stroke:#FBB016; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round; }
 .themes a:hover .theme-icon svg, .themes a:focus-visible .theme-icon svg { stroke:var(--black); }
 .theme h2 { display:flex; align-items:center; gap:10px; }
-.band { margin:4px 0 40px; border-radius:12px; background:var(--soft); padding:16px 16px 0; text-align:center; line-height:0; }
+.band { margin:4px 0 40px; border-radius:12px; background:#FFFFFF; padding:16px 16px 0; text-align:center; line-height:0; }
 .band img { display:inline-block; width:auto; max-width:100%; height:auto; max-height:320px; object-fit:contain; vertical-align:bottom; }
 .finder { margin:0 0 36px; max-width:440px; }
 .finder label { display:block; font-size:14px; font-weight:700; margin-bottom:6px; }
