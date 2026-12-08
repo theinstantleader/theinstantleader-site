@@ -10,11 +10,10 @@ https://www.theinstantleader.com/* https://theinstantleader.com/:splat 301
 /contact-us https://book.andylee.me/lite/free-20-minute-call 301
 /contact-us/ https://book.andylee.me/lite/free-20-minute-call 301
 
-# Temporary targets. /membership is already a 404 on the live Framer
-# site (the membership sales page is /join-membership-community).
-# /course is a leftover template, not a current Instant Leader course.
-# /books is the Lead Now landing page. The flipbook lives at /book/,
-# which is a different page, so this goes to the homepage.
+# Old Framer paths that are not current offers. All of these go home.
+# /membership was already a 404 on the live site.
+# /course is a leftover template. /books is the Lead Now landing page.
+# The flipbook stays at /book/.
 /membership / 301
 /membership/ / 301
 /course / 301
@@ -25,3 +24,21 @@ https://www.theinstantleader.com/* https://theinstantleader.com/:splat 301
 # Old Framer vision page. The homepage letter covers it.
 /the-vision / 301
 /the-vision/ / 301
+
+# Retired offers. The pages stay in git history. Visitors go to the homepage.
+/join-membership-community / 301
+/join-membership-community/ / 301
+/salespage / 301
+/salespage/ / 301
+/join-mentorship / 301
+/join-mentorship/ / 301
+/workshop-template / 301
+/workshop-template/ / 301
+/how-to-handle-difficult-conversations-at-work / 301
+/how-to-handle-difficult-conversations-at-work/ / 301
+/how-to-prioritise-when-everyone-wants-everything / 301
+/how-to-prioritise-when-everyone-wants-everything/ / 301
+/script-vault-self-leadership / 301
+/script-vault-self-leadership/ / 301
+/thank-you / 301
+/thank-you/ / 301
