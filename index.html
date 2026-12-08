@@ -71,9 +71,9 @@
 
   .book { background:var(--soft); }
   #free-book { scroll-margin-top:12px; }
-  .book-layout { display:grid; grid-template-columns:minmax(200px,280px) minmax(0,1fr); grid-template-areas:"cover intro" "cover offer"; column-gap:64px; row-gap:22px; align-items:start; }
+  .book-layout { display:grid; grid-template-columns:minmax(280px,1.05fr) minmax(0,1fr); grid-template-areas:"cover intro" "cover offer"; column-gap:40px; row-gap:22px; align-items:start; }
   .book-cover { grid-area:cover; margin:0; }
-  .book-cover img { width:100%; height:auto; border-radius:2px; box-shadow:0 18px 44px rgba(17,17,17,.16); }
+  .book-cover img { width:100%; height:auto; }
   .book-intro { grid-area:intro; }
   .book-offer { grid-area:offer; }
   .book-intro p { font-size:18px; color:#333; max-width:62ch; }
@@ -171,7 +171,7 @@
     .lead { font-size:17px; }
     .cards { margin-top:28px; }
     .book-layout { grid-template-columns:1fr; grid-template-areas:"intro" "cover" "offer"; row-gap:28px; }
-    .book-cover { max-width:220px; margin-inline:auto; }
+    .book-cover { max-width:100%; margin-inline:auto; }
     .faq { margin-top:20px; }
     .faq summary { font-size:17px; padding:16px 0; }
     .close { padding:64px 0; }
@@ -277,7 +277,7 @@
   <div class="wrap">
     <div class="book-layout">
       <figure class="book-cover">
-        <img src="/assets/book-cover.jpg" width="1000" height="1416" alt="Book cover: Congratulations! You've Just Become a Manager, Now What? by Andy Lee" decoding="async">
+        <img src="/assets/book-spread.webp" width="1200" height="900" alt="Book spread: Congratulations! You've Just Become a Manager, Now What? by Andy Lee, open to the contents and the Influence Pyramid" decoding="async">
       </figure>
       <div class="book-intro">
         <h2>Stepping up to lead people? Start with the book.</h2>
