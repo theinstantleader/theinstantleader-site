@@ -21,3 +21,7 @@ https://www.theinstantleader.com/* https://theinstantleader.com/:splat 301
 /course/ / 301
 /books / 301
 /books/ / 301
+
+# Old Framer vision page. The homepage letter covers it.
+/the-vision / 301
+/the-vision/ / 301
