@@ -66,22 +66,25 @@
   };
   var bands = {
     communicating: {
-      src: "/assets/cartoons/andy-presenting.webp",
-      width: 399,
-      height: 760,
-      alt: "Cartoon of Andy Lee gesturing as he speaks"
+      src: "/assets/cartoons/andy-cartoon-work.webp",
+      fallback: "/assets/cartoons/andy-cartoon-work.jpg",
+      width: 720,
+      height: 1280,
+      alt: "Illustration of Andy dressed for work"
     },
     confidence: {
-      src: "/assets/cartoons/andy-thinking.webp",
-      width: 256,
-      height: 760,
-      alt: "Cartoon of Andy Lee thinking, hand on chin"
+      src: "/assets/cartoons/andy-cartoon-home.webp",
+      fallback: "/assets/cartoons/andy-cartoon-home.jpg",
+      width: 720,
+      height: 1280,
+      alt: "Illustration of Andy at home with a cup of tea"
     },
     "emotional-intelligence": {
-      src: "/assets/cartoons/andy-phone.webp",
-      width: 363,
-      height: 760,
-      alt: "Cartoon of Andy Lee holding up his phone, ready for a call"
+      src: "/assets/cartoons/andy-cartoon-casual.webp",
+      fallback: "/assets/cartoons/andy-cartoon-casual.jpg",
+      width: 720,
+      height: 1280,
+      alt: "Illustration of Andy in a bomber jacket, holding a coffee"
     }
   };
 
@@ -140,15 +143,21 @@
       var photo = bands[theme.id];
       var figure = document.createElement("figure");
       figure.className = "band";
+      var picture = document.createElement("picture");
+      var source = document.createElement("source");
+      source.srcset = photo.src;
+      source.type = "image/webp";
       var image = document.createElement("img");
-      image.src = photo.src;
+      image.src = photo.fallback;
       image.width = photo.width;
       image.height = photo.height;
       image.alt = photo.alt;
       image.style.aspectRatio = photo.width + " / " + photo.height;
       image.loading = "lazy";
       image.decoding = "async";
-      figure.appendChild(image);
+      picture.appendChild(source);
+      picture.appendChild(image);
+      figure.appendChild(picture);
       section.appendChild(figure);
     }
     list.appendChild(section);
