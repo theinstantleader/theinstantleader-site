@@ -66,25 +66,22 @@
   };
   var bands = {
     communicating: {
-      src: "/assets/andy-coaching.jpg",
-      width: 1600,
-      height: 1067,
-      alt: "Andy Lee in conversation, listening with a notebook",
-      position: "center 42%"
+      src: "/assets/cartoons/andy-presenting.webp",
+      width: 399,
+      height: 760,
+      alt: "Cartoon of Andy Lee gesturing as he speaks"
     },
     confidence: {
-      src: "/assets/andy-family-yellow.jpg",
-      width: 1600,
-      height: 1200,
-      alt: "Andy Lee with his wife and son",
-      position: "center 28%"
+      src: "/assets/cartoons/andy-thinking.webp",
+      width: 256,
+      height: 760,
+      alt: "Cartoon of Andy Lee thinking, hand on chin"
     },
     "emotional-intelligence": {
-      src: "/assets/andy-conversation.png",
-      width: 1248,
-      height: 832,
-      alt: "Andy Lee talking with someone on a sofa",
-      position: "center 36%"
+      src: "/assets/cartoons/andy-phone.webp",
+      width: 363,
+      height: 760,
+      alt: "Cartoon of Andy Lee holding up his phone, ready for a call"
     }
   };
 
@@ -150,7 +147,6 @@
       image.alt = photo.alt;
       image.loading = "lazy";
       image.decoding = "async";
-      image.style.objectPosition = photo.position;
       figure.appendChild(image);
       section.appendChild(figure);
     }
