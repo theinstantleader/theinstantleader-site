@@ -14,8 +14,8 @@
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/inter-latin-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-latin-800.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/fonts/inter.css">
-<link rel="stylesheet" href="/assets/pages.css">
+<link rel="stylesheet" href="/assets/fonts/inter.css?v=4e4dacfe678d">
+<link rel="stylesheet" href="/assets/pages.css?v=bb6ee253c539">
 </head>
 <body>
 <header>
@@ -52,8 +52,8 @@
     <div>&copy; 2026 The Instant Leader, a trading name of Righteous Business Ltd.</div>
   </div>
 </footer>
-<script src="/assets/articles-catalog.js"></script>
-<script src="/assets/article-icons.js"></script>
+<script src="/assets/articles-catalog.js?v=8223c8cb8dcc"></script>
+<script src="/assets/article-icons.js?v=a1f8a3f1c5d5"></script>
 <script>
 (function () {
   var jump = document.getElementById("theme-jump");
@@ -85,6 +85,18 @@
     "emotional-intelligence": {
       stem: "andy-casual",
       alt: "Cartoon of Andy Lee at a cafe"
+    },
+    feedback: {
+      stem: "andy-feedback",
+      alt: "Cartoon of Andy Lee giving feedback"
+    },
+    "without-authority": {
+      stem: "andy-influence",
+      alt: "Cartoon of Andy Lee at a whiteboard"
+    },
+    wherever: {
+      stem: "andy-everyday",
+      alt: "Cartoon of Andy Lee in everyday clothes"
     }
   };
 
@@ -166,8 +178,8 @@
       var image = document.createElement("img");
       image.src = "/assets/cartoons/circles/" + photo.stem + "-160.jpg";
       image.srcset = circleSet(photo.stem, "jpg");
-      image.width = 80;
-      image.height = 80;
+      image.width = 96;
+      image.height = 96;
       image.alt = "";
       image.loading = "lazy";
       image.decoding = "async";
@@ -175,11 +187,6 @@
       picture.appendChild(image);
       figure.appendChild(picture);
       mark.appendChild(figure);
-    } else {
-      var fallback = document.createElement("span");
-      fallback.className = "theme-icon-circle";
-      fallback.appendChild(icon(theme.id));
-      mark.appendChild(fallback);
     }
     head.appendChild(mark);
     head.appendChild(heading);
