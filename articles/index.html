@@ -113,11 +113,12 @@
 
     var heading = document.createElement("h2");
     heading.id = "label-" + theme.id;
-    heading.appendChild(icon(theme.id));
     heading.appendChild(document.createTextNode(theme.label));
     var head = document.createElement("div");
     head.className = "theme-head";
-    head.appendChild(heading);
+    var mark = document.createElement("span");
+    mark.className = "theme-mark";
+    mark.setAttribute("aria-hidden", "true");
 
     var grid = document.createElement("div");
     grid.className = "directory-cards";
@@ -160,8 +161,8 @@
     });
     if (bands[theme.id]) {
       var photo = bands[theme.id];
-      var figure = document.createElement("figure");
-      figure.className = "band";
+      var figure = document.createElement("span");
+      figure.className = "theme-avatar";
       var picture = document.createElement("picture");
       var source = document.createElement("source");
       source.srcset = photo.src;
@@ -170,15 +171,21 @@
       image.src = photo.fallback;
       image.width = photo.width;
       image.height = photo.height;
-      image.alt = photo.alt;
-      image.style.aspectRatio = photo.width + " / " + photo.height;
+      image.alt = "";
       image.loading = "lazy";
       image.decoding = "async";
       picture.appendChild(source);
       picture.appendChild(image);
       figure.appendChild(picture);
-      head.appendChild(figure);
+      mark.appendChild(figure);
+    } else {
+      var fallback = document.createElement("span");
+      fallback.className = "theme-icon-circle";
+      fallback.appendChild(icon(theme.id));
+      mark.appendChild(fallback);
     }
+    head.appendChild(mark);
+    head.appendChild(heading);
     section.appendChild(head);
     section.appendChild(grid);
     list.appendChild(section);
