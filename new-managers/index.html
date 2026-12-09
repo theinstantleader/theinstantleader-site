@@ -3,23 +3,30 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>New Managers Circle | The Instant Leader</title>
-<meta name="description" content="The New Managers Circle is a membership community for new managers in their first 6-12 months. Get a proven system, live coaching and a community that gets it. Book a free 20-minute call.">
+<title>New Managers Circle | Support for New Managers, UK</title>
+<meta name="description" content="A membership for new managers in their first 6 to 12 months, with live coaching and people who get it. Book a free 20-minute call to see if it fits.">
 <meta name="theme-color" content="#111111">
 <link rel="canonical" href="https://theinstantleader.com/new-managers">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://theinstantleader.com/new-managers">
-<meta property="og:title" content="New Managers Circle | The Instant Leader">
-<meta property="og:description" content="A membership community for new managers in their first 6-12 months. Proven frameworks, live coaching and a community that gets it.">
-<meta property="og:image" content="https://theinstantleader.com/assets/new-managers/og-image.png">
+<meta property="og:title" content="New Managers Circle | Support for New Managers, UK">
+<meta property="og:description" content="A membership for new managers in their first 6 to 12 months, with live coaching and people who get it. Book a free 20-minute call to see if it fits.">
+<meta property="og:image" content="https://theinstantleader.com/assets/og/new-managers.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="New Managers Circle. Support for new managers.">
 <meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="New Managers Circle | The Instant Leader">
-<meta name="twitter:description" content="A membership community for new managers in their first 6-12 months. Proven frameworks, live coaching and a community that gets it.">
+<meta name="twitter:title" content="New Managers Circle | Support for New Managers, UK">
+<meta name="twitter:description" content="A membership for new managers in their first 6 to 12 months, with live coaching and people who get it. Book a free 20-minute call to see if it fits.">
+<meta name="twitter:image" content="https://theinstantleader.com/assets/og/new-managers.jpg">
+<meta name="twitter:image:alt" content="New Managers Circle. Support for new managers.">
 <link rel="icon" href="/assets/favicon.png" type="image/png" sizes="32x32">
 <link rel="icon" href="/assets/favicons/favicon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/inter-latin-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-latin-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/fonts/inter.css">
 <style>
   :root {
     --gold:#FBB016;
@@ -36,8 +43,10 @@
   }
   * { box-sizing:border-box; margin:0; padding:0; }
   html { scroll-behavior:smooth; }
-  body { font-family:'Inter', Arial, system-ui, sans-serif; color:var(--ink); background:#fff; line-height:1.6; font-size:17px; -webkit-font-smoothing:antialiased; }
-  img { max-width:100%; display:block; }
+  body { font-family: Inter, "Inter Fallback", Arial, system-ui, sans-serif; color:var(--ink); background:#fff; line-height:1.6; font-size:17px; -webkit-font-smoothing:antialiased; }
+  img { max-width:100%; height:auto; display:block; }
+  picture { display:block; max-width:100%; }
+  .photo picture, .portrait picture { width:100%; height:100%; }
   .wrap { max-width:1120px; margin:0 auto; padding:0 40px; }
   a { color:inherit; }
   .gold { color:#C47E00; }
@@ -52,7 +61,7 @@
   header { background:var(--black); color:#fff; }
   header .wrap { display:flex; align-items:center; justify-content:space-between; gap:24px; min-height:76px; }
   .logo { display:flex; align-items:center; text-decoration:none; flex:none; }
-  .logo img { height:28px; width:auto; }
+  .logo img { height:28px; width:224px; aspect-ratio:575 / 72; }
   nav { display:flex; gap:28px; align-items:center; font-size:15px; font-weight:500; }
   nav a.navlink { color:#fff; text-decoration:none; opacity:.9; }
   nav a.navlink:hover { color:var(--gold); }
@@ -194,7 +203,7 @@
     .wrap { padding:0 22px; }
     header .wrap { min-height:64px; gap:10px; }
     nav a.navlink { display:none; }
-    .logo img { height:22px; }
+    .logo img { height:22px; width:176px; }
     header .btn-sm { padding:9px 11px; font-size:12.5px; white-space:nowrap; }
     .hero { padding:56px 0 64px; }
     .hero .wrap, .about .wrap { grid-template-columns:1fr; gap:32px; }
@@ -218,13 +227,187 @@
     footer .wrap { flex-direction:column; align-items:flex-start; }
   }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://theinstantleader.com/#organization",
+      "name": "The Instant Leader",
+      "url": "https://theinstantleader.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://theinstantleader.com/assets/til-logo.png",
+        "width": 575,
+        "height": 72
+      },
+      "email": "andy@theinstantleader.com",
+      "founder": {
+        "@id": "https://theinstantleader.com/#andy-lee"
+      },
+      "sameAs": [
+        "https://open.spotify.com/show/2gZTAm0nn2XphJ9BcsnVK3",
+        "https://podcasts.apple.com/us/podcast/the-instant-leader/id1854213247",
+        "https://theinstantleader.substack.com"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://theinstantleader.com/#andy-lee",
+      "name": "Andy Lee",
+      "jobTitle": [
+        "Founder",
+        "Business and leadership coach",
+        "Author",
+        "Podcast host"
+      ],
+      "url": "https://theinstantleader.com/",
+      "image": "https://theinstantleader.com/assets/portraits/andy-beige-blazer.jpg",
+      "email": "andy@theinstantleader.com",
+      "worksFor": {
+        "@id": "https://theinstantleader.com/#organization"
+      },
+      "sameAs": [
+        "https://open.spotify.com/show/2gZTAm0nn2XphJ9BcsnVK3",
+        "https://podcasts.apple.com/us/podcast/the-instant-leader/id1854213247",
+        "https://theinstantleader.substack.com"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://theinstantleader.com/#website",
+      "name": "The Instant Leader",
+      "url": "https://theinstantleader.com/",
+      "inLanguage": "en-GB",
+      "publisher": {
+        "@id": "https://theinstantleader.com/#organization"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://theinstantleader.com/new-managers#service",
+      "name": "New Managers Circle",
+      "serviceType": "Membership for new managers",
+      "url": "https://theinstantleader.com/new-managers",
+      "provider": {
+        "@id": "https://theinstantleader.com/#organization"
+      },
+      "description": "An online membership community for new managers in their first 6 to 12 months, with a leadership resource library, monthly live group coaching and a community of leaders. Book a free 20-minute call."
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://theinstantleader.com/new-managers#faq",
+      "url": "https://theinstantleader.com/new-managers",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why should I become a member today instead of waiting?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every month you wait is another month figuring it out alone, with the same difficult conversations and the same self-doubt. If you are already in the role, the frameworks and community are designed for what you are facing now. Book a free 20-minute call and we will work out whether this is the right next step for you."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who is The New Managers Circle for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "New managers in their first 6 to 12 months, including “accidental managers” promoted without training, and high-performing individual contributors who have just stepped into a leadership role. It is for people who want a clear system, are willing to practise, and want support from others on the same journey."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "I am new to leadership. Is this community right for me?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The New Managers Circle is built specifically for people in their first 6 to 12 months of management who need practical help, not more theory."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if I've already been a manager for more than 12 months?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If you are still wrestling with the fundamentals (delegation, difficult conversations, time management), you can still benefit. If you have been managing for several years and want advanced leadership training, this may not be the best fit. We can sort that out on a call."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is all the content available straight away or do I have to wait?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "As soon as you join, you get immediate access to the leadership resource library, including practical guides, mini-courses, tutorials and workshops. Live coaching and workshops then run on the monthly schedule, with recordings in the library."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I get one-on-one help and support?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Membership includes monthly live group coaching where you can bring your real challenges and get personalised guidance. You also have the community for day-to-day questions. If you need dedicated 1:1 support, book a free 20-minute call and we will talk through what fits."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if I don't enjoy the membership?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You are protected by a 14-day no-questions-asked money-back guarantee. If you do not feel you have received real value, let us know within the first 14 days and we will refund you in full."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if I decide to cancel my membership?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Within the first 14 days you can cancel for a full refund. After that, you can cancel your membership when you need to."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is this useful if I'm not in a traditional management role?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If people look to you to lead, even without a formal management title, the frameworks for delegation, difficult conversations, influence and weekly rhythm still apply. On the call we can check whether this community is the right place for you."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much time do I need to commit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The library is on demand, so you can use what you need when you need it. Live coaching runs monthly and is recorded if you cannot attend. The community is there whenever you have a question. Show up consistently and put the frameworks into practice; that is where the progress comes from."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What's expected of me as a member?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Show up, try the approaches, ask for help when you need it, and support others in the community. This is not a done-for-you programme. We guide and support you; you put in the work."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Still have questions?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Book a free 20-minute call and we will talk it through. Either way, you will leave with a clearer next step."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body>
 
 <header id="top">
   <div class="wrap">
     <a class="logo" href="/" aria-label="The Instant Leader home">
-      <img src="/assets/til-logo.png" alt="The Instant Leader" width="230" height="29">
+      <img src="/assets/responsive/til-logo-444.png" srcset="/assets/responsive/til-logo-256.png 256w, /assets/responsive/til-logo-444.png 444w" sizes="(max-width: 760px) 176px, 224px" alt="The Instant Leader" width="575" height="72" decoding="async">
     </a>
     <nav>
       <a class="navlink" href="#about">About Andy</a>
@@ -239,12 +422,12 @@
   <div class="wrap">
     <div>
       <p class="eyebrow">New Managers Circle</p>
-      <h1>You just got promoted to manager. <span class="gold">Now what?</span></h1>
+      <h1>Support for <span class="gold">new managers.</span></h1>
       <p class="sub">An online membership community that helps you go from overwhelmed to confident, without the trial and error that causes 60% of new managers to fail.<sup><a href="#refs">[1]</a></sup></p>
-      <p class="cap">Built for new managers in their first 6 to 12 months who need a proven system, not more theory.</p>
+      <p class="cap">Built for new managers in their first 6 to 12 months who want practical help they can use at work this week.</p>
       <a class="btn" href="https://book.andylee.me/lite/free-20-minute-call">Book a free 20-minute call</a>
     </div>
-    <div class="portrait"><img src="/assets/new-managers/andy-profile.jpg" width="770" height="1024" alt="Andy Lee" loading="eager" decoding="async"></div>
+    <div class="portrait"><picture><source type="image/webp" srcset="/assets/responsive/andy-profile-400.webp 400w, /assets/responsive/andy-profile-600.webp 600w, /assets/responsive/andy-profile-770.webp 770w" sizes="(max-width: 760px) 280px, 420px"><img src="/assets/responsive/andy-profile-600.jpg" srcset="/assets/responsive/andy-profile-400.jpg 400w, /assets/responsive/andy-profile-600.jpg 600w, /assets/responsive/andy-profile-770.jpg 770w" sizes="(max-width: 760px) 280px, 420px" width="770" height="1024" alt="Andy Lee" loading="eager" decoding="async" fetchpriority="high"></picture></div>
   </div>
 </section>
 
@@ -286,15 +469,15 @@
       <p class="eyebrow">Introducing</p>
       <h2>The <span class="gold">New Managers Circle</span></h2>
       <div class="body-copy">
-        <p>The New Managers Circle is not another generic leadership programme. It is a membership community designed specifically for new managers in their first 6 to 12 months who need a proven system, not more theory.</p>
+        <p>The New Managers Circle is a membership community for new managers in their first 6 to 12 months. It gives you simple frameworks, live coaching and a group of people going through the same thing.</p>
         <p>It is practical management training for the challenges you are actually facing.</p>
         <p>Inside, you get access to The 5 Signature Frameworks, a complete, step-by-step methodology that takes you from &ldquo;I have no idea what I am doing&rdquo; to &ldquo;I have got this&rdquo;.</p>
         <p>Plus, you have the support of monthly live coaching, expert workshops, and a private community of fellow new managers who are on the exact same journey.</p>
       </div>
     </div>
     <div class="mac" aria-hidden="true">
-      <img class="shot" src="/assets/new-managers/members-access-library-feed.png" alt="" width="1024" height="511">
-      <img class="frame" src="/assets/new-managers/macbook-frame.png" alt="" width="1024" height="610">
+      <img class="shot" src="/assets/new-managers/members-access-library-feed.png" alt="" width="1024" height="511" loading="lazy" decoding="async">
+      <img class="frame" src="/assets/new-managers/macbook-frame.png" alt="" width="1024" height="610" loading="lazy" decoding="async">
     </div>
   </div>
 </section>
@@ -340,7 +523,7 @@
         <p>Unlike generic leadership programmes that try to serve everyone, this is focused on the unique challenges you face in your first 6 to 12 months. Every framework, template and coaching call is designed for someone who just stepped into management and needs practical help now.</p>
       </div>
       <div class="diff">
-        <h3>Proven frameworks, not generic advice</h3>
+        <h3>Simple frameworks you can use straight away</h3>
         <p>You get access to The 5 Signature Frameworks, proprietary methodologies developed over 20+ years of coaching real managers through real challenges. These are step-by-step systems that give you clarity and confidence when you need it most.</p>
       </div>
       <div class="diff">
@@ -365,7 +548,7 @@
 
 <section class="about" id="about">
   <div class="wrap">
-    <div class="portrait"><img src="/assets/new-managers/andy-profile.jpg" width="770" height="1024" alt="Andy Lee" loading="lazy" decoding="async"></div>
+    <div class="portrait"><picture><source type="image/webp" srcset="/assets/responsive/andy-profile-400.webp 400w, /assets/responsive/andy-profile-600.webp 600w, /assets/responsive/andy-profile-770.webp 770w" sizes="(max-width: 760px) 280px, 420px"><img src="/assets/responsive/andy-profile-600.jpg" srcset="/assets/responsive/andy-profile-400.jpg 400w, /assets/responsive/andy-profile-600.jpg 600w, /assets/responsive/andy-profile-770.jpg 770w" sizes="(max-width: 760px) 280px, 420px" width="770" height="1024" alt="Andy Lee" loading="lazy" decoding="async"></picture></div>
     <div>
       <p class="eyebrow">About</p>
       <h2>Hey there, I am <span class="gold">Andy Lee</span></h2>
@@ -387,12 +570,12 @@
     </div>
     <div class="need-grid">
       <article class="need-card roadmap">
-        <img class="roadmap" src="/assets/new-managers/roadmap-graphic.png" width="915" height="1024" alt="A path from a starting arrow to a target">
+        <picture><source type="image/webp" srcset="/assets/responsive/roadmap-graphic-400.webp 400w, /assets/responsive/roadmap-graphic-640.webp 640w, /assets/responsive/roadmap-graphic-915.webp 915w" sizes="(max-width: 760px) 70vw, 280px"><img src="/assets/responsive/roadmap-graphic-640.jpg" srcset="/assets/responsive/roadmap-graphic-400.jpg 400w, /assets/responsive/roadmap-graphic-640.jpg 640w, /assets/responsive/roadmap-graphic-915.jpg 915w" sizes="(max-width: 760px) 70vw, 280px" width="915" height="1024" alt="A path from a starting arrow to a target" loading="lazy" decoding="async" class="roadmap"></picture>
         <h3>The New Manager's Roadmap</h3>
         <p>A clear action plan for the core skills you need, from your first one-to-one to your first performance review. Practical milestones, conversation scripts, and checkpoints, so you know what to focus on next.</p>
       </article>
       <article class="need-card">
-        <img class="laptop" src="/assets/new-managers/members-live-coaching-laptop.png" width="1024" height="697" alt="Andy Lee on a live coaching call">
+        <picture><source type="image/webp" srcset="/assets/responsive/members-live-coaching-laptop-640.webp 640w, /assets/responsive/members-live-coaching-laptop-960.webp 960w, /assets/responsive/members-live-coaching-laptop-1024.webp 1024w" sizes="(max-width: 760px) 92vw, 480px"><img src="/assets/responsive/members-live-coaching-laptop-960.jpg" srcset="/assets/responsive/members-live-coaching-laptop-640.jpg 640w, /assets/responsive/members-live-coaching-laptop-960.jpg 960w, /assets/responsive/members-live-coaching-laptop-1024.jpg 1024w" sizes="(max-width: 760px) 92vw, 480px" width="1024" height="697" alt="Andy Lee on a live coaching call" loading="lazy" decoding="async" class="laptop"></picture>
         <h3>Live coaching, not just content</h3>
         <p>Every month you can join live group coaching, ask questions, and work through a real challenge. Expert workshops cover topics such as managing performance, running effective meetings, and hiring your first team member. Cannot make it live? Every session is recorded in the community library.</p>
       </article>
@@ -413,13 +596,13 @@
         <p>You can learn what you need, when you need it, from wherever you are.</p>
       </div>
       <div class="media">
-        <div class="shot-card"><img src="/assets/new-managers/members-access-library-feed.png" width="1024" height="511" alt="The Instant Leader member feed"></div>
+        <div class="shot-card"><img src="/assets/new-managers/members-access-library-feed.png" width="1024" height="511" alt="The Instant Leader member feed" loading="lazy" decoding="async"></div>
       </div>
     </div>
 
     <div class="access-row">
       <div class="media">
-        <div class="shot-card"><img src="/assets/new-managers/members-access-community.png" width="1024" height="491" alt="Introduce yourself in the member community"></div>
+        <div class="shot-card"><img src="/assets/new-managers/members-access-community.png" width="1024" height="491" alt="Introduce yourself in the member community" loading="lazy" decoding="async"></div>
       </div>
       <div class="copy">
         <p class="kicker">02</p>
@@ -437,13 +620,13 @@
         <p>You can also get answers inside the private community, so you are not left waiting for the next call.</p>
       </div>
       <div class="media">
-        <div class="shot-card"><img src="/assets/new-managers/members-access-live-qa.png" width="1024" height="499" alt="Start here space in the member community"></div>
+        <div class="shot-card"><img src="/assets/new-managers/members-access-live-qa.png" width="1024" height="499" alt="Start here space in the member community" loading="lazy" decoding="async"></div>
       </div>
     </div>
 
     <div class="access-row">
       <div class="media">
-        <div class="shot-card"><img src="/assets/new-managers/members-access-templates.png" width="1024" height="496" alt="Member resources inside The Instant Leader community"></div>
+        <div class="shot-card"><img src="/assets/new-managers/members-access-templates.png" width="1024" height="496" alt="Member resources inside The Instant Leader community" loading="lazy" decoding="async"></div>
       </div>
       <div class="copy">
         <p class="kicker">04</p>
@@ -466,12 +649,12 @@
     <h2 class="center">Real people, real leadership, <span class="gold">real impact</span></h2>
     <p class="lead center-lead">Coaching clients who have already done this work with Andy. Community member results will be added as they come in.</p>
     <div class="faces" aria-hidden="true">
-      <img src="/assets/new-managers/testimonial-avatar-4.jpg" alt="" width="120" height="120">
-      <img src="/assets/new-managers/testimonial-avatar-1.jpg" alt="" width="120" height="120">
-      <img src="/assets/new-managers/testimonial-avatar-2.jpg" alt="" width="120" height="120">
-      <img src="/assets/new-managers/testimonial-avatar-5.jpg" alt="" width="120" height="120">
-      <img src="/assets/new-managers/testimonial-avatar-3.jpg" alt="" width="120" height="120">
-      <img src="/assets/new-managers/testimonial-avatar-6.jpeg" alt="" width="126" height="126">
+      <img src="/assets/new-managers/testimonial-avatar-4.jpg" alt="" width="120" height="120" loading="lazy" decoding="async">
+      <img src="/assets/new-managers/testimonial-avatar-1.jpg" alt="" width="120" height="120" loading="lazy" decoding="async">
+      <img src="/assets/new-managers/testimonial-avatar-2.jpg" alt="" width="120" height="120" loading="lazy" decoding="async">
+      <img src="/assets/new-managers/testimonial-avatar-5.jpg" alt="" width="120" height="120" loading="lazy" decoding="async">
+      <img src="/assets/new-managers/testimonial-avatar-3.jpg" alt="" width="120" height="120" loading="lazy" decoding="async">
+      <img src="/assets/new-managers/testimonial-avatar-6.jpeg" alt="" width="126" height="126" loading="lazy" decoding="async">
     </div>
   </div>
 </section>
@@ -485,7 +668,7 @@
         <p>We are confident you will find The New Managers Circle genuinely helpful. If you are not satisfied for any reason in your first 14 days, we will refund you. No awkward questions, no complicated rules, just your money back.</p>
       </div>
       <div class="badge">
-        <img src="/assets/new-managers/guarantee-badge.png" width="321" height="232" alt="14 day money back guarantee seal">
+        <img src="/assets/new-managers/guarantee-badge.png" width="321" height="232" alt="14 day money back guarantee seal" loading="lazy" decoding="async">
       </div>
     </div>
   </div>
@@ -507,21 +690,21 @@
       <div class="fit-card yes">
         <h3>Who the community is for</h3>
         <ul>
-          <li><img src="/assets/new-managers/tick.svg" alt="" width="32" height="26"> <span>New managers in their first 6 to 12 months who feel overwhelmed and need a clear system to succeed.</span></li>
-          <li><img src="/assets/new-managers/tick.svg" alt="" width="32" height="26"> <span>&ldquo;Accidental managers&rdquo; who were promoted without training and are figuring it out as they go.</span></li>
-          <li><img src="/assets/new-managers/tick.svg" alt="" width="32" height="26"> <span>High-performing individual contributors who just stepped into a leadership role and need to learn how to manage people, not just tasks.</span></li>
-          <li><img src="/assets/new-managers/tick.svg" alt="" width="32" height="26"> <span>Action-takers who are willing to try new approaches, ask for help, and support others on the same journey.</span></li>
-          <li><img src="/assets/new-managers/tick.svg" alt="" width="32" height="26"> <span>Anyone who feels like a fraud and wants to build genuine confidence and competence as a leader.</span></li>
+          <li><img src="/assets/new-managers/tick.svg" alt="" width="32" height="26" loading="lazy" decoding="async"> <span>New managers in their first 6 to 12 months who feel overwhelmed and need a clear system to succeed.</span></li>
+          <li><img src="/assets/new-managers/tick.svg" alt="" width="32" height="26" loading="lazy" decoding="async"> <span>&ldquo;Accidental managers&rdquo; who were promoted without training and are figuring it out as they go.</span></li>
+          <li><img src="/assets/new-managers/tick.svg" alt="" width="32" height="26" loading="lazy" decoding="async"> <span>High-performing individual contributors who just stepped into a leadership role and need to learn how to manage people, not just tasks.</span></li>
+          <li><img src="/assets/new-managers/tick.svg" alt="" width="32" height="26" loading="lazy" decoding="async"> <span>Action-takers who are willing to try new approaches, ask for help, and support others on the same journey.</span></li>
+          <li><img src="/assets/new-managers/tick.svg" alt="" width="32" height="26" loading="lazy" decoding="async"> <span>Anyone who feels like a fraud and wants to build genuine confidence and competence as a leader.</span></li>
         </ul>
       </div>
       <div class="fit-card no">
         <h3>Who the community is not for</h3>
         <ul>
-          <li><img src="/assets/new-managers/cross.svg" alt="" width="24" height="24"> <span>Anyone looking for a quick fix or overnight transformation. Real leadership growth takes time, practice and commitment.</span></li>
-          <li><img src="/assets/new-managers/cross.svg" alt="" width="24" height="24"> <span>People who just want to watch a few videos without putting anything into action.</span></li>
-          <li><img src="/assets/new-managers/cross.svg" alt="" width="24" height="24"> <span>Those looking for a done-for-you solution. We are here to guide and support you, but you will need to put in the work.</span></li>
-          <li><img src="/assets/new-managers/cross.svg" alt="" width="24" height="24"> <span>Someone who is only interested in titles, status or shortcuts, rather than genuine growth and impact.</span></li>
-          <li><img src="/assets/new-managers/cross.svg" alt="" width="24" height="24"> <span>Anyone expecting guaranteed results. Your growth depends on your effort and engagement.</span></li>
+          <li><img src="/assets/new-managers/cross.svg" alt="" width="24" height="24" loading="lazy" decoding="async"> <span>Anyone looking for a quick fix or overnight transformation. Real leadership growth takes time, practice and commitment.</span></li>
+          <li><img src="/assets/new-managers/cross.svg" alt="" width="24" height="24" loading="lazy" decoding="async"> <span>People who just want to watch a few videos without putting anything into action.</span></li>
+          <li><img src="/assets/new-managers/cross.svg" alt="" width="24" height="24" loading="lazy" decoding="async"> <span>Those looking for a done-for-you solution. We are here to guide and support you, but you will need to put in the work.</span></li>
+          <li><img src="/assets/new-managers/cross.svg" alt="" width="24" height="24" loading="lazy" decoding="async"> <span>Someone who is only interested in titles, status or shortcuts, rather than genuine growth and impact.</span></li>
+          <li><img src="/assets/new-managers/cross.svg" alt="" width="24" height="24" loading="lazy" decoding="async"> <span>Anyone expecting guaranteed results. Your growth depends on your effort and engagement.</span></li>
         </ul>
       </div>
     </div>
@@ -541,15 +724,15 @@
         <blockquote>I would strongly recommend Andy's coaching services to anyone who wants to increase their impact + performance in a way that prioritises integrity and self-awareness.</blockquote>
       </figure>
       <figure class="quote">
-        <div class="top"><img src="/assets/new-managers/testimonial-avatar-4.jpg" width="120" height="120" alt="Tim Lynas"><figcaption><div class="who">Tim Lynas</div><div class="role">Chartered Surveyor</div></figcaption></div>
+        <div class="top"><img src="/assets/new-managers/testimonial-avatar-4.jpg" width="120" height="120" alt="Tim Lynas" loading="lazy" decoding="async"><figcaption><div class="who">Tim Lynas</div><div class="role">Chartered Surveyor</div></figcaption></div>
         <blockquote>I would recommend Andy without hesitation. He is an outstanding business coach, trustworthy, reliable and honest.</blockquote>
       </figure>
       <figure class="quote">
-        <div class="top"><img src="/assets/new-managers/testimonial-avatar-1.jpg" width="120" height="120" alt="Jay Tran"><figcaption><div class="who">Jay Tran</div><div class="role">Creative Director</div></figcaption></div>
+        <div class="top"><img src="/assets/new-managers/testimonial-avatar-1.jpg" width="120" height="120" alt="Jay Tran" loading="lazy" decoding="async"><figcaption><div class="who">Jay Tran</div><div class="role">Creative Director</div></figcaption></div>
         <blockquote>I know a big part of the success of my company is because of Andy walking with me through this journey.</blockquote>
       </figure>
       <figure class="quote">
-        <div class="top"><img src="/assets/new-managers/testimonial-avatar-2.jpg" width="120" height="120" alt="Cathy Bates"><figcaption><div class="who">Cathy Bates</div><div class="role">Managing Director</div></figcaption></div>
+        <div class="top"><img src="/assets/new-managers/testimonial-avatar-2.jpg" width="120" height="120" alt="Cathy Bates" loading="lazy" decoding="async"><figcaption><div class="who">Cathy Bates</div><div class="role">Managing Director</div></figcaption></div>
         <blockquote>He has a lot to offer and I would definitely recommend him to anyone who wants a coach.</blockquote>
       </figure>
       <figure class="quote">
@@ -557,15 +740,15 @@
         <blockquote>Working with Andy constantly felt like I had a cheerleader and someone to challenge me in the right ways.</blockquote>
       </figure>
       <figure class="quote">
-        <div class="top"><img src="/assets/new-managers/testimonial-avatar-5.jpg" width="120" height="120" alt="Dheeraj Kumar"><figcaption><div class="who">Dheeraj Kumar</div><div class="role">Mechanical Design Engineer</div></figcaption></div>
+        <div class="top"><img src="/assets/new-managers/testimonial-avatar-5.jpg" width="120" height="120" alt="Dheeraj Kumar" loading="lazy" decoding="async"><figcaption><div class="who">Dheeraj Kumar</div><div class="role">Mechanical Design Engineer</div></figcaption></div>
         <blockquote>He coached me on how to improve people skills such as communication, presentation, people management. I would highly recommend him as a management guru.</blockquote>
       </figure>
       <figure class="quote">
-        <div class="top"><img src="/assets/new-managers/testimonial-avatar-3.jpg" width="120" height="120" alt="T.C."><figcaption><div class="who">T.C.</div><div class="role">Company Director</div></figcaption></div>
+        <div class="top"><img src="/assets/new-managers/testimonial-avatar-3.jpg" width="120" height="120" alt="T.C." loading="lazy" decoding="async"><figcaption><div class="who">T.C.</div><div class="role">Company Director</div></figcaption></div>
         <blockquote>What Andy does is bring out the best in what you have to offer the world and to reach your true potential in life in whatever it is you want to achieve.</blockquote>
       </figure>
       <figure class="quote">
-        <div class="top"><img src="/assets/new-managers/testimonial-avatar-6.jpeg" width="126" height="126" alt="Dr. Robert Nettleton"><figcaption><div class="who">Dr. Robert Nettleton</div><div class="role">Nurse, health visitor and educator</div></figcaption></div>
+        <div class="top"><img src="/assets/new-managers/testimonial-avatar-6.jpeg" width="126" height="126" alt="Dr. Robert Nettleton" loading="lazy" decoding="async"><figcaption><div class="who">Dr. Robert Nettleton</div><div class="role">Nurse, health visitor and educator</div></figcaption></div>
         <blockquote>To be coached by Andy is to be in safe hands, which makes courage seem more possible. I'm very pleased to commend him to individual clients and any organisation would be lucky to have him.</blockquote>
       </figure>
     </div>
