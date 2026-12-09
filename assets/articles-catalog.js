@@ -1,6 +1,6 @@
 /* Article directory. Edit labels and the articles in each theme here.
    Each article belongs to exactly one theme.
-   excerpt is the card hook. tag is the topic pill. Change those two when the wording changes.
+   excerpt is the card hook. tag is the section it belongs to.
    words and minutes are written by scripts/reading-times.js. */
 const ARTICLE_THEMES = [
   {
@@ -11,8 +11,8 @@ const ARTICLE_THEMES = [
         slug: "the-foundation-of-workplace-communication",
         title: "The Foundation of Workplace Communication",
         date: "25 Nov 2025",
-        excerpt: "Communication at work isn't just about talking.",
-        tag: "Communication",
+        excerpt: "How to say what you mean so people hear it the way you meant it",
+        tag: "Communicating at work",
         icon: "messages-square",
         words: 401,
         minutes: 2
@@ -21,8 +21,8 @@ const ARTICLE_THEMES = [
         slug: "eliminating-misunderstandings",
         title: "Eliminating Misunderstandings",
         date: "4 Nov 2025",
-        excerpt: "Miscommunication costs businesses billions annually.",
-        tag: "Misunderstandings",
+        excerpt: "Why \"Do you understand?\" rarely tells you whether they did",
+        tag: "Communicating at work",
         icon: "message-square",
         words: 530,
         minutes: 3
@@ -31,31 +31,47 @@ const ARTICLE_THEMES = [
         slug: "seeing-beyond-words",
         title: "Seeing Beyond Words",
         date: "28 Oct 2025",
-        excerpt: "Have you ever walked away from a high-stakes conversation feeling like you were speaking entirely different languages?",
-        tag: "Difficult conversations",
+        excerpt: "How to pick up what someone means when their words don't say it",
+        tag: "Communicating at work",
         icon: "eye",
         words: 381,
         minutes: 2
       },
       {
+        slug: "the-one-question-that-resolves-conflict-before-it-begins",
+        title: "The One Question That Resolves Conflict Before It Begins",
+        date: "29 Apr 2025",
+        excerpt: "When you disagree on the how, this question finds the goal you share",
+        tag: "Communicating at work",
+        icon: "scale",
+        words: 965,
+        minutes: 5
+      }
+    ]
+  },
+  {
+    id: "feedback",
+    label: "Giving and receiving feedback",
+    articles: [
+      {
         slug: "the-power-of-feedback",
         title: "The Power of Feedback",
         date: "12 Aug 2025",
-        excerpt: "Leadership, at its core, is about impact.",
-        tag: "Feedback",
+        excerpt: "The feedback question that beats \"How am I doing?\"",
+        tag: "Giving and receiving feedback",
         icon: "reply",
         words: 675,
         minutes: 3
       },
       {
-        slug: "the-one-question-that-resolves-conflict-before-it-begins",
-        title: "The One Question That Resolves Conflict Before It Begins",
-        date: "29 Apr 2025",
-        excerpt: "Ever faced a conflict where it felt like you and the other person were speaking different languages?",
-        tag: "Conflict",
-        icon: "scale",
-        words: 965,
-        minutes: 5
+        slug: "how-do-i-give-feedback-to-my-boss",
+        title: "How Do I Give Feedback to My Boss?",
+        date: "18 Mar 2025",
+        excerpt: "How to raise something with your boss calmly, even if it doesn't go to plan",
+        tag: "Giving and receiving feedback",
+        icon: "message-square",
+        words: 910,
+        minutes: 4
       }
     ]
   },
@@ -67,8 +83,8 @@ const ARTICLE_THEMES = [
         slug: "building-your-internal-authority",
         title: "Building Your Internal Authority",
         date: "18 Nov 2025",
-        excerpt: "Self-leadership begins with recognising and developing your internal authority, that quiet voice of wisdom within you that knows what matters most.",
-        tag: "Self-leadership",
+        excerpt: "Swap \"Will others approve?\" for a question that points back to your values",
+        tag: "Confidence from within",
         icon: "shield",
         words: 568,
         minutes: 3
@@ -77,8 +93,8 @@ const ARTICLE_THEMES = [
         slug: "overcoming-leadership-hesitation",
         title: "Overcoming Leadership Hesitation",
         date: "16 Sept 2025",
-        excerpt: "What holds potential leaders back?",
-        tag: "Hesitation",
+        excerpt: "Five things that hold capable people back, and small ways to start anyway",
+        tag: "Confidence from within",
         icon: "hourglass",
         words: 488,
         minutes: 3
@@ -87,8 +103,8 @@ const ARTICLE_THEMES = [
         slug: "the-mirror-of-self-worth",
         title: "The Mirror of Self-Worth",
         date: "8 Jul 2025",
-        excerpt: "Understanding your value isn't about ego; it's about accuracy.",
-        tag: "Self worth",
+        excerpt: "Four ways to see your value clearly and start sharing it",
+        tag: "Confidence from within",
         icon: "user-round",
         words: 442,
         minutes: 2
@@ -97,8 +113,8 @@ const ARTICLE_THEMES = [
         slug: "the-shadow-that-follows",
         title: "The Shadow That Follows",
         date: "1 Jul 2025",
-        excerpt: "Self-doubt strikes at the core of leadership potential.",
-        tag: "Self doubt",
+        excerpt: "How to treat the voice of self-doubt as a thought, not the truth",
+        tag: "Confidence from within",
         icon: "cloud",
         words: 341,
         minutes: 2
@@ -107,8 +123,8 @@ const ARTICLE_THEMES = [
         slug: "silence-your-inner-critic",
         title: "Silence Your Inner Critic",
         date: "24 Jun 2025",
-        excerpt: "We all have that voice.",
-        tag: "Inner critic",
+        excerpt: "What if confidence comes after you act, not before?",
+        tag: "Confidence from within",
         icon: "volume-x",
         words: 361,
         minutes: 2
@@ -117,18 +133,18 @@ const ARTICLE_THEMES = [
         slug: "overcome-the-fear-of-speaking-up",
         title: "Overcome the Fear of Speaking Up",
         date: "15 Apr 2025",
-        excerpt: "Meet David.",
-        tag: "Speaking up",
+        excerpt: "Waiting to feel confident before you speak up? Try it the other way round",
+        tag: "Confidence from within",
         icon: "mic",
         words: 717,
         minutes: 4
       },
       {
         slug: "the-invisible-crown-do-you-feel-like-a-leader-yet",
-        title: "The Invisible Crown – Do You Feel Like a Leader Yet?",
+        title: "The Invisible Crown: Do You Feel Like a Leader Yet?",
         date: "11 Mar 2025",
-        excerpt: "Have you ever felt like a fraud in your own life?",
-        tag: "Confidence",
+        excerpt: "Feeling like a fraud? Here's why that can be a sign you're growing",
+        tag: "Confidence from within",
         icon: "crown",
         words: 728,
         minutes: 4
@@ -143,8 +159,8 @@ const ARTICLE_THEMES = [
         slug: "beyond-technical-expertise",
         title: "Beyond Technical Expertise",
         date: "21 Oct 2025",
-        excerpt: "Traditional leadership development has emphasised technical knowledge, strategic thinking, and industry expertise.",
-        tag: "Emotional skill",
+        excerpt: "Technical skill may get you the role. What decides how you do once you're there?",
+        tag: "Emotional intelligence",
         icon: "brain",
         words: 497,
         minutes: 3
@@ -153,8 +169,8 @@ const ARTICLE_THEMES = [
         slug: "intentional-learning-vs-incidental-acquisition",
         title: "Intentional Learning vs. Incidental Acquisition",
         date: "14 Oct 2025",
-        excerpt: "Throughout childhood and beyond, we absorb emotional lessons from our environment.",
-        tag: "Learning",
+        excerpt: "Didn't grow up around good emotional habits? You can still learn them on purpose",
+        tag: "Emotional intelligence",
         icon: "book-open",
         words: 400,
         minutes: 2
@@ -163,8 +179,8 @@ const ARTICLE_THEMES = [
         slug: "integrating-emotional-growth-into-daily-life",
         title: "Integrating Emotional Growth into Daily Life",
         date: "7 Oct 2025",
-        excerpt: "The journey to developing emotional intelligence isn't about dramatic transformations or breakthrough moments.",
-        tag: "Daily practice",
+        excerpt: "How everyday moments become practice for emotional intelligence",
+        tag: "Emotional intelligence",
         icon: "calendar-check",
         words: 246,
         minutes: 2
@@ -173,8 +189,8 @@ const ARTICLE_THEMES = [
         slug: "the-myth-of-the-born-emotionally-intelligent",
         title: "The Myth of the \"Born Emotionally Intelligent\"",
         date: "30 Sept 2025",
-        excerpt: "Most of us have encountered someone who seems naturally adept at navigating social situations.",
-        tag: "Practice",
+        excerpt: "Think some people are just born good with people? Here's another view",
+        tag: "Emotional intelligence",
         icon: "sprout",
         words: 600,
         minutes: 3
@@ -183,8 +199,8 @@ const ARTICLE_THEMES = [
         slug: "why-controlling-emotions-isn-t-enough",
         title: "Why \"Controlling\" Emotions Isn't Enough",
         date: "23 Sept 2025",
-        excerpt: "In the theatre of professional life, we've all witnessed the scene: a colleague abruptly leaves a meeting, jaw clenched, insisting \"everything's fine.\"",
-        tag: "Emotions",
+        excerpt: "Keeping a lid on it can leave tension simmering. Here's what helps",
+        tag: "Emotional intelligence",
         icon: "heart-pulse",
         words: 393,
         minutes: 2
@@ -193,7 +209,7 @@ const ARTICLE_THEMES = [
         slug: "emotional-mastery-for-leaders",
         title: "Emotional Mastery for Leaders",
         date: "29 Jul 2025",
-        excerpt: "In the high-stakes arena of professional life, technical skills and strategic thinking often take centre stage.",
+        excerpt: "How to stay steady under pressure and give hard feedback without crushing someone's spirit",
         tag: "Emotional intelligence",
         icon: "target",
         words: 726,
@@ -209,8 +225,8 @@ const ARTICLE_THEMES = [
         slug: "from-initiative-to-influence",
         title: "From Initiative to Influence",
         date: "22 Jul 2025",
-        excerpt: "Leadership sprouts from action, not from a fancy title on a business card.",
-        tag: "Influence",
+        excerpt: "How to build influence by doing what needs doing before anyone asks",
+        tag: "Leading without authority",
         icon: "trending-up",
         words: 605,
         minutes: 3
@@ -219,28 +235,18 @@ const ARTICLE_THEMES = [
         slug: "how-do-i-delegate-tasks-to-others-when-they-don-t-report-to-me",
         title: "How Do I Delegate Tasks to Others When They Don't Report to Me?",
         date: "25 Mar 2025",
-        excerpt: "\"How do I get others to do the work when they don't report to me?\"",
-        tag: "Delegation",
+        excerpt: "Six steps to get willing help from people who don't report to you",
+        tag: "Leading without authority",
         icon: "list-checks",
         words: 861,
-        minutes: 4
-      },
-      {
-        slug: "how-do-i-give-feedback-to-my-boss",
-        title: "How Do I Give Feedback to My Boss?",
-        date: "18 Mar 2025",
-        excerpt: "Feeling the tension?",
-        tag: "Feedback",
-        icon: "message-square",
-        words: 910,
         minutes: 4
       },
       {
         slug: "how-to-command-the-room-chairing-meetings-where-everyone-else-outranks-you",
         title: "How to Command the Room: Chairing Meetings Where Everyone Else Outranks You",
         date: "4 Mar 2025",
-        excerpt: "It's Monday morning, and you're staring down a boardroom table lined with years of experience and titles that could intimidate anyone.",
-        tag: "Meetings",
+        excerpt: "Nervous about chairing senior people? Stop focusing on you and start with the outcome",
+        tag: "Leading without authority",
         icon: "presentation",
         words: 866,
         minutes: 4
@@ -255,8 +261,8 @@ const ARTICLE_THEMES = [
         slug: "redefining-success-in-leadership",
         title: "Redefining Success in Leadership",
         date: "11 Nov 2025",
-        excerpt: "How do we measure success in everyday leadership?",
-        tag: "Success",
+        excerpt: "How to tell if your everyday leadership is working, even when nobody notices",
+        tag: "Leading wherever you stand",
         icon: "trophy",
         words: 465,
         minutes: 3
@@ -265,8 +271,8 @@ const ARTICLE_THEMES = [
         slug: "the-leadership-mindset-shift",
         title: "The Leadership Mindset Shift",
         date: "9 Sept 2025",
-        excerpt: "To transform from a passive participant into an active leader requires a fundamental shift in mindset.",
-        tag: "Mindset",
+        excerpt: "Swap \"Am I allowed to lead here?\" for \"How can I best contribute here?\"",
+        tag: "Leading wherever you stand",
         icon: "refresh-cw",
         words: 420,
         minutes: 2
@@ -275,8 +281,8 @@ const ARTICLE_THEMES = [
         slug: "the-art-of-decisive-leadership",
         title: "The Art of Decisive Leadership",
         date: "2 Sept 2025",
-        excerpt: "Decisive leadership begins with awareness, a recognition of the moment when action is needed.",
-        tag: "Decisions",
+        excerpt: "How to spot the moment when waiting becomes riskier than acting",
+        tag: "Leading wherever you stand",
         icon: "compass",
         words: 474,
         minutes: 3
@@ -285,8 +291,8 @@ const ARTICLE_THEMES = [
         slug: "everyday-leadership-opportunities",
         title: "Everyday Leadership Opportunities",
         date: "26 Aug 2025",
-        excerpt: "The morning team meeting where no one wants to address the elephant in the room?",
-        tag: "Everyday leadership",
+        excerpt: "The leadership chances hiding in ordinary days, at work and beyond",
+        tag: "Leading wherever you stand",
         icon: "sun",
         words: 573,
         minutes: 3
@@ -295,8 +301,8 @@ const ARTICLE_THEMES = [
         slug: "never-stop-learning",
         title: "Never Stop Learning",
         date: "19 Aug 2025",
-        excerpt: "In today's rapidly shifting professional landscape, the most dangerous position isn't being at the bottom of the organisational chart, it's being stagnant while everything around you evolves.",
-        tag: "Learning",
+        excerpt: "What happens to leaders who decide their learning days are behind them",
+        tag: "Leading wherever you stand",
         icon: "graduation-cap",
         words: 794,
         minutes: 4
@@ -305,8 +311,8 @@ const ARTICLE_THEMES = [
         slug: "democratising-leadership",
         title: "Democratising Leadership",
         date: "8 Aug 2025",
-        excerpt: "In a world fixated on titles and the corner office, we've forgotten something essential: real leadership has little to do with formal authority.",
-        tag: "Shared leadership",
+        excerpt: "What changes when leadership is open to everyone, not just the people at the top",
+        tag: "Leading wherever you stand",
         icon: "users",
         words: 404,
         minutes: 2
@@ -315,8 +321,8 @@ const ARTICLE_THEMES = [
         slug: "actions-speak-louder",
         title: "Actions Speak Louder",
         date: "15 Jul 2025",
-        excerpt: "Leadership has never been about the titles hanging on your office door.",
-        tag: "Actions",
+        excerpt: "How Sara, with no formal authority, became the person her team turned to",
+        tag: "Leading wherever you stand",
         icon: "footprints",
         words: 380,
         minutes: 2
@@ -325,8 +331,8 @@ const ARTICLE_THEMES = [
         slug: "the-unexpected-leader-in-everyone",
         title: "The Unexpected Leader in Everyone",
         date: "17 Jun 2025",
-        excerpt: "In every meeting, project, and initiative, there's always that person whose voice carries weight, not because of their fancy title, but because of how they show up.",
-        tag: "Without a title",
+        excerpt: "You know the person everyone listens to, whatever their title. It can be you",
+        tag: "Leading wherever you stand",
         icon: "user-plus",
         words: 339,
         minutes: 2
@@ -335,8 +341,8 @@ const ARTICLE_THEMES = [
         slug: "creating-impact-where-you-stand",
         title: "Creating Impact Where You Stand",
         date: "13 May 2025",
-        excerpt: "Leadership is often misconstrued as something that comes with a title or position.",
-        tag: "Impact",
+        excerpt: "How to spot the gaps others walk past and use your strengths to fill them",
+        tag: "Leading wherever you stand",
         icon: "map-pin",
         words: 395,
         minutes: 2
@@ -345,8 +351,8 @@ const ARTICLE_THEMES = [
         slug: "fitting-into-a-new-organisational-culture-without-losing-your-individuality",
         title: "Fitting into a New Organisational Culture Without Losing Your Individuality",
         date: "1 Apr 2025",
-        excerpt: "Stepping into a new organisation can feel like landing on a different planet.",
-        tag: "Culture",
+        excerpt: "How to settle into a new workplace and still be yourself",
+        tag: "Leading wherever you stand",
         icon: "building",
         words: 1072,
         minutes: 5
@@ -355,8 +361,8 @@ const ARTICLE_THEMES = [
         slug: "think-you-can-t-make-a-difference",
         title: "Think You Can't Make A Difference?",
         date: "13 Mar 2025",
-        excerpt: "Some people would like it to happen, some wish it would happen and others make it happen.",
-        tag: "Taking action",
+        excerpt: "Feel too small to make a difference? Here's why your everyday actions count",
+        tag: "Leading wherever you stand",
         icon: "hand-helping",
         words: 128,
         minutes: 1

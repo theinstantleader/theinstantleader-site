@@ -62,31 +62,28 @@
   var search = document.getElementById("article-search");
   var icons = {
     communicating: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 6.5h10.5a2 2 0 0 1 2 2V14a2 2 0 0 1-2 2H9l-3.5 2.5V16H5a2 2 0 0 1-2-2V8.5a2 2 0 0 1 2-2z"/><path d="M14 9.5h5a2 2 0 0 1 2 2V16a2 2 0 0 1-2 2h-.5v2.2L16 18h-2"/></svg>',
+    feedback: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 7.2h8.2a1.8 1.8 0 0 1 1.8 1.8v4.2a1.8 1.8 0 0 1-1.8 1.8H9.2L6.4 17.4v-2.4H6a1.8 1.8 0 0 1-1.8-1.8V9a1.8 1.8 0 0 1 1.8-1.8z"/><path d="M14.2 9.4l1.3 1.3 2.4-2.6"/></svg>',
     confidence: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="3.2"/><path d="M6.5 19.5c.8-3 2.9-4.5 5.5-4.5s4.7 1.5 5.5 4.5"/><path d="M12 3.2v1.3M5.8 6.2l.9.9M18.2 6.2l-.9.9"/></svg>',
     "emotional-intelligence": '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 19s-6.2-3.7-6.2-8.1A3.4 3.4 0 0 1 12 8.2a3.4 3.4 0 0 1 6.2 2.7C18.2 15.3 12 19 12 19z"/></svg>',
     "without-authority": '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="2.4"/><circle cx="16" cy="9" r="2.1"/><path d="M3.8 18.5c.6-2.6 2.3-3.9 4.2-3.9s3.6 1.3 4.2 3.9M13 18.2c.4-1.8 1.6-2.8 3-2.8 1.5 0 2.7 1 3.2 2.8"/></svg>',
     wherever: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s6-5.1 6-9.2A6 6 0 0 0 6 11.8C6 15.9 12 21 12 21z"/><circle cx="12" cy="11.6" r="2"/></svg>'
   };
+  function circleSet(stem, ext) {
+    return [160, 320, 480].map(function (size, i) {
+      return "/assets/cartoons/circles/" + stem + "-" + size + "." + ext + " " + (i + 1) + "x";
+    }).join(", ");
+  }
   var bands = {
     communicating: {
-      src: "/assets/cartoons/andy-cartoon-work-scene.webp",
-      fallback: "/assets/cartoons/andy-cartoon-work-scene.jpg",
-      width: 720,
-      height: 1280,
+      stem: "andy-work",
       alt: "Cartoon of Andy Lee at his desk"
     },
     confidence: {
-      src: "/assets/cartoons/andy-cartoon-home-scene.webp",
-      fallback: "/assets/cartoons/andy-cartoon-home-scene.jpg",
-      width: 720,
-      height: 1280,
+      stem: "andy-home",
       alt: "Cartoon of Andy Lee at home on the sofa"
     },
     "emotional-intelligence": {
-      src: "/assets/cartoons/andy-cartoon-casual-scene.webp",
-      fallback: "/assets/cartoons/andy-cartoon-casual-scene.jpg",
-      width: 720,
-      height: 1280,
+      stem: "andy-casual",
       alt: "Cartoon of Andy Lee at a cafe"
     }
   };
@@ -112,11 +109,12 @@
 
     var heading = document.createElement("h2");
     heading.id = "label-" + theme.id;
-    heading.appendChild(icon(theme.id));
     heading.appendChild(document.createTextNode(theme.label));
     var head = document.createElement("div");
     head.className = "theme-head";
-    head.appendChild(heading);
+    var mark = document.createElement("span");
+    mark.className = "theme-mark";
+    mark.setAttribute("aria-hidden", "true");
 
     var grid = document.createElement("div");
     grid.className = "directory-cards";
@@ -126,7 +124,6 @@
       card.href = "/articles/" + article.slug + "/";
       card.dataset.title = article.title.toLowerCase();
       card.dataset.excerpt = article.excerpt.toLowerCase();
-      card.dataset.tag = (article.tag || "").toLowerCase();
 
       var top = document.createElement("span");
       top.className = "dcard-top";
@@ -136,12 +133,8 @@
       tile.innerHTML = '<svg viewBox="0 0 24 24" focusable="false">' + (ARTICLE_ICONS[article.icon] || "") + "</svg>";
       var copy = document.createElement("span");
       copy.className = "dcard-copy";
-      var tag = document.createElement("span");
-      tag.className = "tag";
-      tag.textContent = article.tag;
       var title = document.createElement("h3");
       title.textContent = article.title;
-      copy.appendChild(tag);
       copy.appendChild(title);
       top.appendChild(tile);
       top.appendChild(copy);
@@ -164,25 +157,32 @@
     });
     if (bands[theme.id]) {
       var photo = bands[theme.id];
-      var figure = document.createElement("figure");
-      figure.className = "band";
+      var figure = document.createElement("span");
+      figure.className = "theme-avatar";
       var picture = document.createElement("picture");
       var source = document.createElement("source");
-      source.srcset = photo.src;
+      source.srcset = circleSet(photo.stem, "webp");
       source.type = "image/webp";
       var image = document.createElement("img");
-      image.src = photo.fallback;
-      image.width = photo.width;
-      image.height = photo.height;
-      image.alt = photo.alt;
-      image.style.aspectRatio = photo.width + " / " + photo.height;
+      image.src = "/assets/cartoons/circles/" + photo.stem + "-160.jpg";
+      image.srcset = circleSet(photo.stem, "jpg");
+      image.width = 80;
+      image.height = 80;
+      image.alt = "";
       image.loading = "lazy";
       image.decoding = "async";
       picture.appendChild(source);
       picture.appendChild(image);
       figure.appendChild(picture);
-      head.appendChild(figure);
+      mark.appendChild(figure);
+    } else {
+      var fallback = document.createElement("span");
+      fallback.className = "theme-icon-circle";
+      fallback.appendChild(icon(theme.id));
+      mark.appendChild(fallback);
     }
+    head.appendChild(mark);
+    head.appendChild(heading);
     section.appendChild(head);
     section.appendChild(grid);
     list.appendChild(section);
@@ -194,7 +194,7 @@
     list.querySelectorAll(".theme").forEach(function (section) {
       var visible = 0;
       section.querySelectorAll(".dcard").forEach(function (card) {
-        var match = !query || card.dataset.title.indexOf(query) !== -1 || card.dataset.excerpt.indexOf(query) !== -1 || card.dataset.tag.indexOf(query) !== -1;
+        var match = !query || card.dataset.title.indexOf(query) !== -1 || card.dataset.excerpt.indexOf(query) !== -1;
         card.hidden = !match;
         if (match) visible += 1;
       });
