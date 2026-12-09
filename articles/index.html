@@ -68,26 +68,22 @@
     "without-authority": '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="2.4"/><circle cx="16" cy="9" r="2.1"/><path d="M3.8 18.5c.6-2.6 2.3-3.9 4.2-3.9s3.6 1.3 4.2 3.9M13 18.2c.4-1.8 1.6-2.8 3-2.8 1.5 0 2.7 1 3.2 2.8"/></svg>',
     wherever: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s6-5.1 6-9.2A6 6 0 0 0 6 11.8C6 15.9 12 21 12 21z"/><circle cx="12" cy="11.6" r="2"/></svg>'
   };
+  function circleSet(stem, ext) {
+    return [160, 320, 480].map(function (size, i) {
+      return "/assets/cartoons/circles/" + stem + "-" + size + "." + ext + " " + (i + 1) + "x";
+    }).join(", ");
+  }
   var bands = {
     communicating: {
-      src: "/assets/cartoons/andy-cartoon-work-scene.webp",
-      fallback: "/assets/cartoons/andy-cartoon-work-scene.jpg",
-      width: 720,
-      height: 1280,
+      stem: "andy-work",
       alt: "Cartoon of Andy Lee at his desk"
     },
     confidence: {
-      src: "/assets/cartoons/andy-cartoon-home-scene.webp",
-      fallback: "/assets/cartoons/andy-cartoon-home-scene.jpg",
-      width: 720,
-      height: 1280,
+      stem: "andy-home",
       alt: "Cartoon of Andy Lee at home on the sofa"
     },
     "emotional-intelligence": {
-      src: "/assets/cartoons/andy-cartoon-casual-scene.webp",
-      fallback: "/assets/cartoons/andy-cartoon-casual-scene.jpg",
-      width: 720,
-      height: 1280,
+      stem: "andy-casual",
       alt: "Cartoon of Andy Lee at a cafe"
     }
   };
@@ -165,12 +161,13 @@
       figure.className = "theme-avatar";
       var picture = document.createElement("picture");
       var source = document.createElement("source");
-      source.srcset = photo.src;
+      source.srcset = circleSet(photo.stem, "webp");
       source.type = "image/webp";
       var image = document.createElement("img");
-      image.src = photo.fallback;
-      image.width = photo.width;
-      image.height = photo.height;
+      image.src = "/assets/cartoons/circles/" + photo.stem + "-160.jpg";
+      image.srcset = circleSet(photo.stem, "jpg");
+      image.width = 80;
+      image.height = 80;
       image.alt = "";
       image.loading = "lazy";
       image.decoding = "async";
