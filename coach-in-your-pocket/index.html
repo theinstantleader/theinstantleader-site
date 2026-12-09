@@ -179,8 +179,10 @@
   @media (max-width:760px) {
     body { font-size:16px; }
     .wrap { padding:0 22px; }
-    header .wrap { min-height:64px; gap:10px; }
-    nav a.navlink { display:none; }
+    header .wrap { min-height:64px; gap:10px; padding-left:12px; padding-right:12px; }
+    nav { gap:8px; }
+    nav a.navlink:not(.articles-link) { display:none; }
+    .articles-link { font-size:12px; white-space:nowrap; }
     .logo img { height:22px; width:176px; }
     header .btn-sm { padding:9px 11px; font-size:12.5px; white-space:nowrap; }
     .hero { padding:56px 0 64px; }
@@ -404,6 +406,7 @@
       <img src="/assets/responsive/til-logo-444.png" srcset="/assets/responsive/til-logo-256.png 256w, /assets/responsive/til-logo-444.png 444w" sizes="(max-width: 760px) 176px, 224px" alt="The Instant Leader" width="575" height="72" decoding="async">
     </a>
     <nav>
+      <a class="navlink articles-link" href="/articles/">Articles</a>
       <a class="navlink" href="#about">About Andy</a>
       <a class="btn btn-sm" data-ciyp-checkout href="https://buy.stripe.com/6oUbIUd3yfmGgk34im7ok03">Start Coach in Your Pocket</a>
     </nav>
