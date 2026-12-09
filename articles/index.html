@@ -51,6 +51,7 @@
   </div>
 </footer>
 <script src="/assets/articles-catalog.js"></script>
+<script src="/assets/article-icons.js"></script>
 <script>
 (function () {
   var jump = document.getElementById("theme-jump");
@@ -121,20 +122,39 @@
       card.href = "/articles/" + article.slug + "/";
       card.dataset.title = article.title.toLowerCase();
       card.dataset.excerpt = article.excerpt.toLowerCase();
+      card.dataset.tag = (article.tag || "").toLowerCase();
 
+      var top = document.createElement("span");
+      top.className = "dcard-top";
+      var tile = document.createElement("span");
+      tile.className = "tile";
+      tile.setAttribute("aria-hidden", "true");
+      tile.innerHTML = '<svg viewBox="0 0 24 24" focusable="false">' + (ARTICLE_ICONS[article.icon] || "") + "</svg>";
+      var copy = document.createElement("span");
+      copy.className = "dcard-copy";
+      var tag = document.createElement("span");
+      tag.className = "tag";
+      tag.textContent = article.tag;
       var title = document.createElement("h3");
       title.textContent = article.title;
-      var date = document.createElement("p");
-      date.className = "date";
-      var time = document.createElement("time");
-      time.textContent = article.date;
-      date.appendChild(time);
+      copy.appendChild(tag);
+      copy.appendChild(title);
+      top.appendChild(tile);
+      top.appendChild(copy);
+
+      var read = document.createElement("p");
+      read.className = "read";
+      read.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">' + ARTICLE_ICONS.clock + "</svg>";
+      var readText = document.createElement("span");
+      readText.textContent = article.minutes + " min read";
+      read.appendChild(readText);
+
       var excerpt = document.createElement("p");
       excerpt.className = "excerpt";
       excerpt.textContent = article.excerpt;
 
-      card.appendChild(title);
-      card.appendChild(date);
+      card.appendChild(top);
+      card.appendChild(read);
       card.appendChild(excerpt);
       grid.appendChild(card);
     });
@@ -169,7 +189,7 @@
     list.querySelectorAll(".theme").forEach(function (section) {
       var visible = 0;
       section.querySelectorAll(".dcard").forEach(function (card) {
-        var match = !query || card.dataset.title.indexOf(query) !== -1 || card.dataset.excerpt.indexOf(query) !== -1;
+        var match = !query || card.dataset.title.indexOf(query) !== -1 || card.dataset.excerpt.indexOf(query) !== -1 || card.dataset.tag.indexOf(query) !== -1;
         card.hidden = !match;
         if (match) visible += 1;
       });
