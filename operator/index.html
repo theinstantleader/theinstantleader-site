@@ -31,7 +31,7 @@
   :root { --gold:#FBB016; --black:#111111; --ink:#1A1A1A; --grey:#595959; --line:#EAEAEA; --soft:#FDF6E8; }
   * { box-sizing:border-box; margin:0; padding:0; }
   html { scroll-behavior:smooth; }
-  body { font-family: Inter, "Inter Fallback", Arial, system-ui, sans-serif; color:var(--ink); background:#fff; line-height:1.6; font-size:17px; -webkit-font-smoothing:antialiased; }
+  body { font-family: Inter, "Inter Fallback", Arial, system-ui, sans-serif; color:#ececec; background:#111; line-height:1.6; font-size:17px; -webkit-font-smoothing:antialiased; }
   img { max-width:100%; height:auto; display:block; }
   picture { display:block; max-width:100%; }
   .wrap { max-width:1120px; margin:0 auto; padding:0 40px; }
@@ -53,26 +53,37 @@
   nav a.navlink:hover { color:var(--gold); }
   .spotify-mark { width:16px; height:16px; flex:none; display:block; }
 
-  .hero { background:var(--black); color:#fff; padding:96px 0 108px; }
-  .hero-grid { display:grid; grid-template-columns:minmax(0,1.15fr) minmax(280px,0.85fr); gap:56px; align-items:center; }
+  .hero { position:relative; background:#111; color:#fff; padding:88px 0 72px; overflow:hidden; }
+  .hero-grid { display:grid; grid-template-columns:minmax(0,1.05fr) minmax(300px,0.95fr); gap:28px; align-items:center; }
   .eyebrow { font-size:13px; font-weight:800; letter-spacing:0.12em; text-transform:uppercase; color:var(--gold); margin-bottom:18px; }
-  h1 { font-size:56px; line-height:1.08; letter-spacing:-0.03em; font-weight:800; margin-bottom:22px; max-width:11em; }
+  h1 { font-size:54px; line-height:1.08; letter-spacing:-0.03em; font-weight:800; margin-bottom:22px; max-width:11em; }
+  .mark { position:relative; display:inline-block; }
+  .squiggle { position:absolute; left:0; right:0; bottom:-8px; width:100%; height:10px; }
   .sub { font-size:20px; color:#D9D9D9; max-width:36em; margin-bottom:22px; }
   .cap { font-size:16px; color:#C8C8C8; max-width:40em; margin-bottom:28px; }
   .micro { margin-top:14px; font-size:15px; color:#B5B5B5; max-width:36em; }
-  .familiar { border:1px solid rgba(251,176,22,.55); border-radius:16px; padding:28px 26px 14px; background:#171717; }
-  .familiar h2 { font-size:20px; font-weight:800; color:#fff; margin:0 0 18px; letter-spacing:-0.02em; }
-  .familiar ul { list-style:none; }
-  .familiar li { color:var(--gold); font-size:18px; font-weight:600; line-height:1.35; margin:0 0 16px; }
+  .hero-art { position:relative; min-height:420px; }
+  .hero-art picture, .hero-art img { width:min(100%, 360px); height:auto; margin-left:auto; }
+  .bubble { position:absolute; z-index:2; max-width:200px; margin:0; padding:10px 14px; border:1.5px solid rgba(251,176,22,.75); border-radius:18px 18px 18px 6px; background:#141414; color:#F6E7C1; font-size:14.5px; font-weight:600; line-height:1.35; }
+  .b1 { top:6px; left:0; }
+  .b2 { top:34%; right:0; border-radius:18px 18px 6px 18px; }
+  .b3 { bottom:12%; left:8px; }
+  .spark { position:absolute; width:28px; height:28px; pointer-events:none; }
+  .spark-hero { top:28px; right:36px; }
+  .spark-cream { top:22px; right:28px; }
+  .nudge { position:absolute; width:42px; height:28px; left:-6px; top:18px; pointer-events:none; }
 
-  .confirm { display:inline-block; max-width:100%; padding:0 7px; margin:2px 0 2px 4px; border:1px solid #C4841A; border-radius:999px; font-size:12px; font-weight:700; letter-spacing:0.01em; line-height:1.6; color:#8A5600; vertical-align:2px; }
-  .hero .confirm { color:#FBB016; border-color:#FBB016; }
-  .close .confirm { color:#3A2400; border-color:#6A4300; }
+  .confirm { display:inline-block; max-width:100%; padding:0 7px; margin:2px 0 2px 4px; border:1px solid #FBB016; border-radius:999px; font-size:12px; font-weight:700; letter-spacing:0.01em; line-height:1.6; color:#FBB016; vertical-align:2px; }
+  .close .confirm, .band-cream .confirm { color:#6A4300; border-color:#8A5600; }
 
-  section { padding:88px 0; }
-  h2 { font-size:40px; letter-spacing:-0.02em; line-height:1.15; font-weight:800; margin-bottom:18px; }
-  h3 { font-size:22px; font-weight:800; letter-spacing:-0.02em; line-height:1.3; margin:32px 0 12px; }
-  .prose { max-width:42em; font-size:18px; color:#333; }
+  section { position:relative; padding:108px 0; }
+  .band-char { background:#1c1c1c; }
+  .band-cream { background:#FDF6E8; color:#1A1A1A; }
+  h2 { font-size:40px; letter-spacing:-0.02em; line-height:1.15; font-weight:800; margin-bottom:18px; color:#fff; }
+  .h-small { font-size:30px; max-width:16em; }
+  h3 { font-size:22px; font-weight:800; letter-spacing:-0.02em; line-height:1.3; margin:32px 0 12px; color:#fff; }
+  .prose { max-width:42em; font-size:18px; color:#ddd; }
+  .band-cream h2, .band-cream h3, .band-cream .prose, .band-cream li { color:#1A1A1A; }
   .prose p { margin:0 0 16px; }
   .prose p:last-child { margin-bottom:0; }
   .said { font-size:19px; font-weight:700; color:var(--ink); margin:0 0 10px; }
@@ -80,48 +91,63 @@
   .grey { background:#F6F6F4; }
 
   .ticks, .plain { list-style:none; margin:22px 0 0; max-width:44em; }
-  .ticks li, .plain li { position:relative; padding:0 0 14px 26px; font-size:18px; color:#333; }
+  .ticks li, .plain li { position:relative; padding:0 0 14px 26px; font-size:18px; color:#ddd; }
   .ticks li::before { content:""; position:absolute; left:0; top:0.55em; width:8px; height:8px; border-radius:50%; background:var(--gold); }
+  .band-cream .ticks li { color:#1A1A1A; }
 
   .weeks { display:grid; gap:14px; margin-top:28px; max-width:820px; }
-  .week { background:#fff; border:1px solid var(--line); border-left:5px solid var(--gold); border-radius:12px; padding:20px 24px; }
-  .week strong { display:block; font-size:13px; font-weight:800; letter-spacing:0.08em; text-transform:uppercase; color:#8A6200; margin-bottom:8px; }
-  .week p { margin:0; font-size:17px; color:#333; }
+  .week { background:#262626; border:0; border-radius:18px; padding:20px 24px; }
+  .week strong { display:block; font-size:13px; font-weight:800; letter-spacing:0.08em; text-transform:uppercase; color:var(--gold); margin-bottom:8px; }
+  .week p { margin:0; font-size:17px; color:#ddd; }
+  .band-cream .week { background:#fff; }
+  .band-cream .week p { color:#333; }
+  .band-cream .week strong { color:#8A6200; }
 
   .price-options { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin:22px 0; max-width:760px; }
-  .price-opt { background:#fff; border:1px solid var(--line); border-top:5px solid var(--gold); border-radius:12px; padding:22px 22px 18px; }
-  .soft .price-opt { background:#fff; }
-  .price-opt strong { display:block; font-size:18px; margin-bottom:8px; }
-  .price-opt p { margin:0; font-size:16px; color:#333; }
+  .price-opt { background:#262626; border:0; border-radius:18px; padding:22px 22px 18px; }
+  .price-opt strong { display:block; font-size:18px; margin-bottom:8px; color:#fff; }
+  .price-opt p { margin:0; font-size:16px; color:#ddd; }
+  .price-opt .uline { display:block; width:72px; height:8px; margin:0 0 12px; }
+
+  .promises { display:grid; grid-template-columns:repeat(3, 1fr); gap:16px; margin-top:28px; }
+  .promise { background:#262626; border-radius:20px; padding:22px 20px 20px; }
+  .promise svg.icon { width:34px; height:34px; display:block; margin-bottom:10px; }
+  .promise h3 { margin:0 0 4px; font-size:15px; letter-spacing:0.08em; color:var(--gold); }
+  .promise .uline { display:block; width:64px; height:8px; margin-bottom:12px; }
+  .promise p { margin:0; color:#ddd; font-size:16.5px; }
+  .bubbles { display:grid; grid-template-columns:repeat(3, 1fr); gap:16px; margin:28px 0; }
+  .bubbles p { margin:0; padding:16px 18px; border:1.5px solid rgba(251,176,22,.8); border-radius:22px 22px 22px 8px; background:#161616; color:#F6E7C1; font-weight:600; font-size:17px; line-height:1.35; }
+  .bubbles p:nth-child(even) { border-radius:22px 22px 8px 22px; }
 
   .split { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin-top:28px; }
-  .fit { background:#fff; border:1px solid var(--line); border-radius:12px; padding:26px 24px; }
-  .fit.yes { border-top:5px solid var(--gold); }
-  .fit.no { border-top:5px solid #C8C8C8; }
+  .fit { background:#262626; border:0; border-radius:18px; padding:26px 24px; }
+  .fit.yes { box-shadow:inset 0 4px 0 var(--gold); }
+  .fit.no { box-shadow:inset 0 4px 0 #5a5a5a; }
   .fit h3 { margin-top:0; }
   .fit ul { list-style:none; }
-  .fit li { position:relative; padding:7px 0 7px 22px; font-size:16.5px; color:#333; }
-  .fit.yes li::before { content:"+"; position:absolute; left:0; color:#8A6200; font-weight:800; }
-  .fit.no li::before { content:"\2212"; position:absolute; left:0; color:#888; font-weight:800; }
+  .fit li { position:relative; padding:7px 0 7px 22px; font-size:16.5px; color:#ddd; }
+  .fit.yes li::before { content:"+"; position:absolute; left:0; color:var(--gold); font-weight:800; }
+  .fit.no li::before { content:"\2212"; position:absolute; left:0; color:#aaa; font-weight:800; }
 
   .quotes { display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-top:28px; }
-  .quote { background:#fff; border:1px solid var(--line); border-top:4px solid var(--gold); border-radius:12px; padding:26px 24px 22px; display:flex; flex-direction:column; }
-  .quote blockquote { margin:0 0 18px; font-size:17px; line-height:1.45; flex:1; }
-  .quote .who { font-weight:800; font-size:15px; }
-  .quote .role { display:block; margin-top:2px; font-size:14px; font-weight:500; color:var(--grey); }
-  .kicker { font-size:16px; color:var(--grey); margin:-6px 0 0; }
+  .quote { background:#262626; border:0; border-radius:18px; padding:26px 24px 22px; display:flex; flex-direction:column; }
+  .quote blockquote { margin:0 0 18px; font-size:17px; line-height:1.45; flex:1; color:#eee; }
+  .quote .who { font-weight:800; font-size:15px; color:#fff; }
+  .quote .role { display:block; margin-top:2px; font-size:14px; font-weight:500; color:#b5b5b5; }
+  .kicker { font-size:16px; color:#c8c8c8; margin:-6px 0 0; }
 
   .about-grid { display:grid; grid-template-columns:minmax(260px,0.8fr) minmax(0,1.2fr); gap:48px; align-items:center; }
   .about-photo { width:100%; height:auto; border-radius:16px; }
 
   .faq { max-width:820px; margin:8px 0 0; }
-  .faq details { border-bottom:1px solid var(--line); }
-  .faq summary { list-style:none; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:18px; padding:18px 2px; font-size:18px; font-weight:700; line-height:1.35; }
+  .faq details { border-bottom:1px solid #333; }
+  .faq summary { list-style:none; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:18px; padding:18px 2px; font-size:18px; font-weight:700; line-height:1.35; color:#fff; }
   .faq summary::-webkit-details-marker { display:none; }
-  .faq summary::after { content:"+"; flex:none; width:30px; height:30px; border-radius:50%; background:var(--soft); color:#8A6200; font-size:22px; font-weight:600; line-height:30px; text-align:center; }
+  .faq summary::after { content:"+"; flex:none; width:30px; height:30px; border-radius:50%; background:#2a2a2a; color:var(--gold); font-size:22px; font-weight:600; line-height:30px; text-align:center; }
   .faq details[open] summary::after { content:"\2212"; background:var(--gold); color:var(--black); }
-  .faq summary:hover { color:#8A6200; }
-  .faq details p { font-size:16.5px; line-height:1.6; color:#444; padding:0 46px 18px 2px; max-width:68ch; }
+  .faq summary:hover { color:var(--gold); }
+  .faq details p { font-size:16.5px; line-height:1.6; color:#ccc; padding:0 46px 18px 2px; max-width:68ch; }
+  .faq details strong { color:#fff; }
 
   .close { background:var(--gold); text-align:center; padding:96px 0; }
   .close h2 { max-width:16em; margin-left:auto; margin-right:auto; }
@@ -136,7 +162,11 @@
 
   @media (max-width:1000px) {
     h1 { font-size:46px; }
-    .hero-grid, .price-options, .split, .quotes, .about-grid { grid-template-columns:1fr; }
+    .hero-grid, .price-options, .split, .quotes, .about-grid, .promises, .bubbles { grid-template-columns:1fr; }
+    .hero-art { min-height:0; display:flex; flex-direction:column; align-items:center; }
+    .hero-art picture { order:1; }
+    .hero-art picture, .hero-art img { width:min(260px, 72%); margin:0 auto 12px; }
+    .bubble { position:static; order:2; max-width:440px; width:100%; }
   }
   @media (max-width:760px) {
     body { font-size:16px; }
@@ -151,8 +181,10 @@
     h1 { font-size:36px; line-height:1.12; margin-bottom:16px; }
     .sub { font-size:18px; }
     .hero .btn, .close .btn { display:block; width:100%; }
-    .familiar { margin-top:28px; }
-    section { padding:56px 0; }
+    .hero-art { min-height:0; display:flex; flex-direction:column; align-items:center; margin-top:28px; padding:0; }
+    .hero-art picture, .hero-art img { width:220px; margin:0 auto 12px; }
+    .bubble { position:static; max-width:100%; width:100%; }
+    section { padding:72px 0; }
     h2 { font-size:30px; }
     .prose, .ticks li, .plain li { font-size:17px; }
     .faq details p { padding:0 0 16px; }
@@ -208,61 +240,95 @@
   <div class="wrap hero-grid">
     <div>
       <p class="eyebrow">Operator in Your Corner</p>
-      <h1>Everything still comes back to me.</h1>
+      <h1>Everything still comes <span class="mark">back to me.<svg class="squiggle" viewBox="0 0 180 12" aria-hidden="true" focusable="false"><path d="M2 8c18-6 28 4 44-1 16-5 24 6 42 1 16-4 28 5 46 0 14-4 22 3 40-2" fill="none" stroke="#FBB016" stroke-width="2" stroke-linecap="round"/></svg></span></h1>
       <p class="sub">If that's your week, nothing is wrong with you. The business grew faster than the way it runs. Operator in Your Corner is 1:1 support for business owners, to help your team take more of it off your desk.</p>
       <p class="cap">Places are limited to 3 business owners at a time, and 2 are open now. <span class="confirm">TO CONFIRM: Andy to check 2 places are still open</span></p>
       <a class="btn" href="https://book.andylee.me/lite/free-20-minute-call">Book a free 20-minute call</a>
       <p class="micro">Free, and no obligation. You'll leave with a clear next step either way.</p>
     </div>
-    <aside class="familiar" aria-label="Sound familiar?">
-      <h2>Sound familiar?</h2>
-      <ul>
-        <li>"It's quicker if I just do it myself."</li>
-        <li>"I couldn't tell you what they're all working on."</li>
-        <li>"I'll know if it was a good month when the accountant tells me."</li>
-        <li>"If I stepped away for a week, what would break?"</li>
-      </ul>
-    </aside>
+    <div class="hero-art">
+      <p class="bubble b1">"It's quicker if I just do it myself."</p>
+      <p class="bubble b2">"I couldn't tell you what they're all working on."</p>
+      <p class="bubble b3">"If I stepped away for a week, what would break?"</p>
+      <picture>
+        <source type="image/webp" srcset="/assets/responsive/operator-hero-d00f40a579f8-480.webp 480w, /assets/responsive/operator-hero-b7d6347a1991-720.webp 720w, /assets/responsive/operator-hero-b163fbc1e36b-960.webp 960w" sizes="(max-width: 1000px) 260px, 360px">
+        <img src="/assets/responsive/operator-hero-01dce706223b-720.png" srcset="/assets/responsive/operator-hero-e504b0d9edd2-480.png 480w, /assets/responsive/operator-hero-01dce706223b-720.png 720w, /assets/responsive/operator-hero-51a807e303dd-960.png 960w" sizes="(max-width: 1000px) 260px, 360px" width="2120" height="3070" alt="Cartoon of Andy Lee seated on a stool with a mug" decoding="async" fetchpriority="high">
+      </picture>
+    </div>
+  </div>
+  <svg class="spark spark-hero" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 2l2 8 8 2-8 2-2 8-2-8-8-2 8-2z" fill="#FBB016"/></svg>
+</section>
+
+<section class="band-char" id="reframe">
+  <div class="wrap">
+    <h2 class="h-small">There are a few ways people try to fix this</h2>
+    <div class="prose">
+      <p>Most business owners try to carry it themselves a bit longer, and the evenings get longer too.</p>
+      <p>Some think about hiring an operations manager, which is a big step when you don't yet know what's really holding things back.</p>
+      <p>Others look at a fractional COO who works set days inside the business, and wonder if they really want someone else in charge.</p>
+      <p>Operator in Your Corner works differently. It starts by finding the few things holding the business back, then helps your team fix them, with an experienced operator beside you.</p>
+    </div>
   </div>
 </section>
 
-<section id="thoughts">
+<section id="promises">
+  <div class="wrap">
+    <svg class="nudge" viewBox="0 0 48 28" aria-hidden="true" focusable="false"><path d="M2 14c10-8 16 8 26 0 6-5 10 2 18-1" fill="none" stroke="#FBB016" stroke-width="2" stroke-linecap="round"/><path d="M38 6l8 7-8 2" fill="none" stroke="#FBB016" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <p class="prose">Every business is different, and the Founder Review decides what comes first. These are the three things we usually aim for:</p>
+    <div class="promises">
+      <article class="promise">
+        <svg class="icon" viewBox="0 0 36 36" aria-hidden="true" focusable="false"><path d="M7 19c3 2 5 7 8 7 5-9 9-14 16-18" fill="none" stroke="#FBB016" stroke-width="2.2" stroke-linecap="round"/></svg>
+        <h3>DECISIONS</h3>
+        <svg class="uline" viewBox="0 0 72 8" aria-hidden="true" focusable="false"><path d="M2 5c10-3 16 3 26-1 8-3 14 3 24 0 6-2 10 2 16-1" fill="none" stroke="#FBB016" stroke-width="1.8" stroke-linecap="round"/></svg>
+        <p>Fewer decisions waiting on your desk, with a named person who owns them and clear limits.</p>
+      </article>
+      <article class="promise">
+        <svg class="icon" viewBox="0 0 36 36" aria-hidden="true" focusable="false"><circle cx="18" cy="18" r="11" fill="none" stroke="#FBB016" stroke-width="2"/><path d="M18 10v9l6 3" fill="none" stroke="#FBB016" stroke-width="2" stroke-linecap="round"/></svg>
+        <h3>RHYTHM</h3>
+        <svg class="uline" viewBox="0 0 72 8" aria-hidden="true" focusable="false"><path d="M2 5c10-3 16 3 26-1 8-3 14 3 24 0 6-2 10 2 16-1" fill="none" stroke="#FBB016" stroke-width="1.8" stroke-linecap="round"/></svg>
+        <p>A simple weekly meeting rhythm, and one place where the work is tracked, so you can see what's happening without asking.</p>
+      </article>
+      <article class="promise">
+        <svg class="icon" viewBox="0 0 36 36" aria-hidden="true" focusable="false"><path d="M6 26V16M14 26V10M22 26v-8M30 26V8" fill="none" stroke="#FBB016" stroke-width="2.2" stroke-linecap="round"/></svg>
+        <h3>NUMBERS</h3>
+        <svg class="uline" viewBox="0 0 72 8" aria-hidden="true" focusable="false"><path d="M2 5c10-3 16 3 26-1 8-3 14 3 24 0 6-2 10 2 16-1" fill="none" stroke="#FBB016" stroke-width="1.8" stroke-linecap="round"/></svg>
+        <p>A short dashboard with the numbers you actually check, so you know how the month is going without digging for them.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band-char" id="thoughts">
   <div class="wrap">
     <h2>The thoughts you don't say out loud</h2>
     <div class="prose">
       <p>The business is doing well. People are buying. And more of it runs through you than you'd like.</p>
-      <h3>When you're the answer to everything</h3>
-      <p class="said">"Can't someone else decide this? Why has it landed with me again?"</p>
-      <p class="said">"It's quicker if I just do it myself."</p>
-      <p>You redo something the team sent back, because explaining it again would take longer than fixing it.</p>
-      <p>Decisions wait for you, even the small ones.</p>
-      <h3>When you can't quite see what's going on</h3>
-      <p class="said">"They look busy. I couldn't tell you what they're working on."</p>
-      <p class="said">"I think it was a good month. I'll know when the accountant tells me."</p>
-      <p>Leads are coming in, but sales feel harder than they should.</p>
-      <p>A client asks for "one small thing" again. Nobody on the team wants to say no.</p>
-      <p>You hired someone good, and it still hasn't landed.</p>
-      <h3>When it's late and you're still thinking about it</h3>
-      <p class="said">"I need to have a word with them. I'll do it next week."</p>
-      <p>Thinking time happens on Sunday evening, if it happens at all. By then you're already running Monday in your head.</p>
-      <p>You have too many ideas, and you can't pick one.</p>
-      <p>And underneath it all, a quieter worry: if you stepped away for a week, what would break?</p>
+    </div>
+    <div class="bubbles">
+      <p>"Can't someone else decide this?"</p>
+      <p>"It's quicker if I just do it myself."</p>
+      <p>"I couldn't tell you what they're all working on."</p>
+      <p>"Was it a good month? The accountant will tell me."</p>
+      <p>"I need to have a word with them. Next week."</p>
+      <p>"If I stepped away for a week, what would break?"</p>
+    </div>
+    <div class="prose">
       <p>None of this means you're doing it wrong. The business grew, and the way it runs didn't get the chance to catch up. That's normal at this stage. It's usually fixable. And it's often fewer things than it feels like.</p>
     </div>
   </div>
 </section>
 
-<section class="soft" id="stakes">
+<section id="stakes">
   <div class="wrap">
     <h2>It doesn't usually fix itself</h2>
     <div class="prose">
       <p>As the business grows, more lands on you. The evenings get longer. Waiting for your answer can wear on good people too, and they're the ones you least want to lose.</p>
-      <p>You may have thought about hiring an operations manager, or a fractional COO, or just working harder for a while. All fair thoughts. The questions below answer how this is different.</p>
+      <p>The FAQ has answers on how this differs from hiring an operations manager or a fractional COO.</p>
     </div>
   </div>
 </section>
 
-<section id="guide">
+<section class="band-char" id="guide">
   <div class="wrap">
     <h2>You don't need someone to take over</h2>
     <div class="prose">
@@ -273,23 +339,21 @@
   </div>
 </section>
 
-<section class="soft" id="changes">
+<section class="band-cream" id="changes">
+  <svg class="spark spark-cream" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 3l1.6 6.4L24 11l-6.4 1.6L16 19l-1.6-6.4L8 11l6.4-1.6z" fill="#FBB016"/></svg>
   <div class="wrap">
-    <h2>What gets lighter</h2>
+    <h2>What gets <span class="mark">lighter<svg class="squiggle" viewBox="0 0 120 12" aria-hidden="true" focusable="false"><path d="M2 7c12-4 20 4 32-1 10-4 18 4 30 0 10-3 16 3 28-1" fill="none" stroke="#C4841A" stroke-width="2" stroke-linecap="round"/></svg></span></h2>
     <div class="prose">
-      <p>What we work on depends on what the Founder Review finds. It's often things like:</p>
+      <p>What we work on depends on what the Founder Review finds. As well as decisions, rhythm and numbers, it can include:</p>
     </div>
     <ul class="ticks">
-      <li>Decisions moving off your desk and onto the right person's, with clear limits.</li>
       <li>An offer and sales process that are easier to say yes to.</li>
-      <li>A simple weekly meeting rhythm, and one place where the work is tracked.</li>
-      <li>A short dashboard with the numbers you actually check, so you're not digging for them.</li>
       <li>A standard way to onboard new clients, so scope is clear from day one.</li>
       <li>Help with the hard conversations, including what to say.</li>
     </ul>
     <div class="prose" style="margin-top:22px;">
-      <p>Where it's quicker, I'll draft the process, the email or the brief myself. I won't run your team day to day. That stays with you and the people you've hired.</p>
-      <p>What we're aiming for is a business where fewer things need you. That's the goal, and it happens one change at a time.</p>
+      <p>Where it's quicker, I'll draft the process, the email or the brief myself. I won't run your team day to day.</p>
+      <p>What we're aiming for is a business where fewer things need you.</p>
     </div>
   </div>
 </section>
@@ -324,7 +388,7 @@
   </div>
 </section>
 
-<section class="soft" id="included">
+<section class="band-char" id="included">
   <div class="wrap">
     <h2>What you get each month</h2>
     <ul class="ticks">
@@ -362,7 +426,7 @@
   </div>
 </section>
 
-<section class="soft" id="fit">
+<section class="band-char" id="fit">
   <div class="wrap">
     <h2>Is this right for you?</h2>
     <div class="split">
@@ -426,7 +490,7 @@
   </div>
 </section>
 
-<section class="grey" id="about">
+<section class="band-char" id="about">
   <div class="wrap">
     <div class="about-grid">
       <picture><source type="image/webp" srcset="/assets/responsive/andy-family-yellow-640.webp 640w, /assets/responsive/andy-family-yellow-960.webp 960w, /assets/responsive/andy-family-yellow-1280.webp 1280w, /assets/responsive/andy-family-yellow-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 420px"><img class="about-photo" src="/assets/responsive/andy-family-yellow-960.jpg" srcset="/assets/responsive/andy-family-yellow-640.jpg 640w, /assets/responsive/andy-family-yellow-960.jpg 960w, /assets/responsive/andy-family-yellow-1280.jpg 1280w, /assets/responsive/andy-family-yellow-1600.jpg 1600w" sizes="(max-width: 760px) 92vw, 420px" width="1600" height="1200" alt="Andy Lee with his wife and son" loading="lazy" decoding="async"></picture>
@@ -446,47 +510,47 @@
     <div class="faq">
       <details>
         <summary>What happens on the free 20-minute call?</summary>
-        <p>We talk about what's going on in the business and what keeps landing back on your desk. I'll tell you plainly whether this looks like a fit. Either way, you'll leave with a clear next step. There's no obligation to go any further.</p>
+        <p><strong>We talk about what's going on in the business and what keeps landing back on your desk.</strong> I'll tell you plainly whether this looks like a fit. Either way, you'll leave with a clear next step. There's no obligation to go any further.</p>
       </details>
       <details>
         <summary>Have you built a business like mine yourself?</summary>
-        <p>No. I haven't founded and scaled a company like yours, and I won't pretend I have. I've spent most of my career working inside businesses, often right beside the founder, on the operating side. That's the part that turns your ideas into a team that delivers without everything coming back to you. It's also why we start with the Founder Review. You'll see whether I can find what's holding you back before you commit to anything longer.</p>
+        <p><strong>No.</strong> I haven't founded and scaled a company like yours, and I won't pretend I have. I've spent most of my career working inside businesses, often right beside the founder, on the operating side. That's the part that turns your ideas into a team that delivers without everything coming back to you. It's also why we start with the Founder Review. You'll see whether I can find what's holding you back before you commit to anything longer.</p>
       </details>
       <details>
         <summary>Is this the same as a fractional COO?</summary>
-        <p>It's close. A fractional COO usually works set days each week inside your business. I work beside you, mostly by message, with a weekly call and a couple of team meetings a month.</p>
+        <p><strong>It's close.</strong> A fractional COO usually works set days each week inside your business. I work beside you, mostly by message, with a weekly call and a couple of team meetings a month.</p>
       </details>
       <details>
         <summary>Will you take over running my team?</summary>
-        <p>No. Where it's quicker, I'll draft the process, the email or the brief myself. But I won't run your team day to day. That stays with you and the people you've hired. The aim is for fewer things to need you, not for them to need me.</p>
+        <p><strong>No. I won't run your team day to day.</strong> Where it's quicker, I'll draft the process, the email or the brief myself. That stays with you and the people you've hired. The aim is for fewer things to need you, not for them to need me.</p>
       </details>
       <details>
         <summary>How much of my time does it take?</summary>
-        <p>The weekly call is 45 minutes. It has an agenda, so it stays 45 minutes. There's a 30-minute review once a month, and messages fit around your week. The Founder Review asks a bit more at the start: a 90-minute first session, a 60-minute playback and a short form to fill in. Your team gives about 20 minutes each.</p>
+        <p><strong>The weekly call is 45 minutes.</strong> It has an agenda, so it stays 45 minutes. There's a 30-minute review once a month, and messages fit around your week. The Founder Review asks a bit more at the start: a 90-minute first session, a 60-minute playback and a short form to fill in. Your team gives about 20 minutes each.</p>
       </details>
       <details>
         <summary>How much does it cost?</summary>
-        <p>Everything starts with the Founder Review. After that there are two ways to work together: a flat monthly fee, or a lower monthly fee plus a share of the growth above a baseline we agree before we start. We go through both side by side at the end of the Founder Review, once we both know what the work involves. Both have a 3-month minimum, then run month to month with 30 days' notice.</p>
+        <p><strong>Everything starts with the Founder Review.</strong> After that there are two ways to work together: a flat monthly fee, or a lower monthly fee plus a share of the growth above a baseline we agree before we start. We go through both side by side at the end of the Founder Review, once we both know what the work involves. Both have a 3-month minimum, then run month to month with 30 days' notice.</p>
       </details>
       <details>
         <summary>What if the Founder Review shows I don't need you?</summary>
-        <p>Then I'll tell you. You keep the report and the 90-day plan either way.</p>
+        <p><strong>Then I'll tell you.</strong> You keep the report and the 90-day plan either way.</p>
       </details>
       <details>
         <summary>Do you guarantee results?</summary>
-        <p>No. I can't promise revenue numbers, and nobody honest can. What I can promise is a clear picture of what's holding the business back, a plan with owners and dates, and straight talk about whether I can help.</p>
+        <p><strong>No.</strong> I can't promise revenue numbers, and nobody honest can. What I can promise is a clear picture of what's holding the business back, a plan with owners and dates, and straight talk about whether I can help.</p>
       </details>
       <details>
         <summary>When do you reply to messages, and what if something's urgent?</summary>
-        <p>I reply within one working day, Monday to Thursday, between 10am and 4pm UK. If you message on a Thursday evening, you'll hear back on Monday. I don't work evenings or weekends, on purpose. It's a rhythm I'll probably be suggesting to you too. If something is urgent, put "urgent" at the top of your message and I'll look at it first in my next working window. Urgent means money or a client relationship is at risk today.</p>
+        <p><strong>I reply within one working day, Monday to Thursday, between 10am and 4pm UK.</strong> If you message on a Thursday evening, you'll hear back on Monday. I don't work evenings or weekends, on purpose. It's a rhythm I'll probably be suggesting to you too. If something is urgent, put "urgent" at the top of your message and I'll look at it first in my next working window. Urgent means money or a client relationship is at risk today.</p>
       </details>
       <details>
         <summary>What notice do I need to give?</summary>
-        <p>There's a 3-month minimum, so there's time to put the plan in place. After that it's month to month, with 30 days' notice.</p>
+        <p><strong>There's a 3-month minimum, so there's time to put the plan in place.</strong> After that it's month to month, with 30 days' notice.</p>
       </details>
       <details>
         <summary>Is it all online?</summary>
-        <p>Yes. Calls are on Zoom, so you can join from wherever you are.</p>
+        <p><strong>Yes.</strong> Calls are on Zoom, so you can join from wherever you are.</p>
       </details>
     </div>
   </div>
@@ -498,6 +562,7 @@
     <p>If you thought of it just now, that's a good place to start.</p>
     <p>Book a free 20-minute call. We'll look at what's going on, and I'll tell you plainly whether this is a fit. Either way, you'll leave with a clear next step.</p>
     <p>Places are limited to 3 business owners at a time, and 2 are open now. <span class="confirm">TO CONFIRM</span></p>
+    <p>You don't have to have it all worked out before we talk. Twenty minutes is plenty for a first conversation.</p>
     <a class="btn btn-dark" href="https://book.andylee.me/lite/free-20-minute-call">Book a free 20-minute call</a>
   </div>
 </section>
