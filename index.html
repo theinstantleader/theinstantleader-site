@@ -158,14 +158,7 @@
   .inside li::before { content:""; position:absolute; left:0; top:0.55em; width:8px; height:8px; border-radius:50%; background:var(--gold); }
   .inside strong { font-weight:700; color:var(--ink); }
 
-  .book-form { max-width:440px; }
-  .field { margin-bottom:14px; }
-  .book-form label { display:block; font-size:14px; font-weight:600; margin-bottom:6px; }
-  .book-form .opt { font-weight:500; color:var(--grey); }
-  .book-form input { display:block; width:100%; font-family:inherit; font-size:16px; line-height:1.4; color:var(--ink); background:#fff; border:1.5px solid #E2E2E2; border-radius:8px; padding:14px 16px; }
-  .book-form input:focus { border-color:var(--gold); outline:2px solid var(--gold); outline-offset:1px; }
-  .book-form .btn { margin-top:4px; }
-  .privacy { margin-top:14px; font-size:14.5px; color:var(--grey); max-width:48ch; }
+  .book-intro .btn { margin-top:22px; }
 
   .letter-col { max-width:680px; margin:0 auto; }
   .letter h2 { margin-bottom:28px; }
@@ -244,7 +237,7 @@
     .letter p:last-child { margin-bottom:0; }
     h1 { font-size:38px; line-height:1.1; margin-bottom:20px; }
     .sub { font-size:18px; margin-bottom:28px; }
-    .hero .btn, .close .btn, .book-form .btn { display:block; width:100%; }
+    .hero .btn, .close .btn, .book-intro .btn { display:block; width:100%; }
     section { padding:32px 0; }
     h2 { font-size:30px; }
     .vision h2 { font-size:32px; }
@@ -361,7 +354,6 @@
       "@type": "Book",
       "@id": "https://theinstantleader.com/book/#book",
       "name": "Congratulations! You've Just Become a Manager. Now What?",
-      "alternateName": "Congratulations! You've Just Become a Manager, Now What?",
       "author": {
         "@id": "https://theinstantleader.com/#andy-lee"
       },
@@ -369,7 +361,7 @@
       "inLanguage": "en-GB",
       "numberOfPages": 58,
       "isAccessibleForFree": true,
-      "description": "A short, free book for anyone stepping up to lead people for the first time. Inside are five simple frameworks you can use straight away.",
+      "description": "Just become a manager? Read Andy Lee's free book online, with five simple frameworks for hard conversations and your first weeks leading a team.",
       "offers": {
         "@type": "Offer",
         "price": "0",
@@ -460,7 +452,7 @@
           "name": "Is the book really free?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. You'll get it by email, and you'll join my email list at the same time. You can unsubscribe any time."
+            "text": "Yes. You can read the whole thing online, free, with no sign-up."
           }
         },
         {
@@ -541,7 +533,7 @@
       <p>That's the idea behind The Instant Leader. It was born out of my own experience and conversations with hundreds of other aspiring leaders. There have been many times when I questioned my own leadership, asking myself, "Who am I to lead others?"</p>
       <p>So if you've asked yourself that too, you're in good company.</p>
       <h3>Your next step</h3>
-      <p>A good place to begin is my book, "Congratulations! You've Just Become a Manager, Now What?", which shares five practical frameworks. Get it free below, and you'll join my email list at the same time.</p>
+      <p>A good place to begin is my book, "Congratulations! You've Just Become a Manager. Now What?", which shares five practical frameworks. You can read the whole thing free, with no sign-up.</p>
       <p>If more is being asked of you right now, don't wait until you feel ready. Start where you are. We'd be glad to have you with us.</p>
     </div>
   </div>
@@ -575,7 +567,7 @@
   <div class="wrap">
     <div class="book-layout">
       <figure class="book-cover">
-        <picture><source type="image/webp" srcset="/assets/responsive/book-spread-b2-480.webp 480w, /assets/responsive/book-spread-b2-720.webp 720w, /assets/responsive/book-spread-b2-960.webp 960w, /assets/responsive/book-spread-b2-1200.webp 1200w" sizes="(max-width: 760px) 92vw, 520px"><img src="/assets/responsive/book-spread-b2-720.jpg" srcset="/assets/responsive/book-spread-b2-480.jpg 480w, /assets/responsive/book-spread-b2-720.jpg 720w, /assets/responsive/book-spread-b2-960.jpg 960w, /assets/responsive/book-spread-b2-1200.jpg 1200w" sizes="(max-width: 760px) 92vw, 520px" width="1200" height="900" alt="Book spread: Congratulations! You've Just Become a Manager, Now What? by Andy Lee, open to the contents and the Influence Pyramid" loading="lazy" decoding="async"></picture>
+        <picture><source type="image/webp" srcset="/assets/responsive/book-spread-b2-480.webp 480w, /assets/responsive/book-spread-b2-720.webp 720w, /assets/responsive/book-spread-b2-960.webp 960w, /assets/responsive/book-spread-b2-1200.webp 1200w" sizes="(max-width: 760px) 92vw, 520px"><img src="/assets/responsive/book-spread-b2-720.jpg" srcset="/assets/responsive/book-spread-b2-480.jpg 480w, /assets/responsive/book-spread-b2-720.jpg 720w, /assets/responsive/book-spread-b2-960.jpg 960w, /assets/responsive/book-spread-b2-1200.jpg 1200w" sizes="(max-width: 760px) 92vw, 520px" width="1200" height="900" alt="Book spread: Congratulations! You've Just Become a Manager. Now What? by Andy Lee, open to the contents and the Influence Pyramid" loading="lazy" decoding="async"></picture>
         <blockquote class="book-quote">
           <div class="mark" aria-hidden="true">&ldquo;</div>
           <p>Authority comes with your role. Influence has to be earned.</p>
@@ -583,7 +575,8 @@
       </figure>
       <div class="book-intro">
         <h2>Stepping up to lead people? Start with the book.</h2>
-        <p>"Congratulations! You've Just Become a Manager, Now What?" is a short, free book for anyone stepping up to lead people for the first time. Inside are five simple frameworks you can use straight away, from handling the conversations you've been putting off to knowing what to focus on first. Pop your email in below and I'll send it to you, and you'll join my email list too.</p>
+        <p>"Congratulations! You've Just Become a Manager. Now What?" is a short, free book for anyone stepping up to lead people for the first time. Inside are five simple frameworks you can use straight away, from handling the conversations you've been putting off to knowing what to focus on first. You can read the whole thing here, free, with no sign-up.</p>
+        <a class="btn" href="/book/">Read the free book</a>
       </div>
       <div class="book-offer">
         <h3>What's inside</h3>
@@ -594,19 +587,6 @@
           <li><strong>The Influence Pyramid:</strong> build your influence on a base of trust.</li>
           <li><strong>The Weekly Leadership Rhythm:</strong> protect time each week so you lead on purpose.</li>
         </ul>
-        <!-- Awaiting the email platform. This form does not submit anywhere. -->
-        <form class="book-form" id="free-book-form" onsubmit="return false;">
-          <div class="field">
-            <label for="first-name">First name <span class="opt">(optional)</span></label>
-            <input id="first-name" name="first-name" type="text" autocomplete="given-name" maxlength="80">
-          </div>
-          <div class="field">
-            <label for="email">Email</label>
-            <input id="email" name="email" type="email" inputmode="email" autocomplete="email" required maxlength="254">
-          </div>
-          <button class="btn" type="submit">Send me the book</button>
-        </form>
-        <p class="privacy">You'll get the book by email and join my email list. Unsubscribe any time. I'll never share your email.</p>
       </div>
     </div>
   </div>
@@ -680,7 +660,7 @@
       </details>
       <details>
         <summary>Is the book really free?</summary>
-        <p>Yes. You'll get it by email, and you'll join my email list at the same time. You can unsubscribe any time.</p>
+        <p>Yes. You can read the whole thing online, free, with no sign-up.</p>
       </details>
       <details>
         <summary>What does it cost, and is there a commitment?</summary>
