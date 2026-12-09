@@ -3,29 +3,38 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Coach in Your Pocket | The Instant Leader</title>
-<meta name="description" content="Got a difficult conversation coming up? Talk it through with me first. Private one-to-one coaching for new and recently promoted managers, by message. £99 a month. Cancel any time.">
+<title>Coach in Your Pocket | 1:1 Manager Coaching by Message</title>
+<meta name="description" content="Private 1:1 coaching by message for new managers. Send a text, voice note or video and get a practical reply, usually within 3 hours. £99 a month.">
 <meta name="theme-color" content="#111111">
 <link rel="canonical" href="https://theinstantleader.com/coach-in-your-pocket">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://theinstantleader.com/coach-in-your-pocket">
-<meta property="og:title" content="Coach in Your Pocket | The Instant Leader">
-<meta property="og:description" content="Got a difficult conversation coming up? Talk it through with me first. Private one-to-one coaching for new and recently promoted managers, by message.">
-<meta property="og:image" content="https://theinstantleader.com/assets/coach/og-image.png">
+<meta property="og:title" content="Coach in Your Pocket | 1:1 Manager Coaching by Message">
+<meta property="og:description" content="Private 1:1 coaching by message for new managers. Send a text, voice note or video and get a practical reply, usually within 3 hours. £99 a month.">
+<meta property="og:image" content="https://theinstantleader.com/assets/og/coach-in-your-pocket.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Coach in Your Pocket. 1:1 manager coaching by message.">
 <meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Coach in Your Pocket | The Instant Leader">
-<meta name="twitter:description" content="Got a difficult conversation coming up? Talk it through with me first. Private one-to-one coaching for new managers, by message.">
+<meta name="twitter:title" content="Coach in Your Pocket | 1:1 Manager Coaching by Message">
+<meta name="twitter:description" content="Private 1:1 coaching by message for new managers. Send a text, voice note or video and get a practical reply, usually within 3 hours. £99 a month.">
+<meta name="twitter:image" content="https://theinstantleader.com/assets/og/coach-in-your-pocket.jpg">
+<meta name="twitter:image:alt" content="Coach in Your Pocket. 1:1 manager coaching by message.">
 <link rel="icon" href="/assets/favicon.png" type="image/png" sizes="32x32">
 <link rel="icon" href="/assets/favicons/favicon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/inter-latin-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-latin-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/fonts/inter.css">
 <style>
   :root { --gold:#FBB016; --black:#111111; --ink:#1A1A1A; --grey:#595959; --line:#EAEAEA; --soft:#FDF6E8; --tick:#00FA08; --cross:#FF2137; }
   * { box-sizing:border-box; margin:0; padding:0; }
   html { scroll-behavior:smooth; }
-  body { font-family:'Inter', Arial, system-ui, sans-serif; color:var(--ink); background:#fff; line-height:1.6; font-size:17px; -webkit-font-smoothing:antialiased; }
-  img { max-width:100%; display:block; }
+  body { font-family: Inter, "Inter Fallback", Arial, system-ui, sans-serif; color:var(--ink); background:#fff; line-height:1.6; font-size:17px; -webkit-font-smoothing:antialiased; }
+  img { max-width:100%; height:auto; display:block; }
+  picture { display:block; max-width:100%; }
+  .photo picture, .portrait picture { width:100%; height:100%; }
   .wrap { max-width:1120px; margin:0 auto; padding:0 40px; }
   a { color:inherit; }
   .gold { color:var(--gold); }
@@ -41,7 +50,7 @@
   header { background:var(--black); color:#fff; }
   header .wrap { display:flex; align-items:center; justify-content:space-between; gap:24px; min-height:76px; }
   .logo { display:flex; align-items:center; text-decoration:none; flex:none; }
-  .logo img { height:28px; width:auto; }
+  .logo img { height:28px; width:224px; aspect-ratio:575 / 72; }
   nav { display:flex; gap:28px; align-items:center; font-size:15px; font-weight:500; }
   nav a.navlink { color:#fff; text-decoration:none; opacity:.9; }
   nav a.navlink:hover { color:var(--gold); }
@@ -170,12 +179,12 @@
   @media (max-width:760px) {
     body { font-size:16px; }
     .wrap { padding:0 22px; }
-    header .wrap { min-height:64px; gap:8px; padding-left:12px; padding-right:12px; }
+    header .wrap { min-height:64px; gap:10px; padding-left:12px; padding-right:12px; }
     nav { gap:8px; }
     nav a.navlink:not(.articles-link) { display:none; }
     .articles-link { font-size:12px; white-space:nowrap; }
-    .logo img { height:16px; }
-    header .btn-sm { padding:8px 8px; font-size:11px; white-space:nowrap; }
+    .logo img { height:22px; width:176px; }
+    header .btn-sm { padding:9px 11px; font-size:12.5px; white-space:nowrap; }
     .hero { padding:56px 0 64px; }
     .hero .wrap, .about .wrap { grid-template-columns:1fr; gap:36px; }
     .hero .photo, .about .photo { max-width:280px; margin:0 auto; }
@@ -207,13 +216,194 @@
   .questions .wrap > .lead { text-align:center; margin-left:auto; margin-right:auto; }
   .questions .lead { width:100%; max-width:36em; display:block; }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://theinstantleader.com/#organization",
+      "name": "The Instant Leader",
+      "url": "https://theinstantleader.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://theinstantleader.com/assets/til-logo.png",
+        "width": 575,
+        "height": 72
+      },
+      "email": "andy@theinstantleader.com",
+      "founder": {
+        "@id": "https://theinstantleader.com/#andy-lee"
+      },
+      "sameAs": [
+        "https://open.spotify.com/show/2gZTAm0nn2XphJ9BcsnVK3",
+        "https://podcasts.apple.com/us/podcast/the-instant-leader/id1854213247",
+        "https://theinstantleader.substack.com"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://theinstantleader.com/#andy-lee",
+      "name": "Andy Lee",
+      "jobTitle": [
+        "Founder",
+        "Business and leadership coach",
+        "Author",
+        "Podcast host"
+      ],
+      "url": "https://theinstantleader.com/",
+      "image": "https://theinstantleader.com/assets/portraits/andy-beige-blazer.jpg",
+      "email": "andy@theinstantleader.com",
+      "worksFor": {
+        "@id": "https://theinstantleader.com/#organization"
+      },
+      "sameAs": [
+        "https://open.spotify.com/show/2gZTAm0nn2XphJ9BcsnVK3",
+        "https://podcasts.apple.com/us/podcast/the-instant-leader/id1854213247",
+        "https://theinstantleader.substack.com"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://theinstantleader.com/#website",
+      "name": "The Instant Leader",
+      "url": "https://theinstantleader.com/",
+      "inLanguage": "en-GB",
+      "publisher": {
+        "@id": "https://theinstantleader.com/#organization"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://theinstantleader.com/coach-in-your-pocket#service",
+      "name": "Coach in Your Pocket",
+      "serviceType": "1:1 manager coaching by message",
+      "url": "https://theinstantleader.com/coach-in-your-pocket",
+      "provider": {
+        "@id": "https://theinstantleader.com/#organization"
+      },
+      "description": "Private one-to-one coaching for new and recently promoted managers, by message. Text, voice note or short video. £99 a month. Cancel any time. Most replies come within 3 hours, and never later than 24 hours, Monday to Thursday.",
+      "offers": {
+        "@type": "Offer",
+        "price": "99",
+        "priceCurrency": "GBP",
+        "url": "https://theinstantleader.com/coach-in-your-pocket",
+        "description": "£99 a month. Cancel any time. Email within 14 days of the first payment for a full refund."
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://theinstantleader.com/coach-in-your-pocket#faq",
+      "url": "https://theinstantleader.com/coach-in-your-pocket",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How exactly does this work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You message me about a real situation at work, in your own words. Text, voice note or a short video. I reply within 24 hours at the very latest, Monday to Thursday. Most of the time, you'll hear back within 3 hours. Messages sent Friday to Sunday get a reply on Monday. I'll share how to think about it, what to focus on, and usually the actual wording you can use. You also get an optional 20-minute call each month if you want to talk something through live."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who is Coach in Your Pocket designed for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "New and recently promoted managers. People who were promoted for being good at the job and are now responsible for other people, without much guidance on how to do that well. If you've been managing a little longer than a year and still feel unsure or alone in the role, you're welcome too. The \"first year\" is a guideline, not a hard line."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if I'm completely new to getting support like this?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "That's most people who join. There's nothing to prepare and no right way to start. Send the first thing that's on your mind and we go from there."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is this the same as traditional coaching or counselling?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. This is practical guidance on work situations: conversations, decisions and team dynamics. It isn't therapy or counselling. If what you're dealing with needs that kind of support, I'll say so."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if I already have a mentor or someone I speak to for advice?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Good. Keep them. This works alongside a mentor rather than replacing one. The difference is speed and specificity. You get a considered reply on the actual situation, usually within 3 hours and within 24 hours at the very latest, Monday to Thursday, rather than waiting for the next catch-up. Messages sent Friday to Sunday get a reply on Monday."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is this real 1:1 coaching?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. It's me, personally, reading your message and writing the reply. No team answering for me, no templates, no AI answering on my behalf."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if it's not what I expected? How does cancelling work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If it isn't right for you, email me within 14 days of your first payment and I'll refund it in full. You can cancel whenever you like, using the billing link in your welcome email or by emailing andy@theinstantleader.com. You won't be charged again after that."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much time do I need to commit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "As much or as little as you need. Sending a message takes a couple of minutes. Reading a reply takes a few more. Some months you'll use it every week. Some months hardly at all. There's nothing to keep up with."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What's expected of me as someone using this coaching?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bring real situations, be honest about what's going on, and act on what we work through. I can help you think clearly and give you the words. Using them is on you."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I start today?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Once you've paid, you'll get a welcome email with a link to book a 20-minute onboarding call and the details to message me on WhatsApp. Send your first message whenever you're ready."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why start now rather than waiting?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because the situation you're dealing with right now is usually the one worth handling well. Waiting doesn't make the conversation easier. It just makes it later. That said, join when you're ready. There's no countdown and no fake urgency here."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Still have questions?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Email andy@theinstantleader.com and ask, or book a free 15-minute call. I'd rather you asked than guessed."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body>
 
 <header id="top">
   <div class="wrap">
     <a class="logo" href="/" aria-label="The Instant Leader home">
-      <img src="/assets/til-logo.png" alt="The Instant Leader" width="230" height="29">
+      <img src="/assets/responsive/til-logo-444.png" srcset="/assets/responsive/til-logo-256.png 256w, /assets/responsive/til-logo-444.png 444w" sizes="(max-width: 760px) 176px, 224px" alt="The Instant Leader" width="575" height="72" decoding="async">
     </a>
     <nav>
       <a class="navlink articles-link" href="/articles/">Articles</a>
@@ -227,13 +417,13 @@
   <div class="wrap">
     <div>
       <p class="eyebrow">Coach in Your Pocket · 1:1 support for new managers</p>
-      <h1>Got a difficult conversation coming up? <span class="gold">Talk it through with me first.</span></h1>
+      <h1>1:1 manager coaching <span class="gold">by message.</span></h1>
       <p class="sub">Send me what's going on, and I'll help you work out what to say and how to say it. Private one-to-one coaching for new and recently promoted managers, by message.</p>
       <a class="btn" data-ciyp-checkout href="https://buy.stripe.com/6oUbIUd3yfmGgk34im7ok03">Start Coach in Your Pocket</a>
       <p class="cap">£99 a month. Cancel any time.</p>
       <p class="sub-cta"><a href="https://book.andylee.me/lite/discovery-call">Questions first? Book a free 15-minute call</a></p>
     </div>
-    <div class="photo"><img src="/assets/coach/andy-profile.jpg" width="770" height="1023" alt="Andy Lee" loading="eager" decoding="async"></div>
+    <div class="photo"><picture><source type="image/webp" srcset="/assets/responsive/andy-profile-400.webp 400w, /assets/responsive/andy-profile-600.webp 600w, /assets/responsive/andy-profile-770.webp 770w" sizes="(max-width: 760px) 280px, 380px"><img src="/assets/responsive/andy-profile-600.jpg" srcset="/assets/responsive/andy-profile-400.jpg 400w, /assets/responsive/andy-profile-600.jpg 600w, /assets/responsive/andy-profile-770.jpg 770w" sizes="(max-width: 760px) 280px, 380px" width="770" height="1023" alt="Andy Lee" loading="eager" decoding="async" fetchpriority="high"></picture></div>
   </div>
 </section>
 
@@ -267,7 +457,7 @@
         </div>
       </div>
       <div class="mock">
-        <img src="/assets/coach/hero-product-mockup.png" width="1248" height="832" alt="Message-based coaching on your phone" loading="lazy" decoding="async">
+        <picture><source type="image/webp" srcset="/assets/responsive/hero-product-mockup-640.webp 640w, /assets/responsive/hero-product-mockup-960.webp 960w, /assets/responsive/hero-product-mockup-1248.webp 1248w" sizes="(max-width: 860px) 92vw, 460px"><img src="/assets/responsive/hero-product-mockup-960.jpg" srcset="/assets/responsive/hero-product-mockup-640.jpg 640w, /assets/responsive/hero-product-mockup-960.jpg 960w, /assets/responsive/hero-product-mockup-1248.jpg 1248w" sizes="(max-width: 860px) 92vw, 460px" width="1248" height="832" alt="Message-based coaching on your phone" loading="lazy" decoding="async"></picture>
       </div>
     </div>
 
@@ -333,7 +523,7 @@
 
 <section class="about" id="about">
   <div class="wrap">
-    <div class="photo"><img src="/assets/coach/andy-profile.jpg" width="770" height="1023" alt="Andy Lee" loading="lazy" decoding="async"></div>
+    <div class="photo"><picture><source type="image/webp" srcset="/assets/responsive/andy-profile-400.webp 400w, /assets/responsive/andy-profile-600.webp 600w, /assets/responsive/andy-profile-770.webp 770w" sizes="(max-width: 760px) 280px, 380px"><img src="/assets/responsive/andy-profile-600.jpg" srcset="/assets/responsive/andy-profile-400.jpg 400w, /assets/responsive/andy-profile-600.jpg 600w, /assets/responsive/andy-profile-770.jpg 770w" sizes="(max-width: 760px) 280px, 380px" width="770" height="1023" alt="Andy Lee" loading="lazy" decoding="async"></picture></div>
     <div>
       <h2>Hey, I'm <span class="gold">Andy Lee</span></h2>
       <p>I created Coach in Your Pocket for people who suddenly find themselves responsible for others, without having been properly shown how to manage.</p>
@@ -384,7 +574,7 @@
         <p>I expect you'll know quickly whether this is helping. Bring a real situation, see the kind of guidance you get, and decide for yourself. If it isn't right for you, email me within 14 days of your first payment and I'll refund it in full. After that, there's still no minimum term, so you can cancel any time.</p>
       </div>
       <div class="badge-wrap">
-        <img src="/assets/coach/guarantee-badge.png" width="1024" height="1024" alt="14 day money-back guarantee badge" loading="lazy" decoding="async">
+        <picture><source type="image/webp" srcset="/assets/responsive/guarantee-badge-320.webp 320w, /assets/responsive/guarantee-badge-480.webp 480w, /assets/responsive/guarantee-badge-640.webp 640w, /assets/responsive/guarantee-badge-1024.webp 1024w" sizes="(max-width: 760px) 220px, 280px"><img src="/assets/responsive/guarantee-badge-480.jpg" srcset="/assets/responsive/guarantee-badge-320.jpg 320w, /assets/responsive/guarantee-badge-480.jpg 480w, /assets/responsive/guarantee-badge-640.jpg 640w, /assets/responsive/guarantee-badge-1024.jpg 1024w" sizes="(max-width: 760px) 220px, 280px" width="1024" height="1024" alt="14 day money-back guarantee badge" loading="lazy" decoding="async"></picture>
       </div>
     </div>
   </div>
@@ -430,21 +620,21 @@
     <p class="lead">This isn't for everyone, and it's better for both of us to be clear about that upfront.</p>
     <div class="split">
       <div class="fit-card yes">
-        <h3><img src="/assets/coach/tick.svg" width="22" height="22" alt="" aria-hidden="true"> Who this is for</h3>
+        <h3><img src="/assets/coach/tick.svg" width="22" height="22" alt="" aria-hidden="true" loading="lazy" decoding="async"> Who this is for</h3>
         <ul>
-          <li><img src="/assets/coach/tick.svg" width="22" height="22" alt="" aria-hidden="true"><span>New and recently promoted managers who want a trusted coach to talk through real workplace challenges. Conflict, feedback, delegation, team dynamics.</span></li>
-          <li><img src="/assets/coach/tick.svg" width="22" height="22" alt="" aria-hidden="true"><span>People who feel unsure in the role and want clarity. You're willing to ask questions, try new approaches and learn through real situations.</span></li>
-          <li><img src="/assets/coach/tick.svg" width="22" height="22" alt="" aria-hidden="true"><span>People who value honest, practical feedback. Straight answers and clear next steps, not fluffy theory.</span></li>
+          <li><img src="/assets/coach/tick.svg" width="22" height="22" alt="" aria-hidden="true" loading="lazy" decoding="async"><span>New and recently promoted managers who want a trusted coach to talk through real workplace challenges. Conflict, feedback, delegation, team dynamics.</span></li>
+          <li><img src="/assets/coach/tick.svg" width="22" height="22" alt="" aria-hidden="true" loading="lazy" decoding="async"><span>People who feel unsure in the role and want clarity. You're willing to ask questions, try new approaches and learn through real situations.</span></li>
+          <li><img src="/assets/coach/tick.svg" width="22" height="22" alt="" aria-hidden="true" loading="lazy" decoding="async"><span>People who value honest, practical feedback. Straight answers and clear next steps, not fluffy theory.</span></li>
         </ul>
       </div>
       <div class="fit-card no">
-        <h3><img src="/assets/coach/cross.svg" width="22" height="22" alt="" aria-hidden="true"> Who this is not for</h3>
+        <h3><img src="/assets/coach/cross.svg" width="22" height="22" alt="" aria-hidden="true" loading="lazy" decoding="async"> Who this is not for</h3>
         <ul>
-          <li><img src="/assets/coach/cross.svg" width="22" height="22" alt="" aria-hidden="true"><span>Anyone expecting instant results without putting anything in. Growth takes consistency and a willingness to try things.</span></li>
-          <li><img src="/assets/coach/cross.svg" width="22" height="22" alt="" aria-hidden="true"><span>People who want passive content rather than real coaching. This is not a course to watch. You need to bring your real challenges.</span></li>
-          <li><img src="/assets/coach/cross.svg" width="22" height="22" alt="" aria-hidden="true"><span>Those looking for someone to do the work for them. I can guide you, support you and help you think clearly. You still need to take the action.</span></li>
-          <li><img src="/assets/coach/cross.svg" width="22" height="22" alt="" aria-hidden="true"><span>People who don't want honest feedback. If you're not open to looking at what's working and what isn't, you won't get much from this.</span></li>
-          <li><img src="/assets/coach/cross.svg" width="22" height="22" alt="" aria-hidden="true"><span>Anyone looking for guaranteed outcomes. Coaching helps you grow. Your results still depend on your follow-through.</span></li>
+          <li><img src="/assets/coach/cross.svg" width="22" height="22" alt="" aria-hidden="true" loading="lazy" decoding="async"><span>Anyone expecting instant results without putting anything in. Growth takes consistency and a willingness to try things.</span></li>
+          <li><img src="/assets/coach/cross.svg" width="22" height="22" alt="" aria-hidden="true" loading="lazy" decoding="async"><span>People who want passive content rather than real coaching. This is not a course to watch. You need to bring your real challenges.</span></li>
+          <li><img src="/assets/coach/cross.svg" width="22" height="22" alt="" aria-hidden="true" loading="lazy" decoding="async"><span>Those looking for someone to do the work for them. I can guide you, support you and help you think clearly. You still need to take the action.</span></li>
+          <li><img src="/assets/coach/cross.svg" width="22" height="22" alt="" aria-hidden="true" loading="lazy" decoding="async"><span>People who don't want honest feedback. If you're not open to looking at what's working and what isn't, you won't get much from this.</span></li>
+          <li><img src="/assets/coach/cross.svg" width="22" height="22" alt="" aria-hidden="true" loading="lazy" decoding="async"><span>Anyone looking for guaranteed outcomes. Coaching helps you grow. Your results still depend on your follow-through.</span></li>
         </ul>
       </div>
     </div>

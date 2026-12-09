@@ -3,29 +3,38 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Operator in Your Corner | The Instant Leader</title>
-<meta name="description" content="1:1 support for founders and CEOs. Andy Lee works beside you as an experienced operator, finds what's holding the business back, and helps your team fix it. Book a free 20-minute call.">
+<title>Operator in Your Corner | 1:1 Support for Founders</title>
+<meta name="description" content="1:1 support for founders and CEOs. Andy Lee works beside you, finds what's holding the business back and helps your team fix it. Book a free 20-min call.">
 <meta name="theme-color" content="#111111">
 <link rel="canonical" href="https://theinstantleader.com/operator">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://theinstantleader.com/operator">
-<meta property="og:title" content="Operator in Your Corner | The Instant Leader">
-<meta property="og:description" content="1:1 support for founders and CEOs. Someone experienced beside you, so less of the business has to run through you.">
-<meta property="og:image" content="https://theinstantleader.com/assets/til-main-logo.png">
+<meta property="og:title" content="Operator in Your Corner | 1:1 Support for Founders">
+<meta property="og:description" content="1:1 support for founders and CEOs. Andy Lee works beside you, finds what's holding the business back and helps your team fix it. Book a free 20-min call.">
+<meta property="og:image" content="https://theinstantleader.com/assets/og/operator.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Operator in Your Corner. 1:1 support for founders.">
 <meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Operator in Your Corner | The Instant Leader">
-<meta name="twitter:description" content="1:1 support for founders and CEOs. Someone experienced beside you, so less of the business has to run through you.">
+<meta name="twitter:title" content="Operator in Your Corner | 1:1 Support for Founders">
+<meta name="twitter:description" content="1:1 support for founders and CEOs. Andy Lee works beside you, finds what's holding the business back and helps your team fix it. Book a free 20-min call.">
+<meta name="twitter:image" content="https://theinstantleader.com/assets/og/operator.jpg">
+<meta name="twitter:image:alt" content="Operator in Your Corner. 1:1 support for founders.">
 <link rel="icon" href="/assets/favicon.png" type="image/png" sizes="32x32">
 <link rel="icon" href="/assets/favicons/favicon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/inter-latin-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-latin-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/fonts/inter.css">
 <style>
   :root { --gold:#FBB016; --black:#111111; --ink:#1A1A1A; --grey:#595959; --line:#EAEAEA; --soft:#FDF6E8; }
   * { box-sizing:border-box; margin:0; padding:0; }
   html { scroll-behavior:smooth; }
-  body { font-family:'Inter', Arial, system-ui, sans-serif; color:var(--ink); background:#fff; line-height:1.6; font-size:17px; -webkit-font-smoothing:antialiased; }
-  img { max-width:100%; display:block; }
+  body { font-family: Inter, "Inter Fallback", Arial, system-ui, sans-serif; color:var(--ink); background:#fff; line-height:1.6; font-size:17px; -webkit-font-smoothing:antialiased; }
+  img { max-width:100%; height:auto; display:block; }
+  picture { display:block; max-width:100%; }
+  .photo picture, .portrait picture { width:100%; height:100%; }
   .wrap { max-width:1120px; margin:0 auto; padding:0 40px; }
   a { color:inherit; }
 
@@ -38,7 +47,7 @@
   header { background:var(--black); color:#fff; }
   header .wrap { display:flex; align-items:center; justify-content:space-between; gap:24px; min-height:76px; }
   .logo { display:flex; align-items:center; text-decoration:none; flex:none; }
-  .logo img { height:28px; width:auto; }
+  .logo img { height:28px; width:224px; aspect-ratio:575 / 72; }
   nav { display:flex; gap:28px; align-items:center; font-size:15px; font-weight:500; }
   nav a.navlink { color:#fff; text-decoration:none; opacity:.9; }
   nav a.navlink:hover { color:var(--gold); }
@@ -140,12 +149,12 @@
   @media (max-width:760px) {
     body { font-size:16px; }
     .wrap { padding:0 22px; }
-    header .wrap { min-height:64px; gap:8px; padding-left:12px; padding-right:12px; }
+    header .wrap { min-height:64px; gap:10px; padding-left:12px; padding-right:12px; }
     nav { gap:8px; }
     nav a.navlink:not(.articles-link) { display:none; }
     .articles-link { font-size:12px; white-space:nowrap; }
-    .logo img { height:16px; }
-    header .btn-sm { padding:8px 8px; font-size:11px; white-space:nowrap; }
+    .logo img { height:22px; width:176px; }
+    header .btn-sm { padding:9px 11px; font-size:12.5px; white-space:nowrap; }
     .hero { padding:56px 0 64px; }
     .hero .wrap, .about .wrap { grid-template-columns:1fr; gap:36px; }
     .hero .photo, .about .photo { max-width:260px; margin:0 auto; }
@@ -165,13 +174,155 @@
     footer .wrap { flex-direction:column; align-items:flex-start; }
   }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://theinstantleader.com/#organization",
+      "name": "The Instant Leader",
+      "url": "https://theinstantleader.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://theinstantleader.com/assets/til-logo.png",
+        "width": 575,
+        "height": 72
+      },
+      "email": "andy@theinstantleader.com",
+      "founder": {
+        "@id": "https://theinstantleader.com/#andy-lee"
+      },
+      "sameAs": [
+        "https://open.spotify.com/show/2gZTAm0nn2XphJ9BcsnVK3",
+        "https://podcasts.apple.com/us/podcast/the-instant-leader/id1854213247",
+        "https://theinstantleader.substack.com"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://theinstantleader.com/#andy-lee",
+      "name": "Andy Lee",
+      "jobTitle": [
+        "Founder",
+        "Business and leadership coach",
+        "Author",
+        "Podcast host"
+      ],
+      "url": "https://theinstantleader.com/",
+      "image": "https://theinstantleader.com/assets/portraits/andy-beige-blazer.jpg",
+      "email": "andy@theinstantleader.com",
+      "worksFor": {
+        "@id": "https://theinstantleader.com/#organization"
+      },
+      "sameAs": [
+        "https://open.spotify.com/show/2gZTAm0nn2XphJ9BcsnVK3",
+        "https://podcasts.apple.com/us/podcast/the-instant-leader/id1854213247",
+        "https://theinstantleader.substack.com"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://theinstantleader.com/#website",
+      "name": "The Instant Leader",
+      "url": "https://theinstantleader.com/",
+      "inLanguage": "en-GB",
+      "publisher": {
+        "@id": "https://theinstantleader.com/#organization"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://theinstantleader.com/operator#service",
+      "name": "Operator in Your Corner",
+      "serviceType": "1:1 support for founders and CEOs",
+      "url": "https://theinstantleader.com/operator",
+      "provider": {
+        "@id": "https://theinstantleader.com/#organization"
+      },
+      "description": "1:1 support for founders and CEOs. Andy Lee works beside you, finds the few things holding the business back and helps your team fix them. The price is agreed after the Founder Review: a flat monthly fee, or a lower monthly fee plus a share of the growth."
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://theinstantleader.com/operator#faq",
+      "url": "https://theinstantleader.com/operator",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Have you built a business like mine yourself?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. I haven't founded and scaled a company like yours, and I won't pretend I have. I've spent most of my 20+ years working inside businesses, often right beside the founder, on the operating side. That's the part that turns your ideas into a team that delivers without everything coming back to you. It's also why we start with the Founder Review. You'll see whether I can find what's holding you back before you commit to anything longer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much of my time does it take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The weekly call is 45 minutes. It has an agenda, so it stays 45 minutes. There's a 30-minute review once a month, and messages fit around your week. The Founder Review asks a bit more at the start. There's a 90-minute first session and a 60-minute playback, plus a short form to fill in. Your team gives about 20 minutes each."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When do you reply to messages?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Monday to Thursday, between 10am and 4pm UK. I reply within one working day. Send things whenever suits you. If you message on a Thursday evening, you'll hear back on Monday. I don't work evenings or weekends, on purpose. It's a rhythm I'll probably be suggesting to you too."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if something's urgent?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Put \"urgent\" at the top of your message and I'll look at it first in my next working window. Urgent means money or a client relationship is at risk today."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What notice do I need to give?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There's a 3-month minimum, so there's time to put the plan in place. After that it's month to month, with 30 days' notice."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if the Founder Review shows I don't need you?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Then I'll tell you. You keep the report and the 90-day plan either way."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is this the same as a fractional COO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It's close. A fractional COO usually works set days each week inside your business. I work beside you, mostly by message, with a weekly call and a couple of team meetings a month."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it all online?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Calls are on Zoom, so you can join from wherever you are."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body>
 
 <header id="top">
   <div class="wrap">
     <a class="logo" href="/" aria-label="The Instant Leader home">
-      <img src="/assets/til-logo.png" alt="The Instant Leader" width="230" height="29">
+      <img src="/assets/responsive/til-logo-444.png" srcset="/assets/responsive/til-logo-256.png 256w, /assets/responsive/til-logo-444.png 444w" sizes="(max-width: 760px) 176px, 224px" alt="The Instant Leader" width="575" height="72" decoding="async">
     </a>
     <nav>
       <a class="navlink" href="#about">About Andy</a>
@@ -186,12 +337,12 @@
   <div class="wrap">
     <div>
       <p class="eyebrow">Operator in Your Corner</p>
-      <h1>Someone experienced beside you, so less of the business has to run through you.</h1>
+      <h1>1:1 support for founders.</h1>
       <p class="sub">1:1 support for founders and CEOs. I work beside you, find the few things holding the business back and help your team fix them quickly.</p>
       <p class="cap">I work with 3 founders at a time, and 2 places are open now.</p>
       <a class="btn" href="https://book.andylee.me/lite/free-20-minute-call">Book a free 20-minute call</a>
     </div>
-    <div class="photo"><img src="/assets/portraits/andy-beige-blazer.jpg" width="900" height="1124" alt="Andy Lee" loading="eager" decoding="async"></div>
+    <div class="photo"><picture><source type="image/webp" srcset="/assets/responsive/andy-beige-blazer-400.webp 400w, /assets/responsive/andy-beige-blazer-600.webp 600w, /assets/responsive/andy-beige-blazer-900.webp 900w" sizes="(max-width: 760px) 260px, 360px"><img src="/assets/responsive/andy-beige-blazer-600.jpg" srcset="/assets/responsive/andy-beige-blazer-400.jpg 400w, /assets/responsive/andy-beige-blazer-600.jpg 600w, /assets/responsive/andy-beige-blazer-900.jpg 900w" sizes="(max-width: 760px) 260px, 360px" width="900" height="1124" alt="Andy Lee" loading="eager" decoding="async" fetchpriority="high"></picture></div>
   </div>
 </section>
 
@@ -333,7 +484,7 @@
 
 <section class="about grey-band" id="about">
   <div class="wrap">
-    <div class="photo"><img src="/assets/portraits/andy-beige-blazer.jpg" width="900" height="1124" alt="Andy Lee" loading="lazy" decoding="async"></div>
+    <div class="photo"><picture><source type="image/webp" srcset="/assets/responsive/andy-beige-blazer-400.webp 400w, /assets/responsive/andy-beige-blazer-600.webp 600w, /assets/responsive/andy-beige-blazer-900.webp 900w" sizes="(max-width: 760px) 260px, 360px"><img src="/assets/responsive/andy-beige-blazer-600.jpg" srcset="/assets/responsive/andy-beige-blazer-400.jpg 400w, /assets/responsive/andy-beige-blazer-600.jpg 600w, /assets/responsive/andy-beige-blazer-900.jpg 900w" sizes="(max-width: 760px) 260px, 360px" width="900" height="1124" alt="Andy Lee" loading="lazy" decoding="async"></picture></div>
     <div>
       <h2>About Andy</h2>
       <p>Andy Lee is a business and leadership coach and runs The Instant Leader. He has 20+ years of experience and has spent most of his career working with people at every level of a company, including founders. He's had thousands of conversations with leaders across different industries and has spoken at numerous events.</p>

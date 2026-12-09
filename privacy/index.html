@@ -7,11 +7,13 @@
   <meta name="robots" content="noindex">
   <link rel="canonical" href="https://theinstantleader.com/privacy">
   <link rel="icon" href="/assets/favicon.png" type="image/png" sizes="32x32">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="preload" href="/assets/fonts/inter-latin-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-latin-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/fonts/inter.css">
   <style>
 :root { --gold:#FBB016; --black:#111111; --ink:#1A1A1A; --grey:#595959; --line:#EAEAEA; --soft:#FDF6E8; }
 * { box-sizing:border-box; margin:0; padding:0; }
-body { font-family:'Inter', Arial, system-ui, sans-serif; color:var(--ink); background:#fff; line-height:1.65; font-size:17px; -webkit-font-smoothing:antialiased; }
+body { font-family: Inter, "Inter Fallback", Arial, system-ui, sans-serif; color:var(--ink); background:#fff; line-height:1.65; font-size:17px; -webkit-font-smoothing:antialiased; }
 img { max-width:100%; display:block; }
 a { color:inherit; }
 .wrap { max-width:800px; margin:0 auto; padding:0 28px; }
@@ -46,7 +48,7 @@ footer .links a:hover { color:var(--gold); }
 <body>
   <header>
     <div class="bar">
-      <a href="/" aria-label="The Instant Leader home"><img src="/assets/til-logo.png" alt="The Instant Leader" width="230" height="29"></a>
+      <a href="/" aria-label="The Instant Leader home"><img src="/assets/responsive/til-logo-444.png" srcset="/assets/responsive/til-logo-256.png 256w, /assets/responsive/til-logo-444.png 444w" sizes="(max-width: 760px) 176px, 224px" alt="The Instant Leader" width="575" height="72" decoding="async"></a>
       <a class="home" href="/articles/">Articles</a>
       <a class="home" href="/">Back to home</a>
     </div>
