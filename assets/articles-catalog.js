@@ -1,5 +1,6 @@
 /* Article directory. Edit labels and the articles in each theme here.
    Each article belongs to exactly one theme.
+   excerpt is the card hook. tag is the topic pill. Change those two when the wording changes.
    words and minutes are written by scripts/reading-times.js. */
 const ARTICLE_THEMES = [
   {

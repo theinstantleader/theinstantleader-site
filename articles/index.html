@@ -114,7 +114,9 @@
     heading.id = "label-" + theme.id;
     heading.appendChild(icon(theme.id));
     heading.appendChild(document.createTextNode(theme.label));
-    section.appendChild(heading);
+    var head = document.createElement("div");
+    head.className = "theme-head";
+    head.appendChild(heading);
 
     var grid = document.createElement("div");
     grid.className = "directory-cards";
@@ -160,7 +162,6 @@
       card.appendChild(excerpt);
       grid.appendChild(card);
     });
-    section.appendChild(grid);
     if (bands[theme.id]) {
       var photo = bands[theme.id];
       var figure = document.createElement("figure");
@@ -180,8 +181,10 @@
       picture.appendChild(source);
       picture.appendChild(image);
       figure.appendChild(picture);
-      section.appendChild(figure);
+      head.appendChild(figure);
     }
+    section.appendChild(head);
+    section.appendChild(grid);
     list.appendChild(section);
   });
 
