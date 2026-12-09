@@ -3,27 +3,37 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>You’ve Just Become a Manager | The Instant Leader</title>
-<meta name="description" content="You’ve Just Become a Manager — The 5 Frameworks for First-Time Managers by Andy Lee. Flip through the book online.">
+<title>Free Book for New Managers | 5 Frameworks | Andy Lee</title>
+<meta name="description" content="Just become a manager? Get Andy Lee's free book, with five simple frameworks for hard conversations and your first weeks leading a team. Sent by email.">
 <meta name="theme-color" content="#111111">
 <link rel="canonical" href="https://theinstantleader.com/book/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://theinstantleader.com/book/">
-<meta property="og:title" content="You’ve Just Become a Manager | The Instant Leader">
-<meta property="og:description" content="The 5 Frameworks for First-Time Managers by Andy Lee. Flip through the book online.">
-<meta property="og:image" content="https://theinstantleader.com/book/pages/page-01.jpg">
+<meta property="og:title" content="Free Book for New Managers | 5 Frameworks | Andy Lee">
+<meta property="og:description" content="Just become a manager? Get Andy Lee's free book, with five simple frameworks for hard conversations and your first weeks leading a team. Sent by email.">
+<meta property="og:image" content="https://theinstantleader.com/assets/og/book.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Free book for new managers. Five frameworks by Andy Lee.">
 <meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Book for New Managers | 5 Frameworks | Andy Lee">
+<meta name="twitter:description" content="Just become a manager? Get Andy Lee's free book, with five simple frameworks for hard conversations and your first weeks leading a team. Sent by email.">
+<meta name="twitter:image" content="https://theinstantleader.com/assets/og/book.jpg">
+<meta name="twitter:image:alt" content="Free book for new managers. Five frameworks by Andy Lee.">
 <link rel="icon" href="/assets/favicon.png" type="image/png" sizes="32x32">
 <link rel="icon" href="/assets/favicons/favicon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/inter-latin-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-latin-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/fonts/inter.css">
 <link rel="stylesheet" href="./vendor/page-flip.css">
 <style>
   :root { --gold:#FBB016; --black:#111111; --ink:#1A1A1A; --grey:#595959; --line:#EAEAEA; }
   * { box-sizing:border-box; margin:0; padding:0; }
-  html, body { height:100%; }
+  html, body { min-height:100%; }
   body {
-    font-family:'Inter', Arial, system-ui, sans-serif;
+    font-family: Inter, "Inter Fallback", Arial, system-ui, sans-serif;
     color:#fff;
     background:var(--black);
     -webkit-font-smoothing:antialiased;
@@ -48,7 +58,7 @@
     gap:16px;
   }
   .logo { display:flex; align-items:center; text-decoration:none; flex:none; }
-  .logo img { height:26px; width:auto; }
+  .logo img { height:26px; width:208px; aspect-ratio:575 / 72; }
   .title-block { flex:1; min-width:0; text-align:center; }
   .title-block h1 {
     font-size:15px;
@@ -80,12 +90,13 @@
   }
   .home:hover { color:var(--gold); border-color:var(--gold); opacity:1; }
 
+  .intro { width:min(720px, 100%); margin:0 auto; text-align:center; color:#D9D9D9; font-size:15px; line-height:1.55; }
   main {
     flex:1;
     display:flex;
     flex-direction:column;
     align-items:center;
-    justify-content:center;
+    justify-content:flex-start;
     padding:20px 16px 12px;
     gap:16px;
     min-height:0;
@@ -164,15 +175,97 @@
     .controls button { min-width:72px; padding:10px 12px; }
   }
 </style>
+<link rel="preload" as="image" href="./pages/page-01.webp" type="image/webp" fetchpriority="high">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://theinstantleader.com/#organization",
+      "name": "The Instant Leader",
+      "url": "https://theinstantleader.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://theinstantleader.com/assets/til-logo.png",
+        "width": 575,
+        "height": 72
+      },
+      "email": "andy@theinstantleader.com",
+      "founder": {
+        "@id": "https://theinstantleader.com/#andy-lee"
+      },
+      "sameAs": [
+        "https://open.spotify.com/show/2gZTAm0nn2XphJ9BcsnVK3",
+        "https://podcasts.apple.com/us/podcast/the-instant-leader/id1854213247",
+        "https://theinstantleader.substack.com"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://theinstantleader.com/#andy-lee",
+      "name": "Andy Lee",
+      "jobTitle": [
+        "Founder",
+        "Business and leadership coach",
+        "Author",
+        "Podcast host"
+      ],
+      "url": "https://theinstantleader.com/",
+      "image": "https://theinstantleader.com/assets/portraits/andy-beige-blazer.jpg",
+      "email": "andy@theinstantleader.com",
+      "worksFor": {
+        "@id": "https://theinstantleader.com/#organization"
+      },
+      "sameAs": [
+        "https://open.spotify.com/show/2gZTAm0nn2XphJ9BcsnVK3",
+        "https://podcasts.apple.com/us/podcast/the-instant-leader/id1854213247",
+        "https://theinstantleader.substack.com"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://theinstantleader.com/#website",
+      "name": "The Instant Leader",
+      "url": "https://theinstantleader.com/",
+      "inLanguage": "en-GB",
+      "publisher": {
+        "@id": "https://theinstantleader.com/#organization"
+      }
+    },
+    {
+      "@type": "Book",
+      "@id": "https://theinstantleader.com/book/#book",
+      "name": "Congratulations! You've Just Become a Manager. Now What?",
+      "alternateName": "Congratulations! You've Just Become a Manager, Now What?",
+      "author": {
+        "@id": "https://theinstantleader.com/#andy-lee"
+      },
+      "url": "https://theinstantleader.com/book/",
+      "inLanguage": "en-GB",
+      "numberOfPages": 58,
+      "isAccessibleForFree": true,
+      "description": "A short, free book for anyone stepping up to lead people for the first time. Inside are five simple frameworks you can use straight away.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "GBP",
+        "availability": "https://schema.org/InStock",
+        "url": "https://theinstantleader.com/book/"
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <header>
   <div class="bar">
     <a class="logo" href="/" aria-label="The Instant Leader home">
-      <img src="/assets/til-logo.png" alt="The Instant Leader" width="140" height="28">
+      <img src="/assets/responsive/til-logo-444.png" srcset="/assets/responsive/til-logo-256.png 256w, /assets/responsive/til-logo-444.png 444w" sizes="(max-width: 760px) 176px, 224px" alt="The Instant Leader" width="575" height="72" decoding="async">
     </a>
     <div class="title-block">
-      <h1>You’ve Just Become a Manager</h1>
+      <h1>Free book for new managers</h1>
       <div class="sub">The 5 Frameworks for First-Time Managers · Andy Lee</div>
     </div>
     <a class="home" href="/">Home</a>
@@ -180,6 +273,7 @@
 </header>
 
 <main>
+  <p class="intro">"Congratulations! You've Just Become a Manager, Now What?" is a short, free book for anyone stepping up to lead people for the first time. Inside are five simple frameworks you can use straight away, from handling the conversations you've been putting off to knowing what to focus on first. Pop your email in below and I'll send it to you, and you'll join my email list too.</p>
   <div id="book-wrap">
     <div id="book" aria-label="Book flip viewer"></div>
   </div>
@@ -199,10 +293,15 @@
 <script>
 (function () {
   var TOTAL = 58;
+  var pageExt = 'jpg';
+  try {
+    var probe = document.createElement('canvas');
+    if (probe.toDataURL('image/webp').indexOf('data:image/webp') === 0) pageExt = 'webp';
+  } catch (err) {}
   var pages = [];
   for (var i = 1; i <= TOTAL; i++) {
     var n = (i < 10 ? '0' : '') + i;
-    pages.push('./pages/page-' + n + '.jpg');
+    pages.push('./pages/page-' + n + '.' + pageExt);
   }
 
   var el = document.getElementById('book');
