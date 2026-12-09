@@ -9,5 +9,5 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Fail if a CSS or JS reference hash is stale
+      - name: Fail if a CSS, JS, or hashed image reference is stale
         run: node scripts/check-asset-versions.js --check

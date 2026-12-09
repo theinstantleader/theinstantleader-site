@@ -106,6 +106,9 @@
   .hero { background:var(--black); color:#fff; padding:108px 0 116px; }
   h1 { font-size:58px; line-height:1.08; letter-spacing:-0.025em; font-weight:800; margin-bottom:26px; max-width:16em; }
   h1 em { font-style:normal; color:var(--gold); }
+  @media (max-width:699px) {
+    .br-desk { display:none; }
+  }
   .sub { font-size:20px; color:#D9D9D9; max-width:36em; margin-bottom:36px; }
 
   section { padding:96px 0; }
@@ -147,7 +150,7 @@
   #faq .wrap { position:relative; }
   .andy-thinking { height:320px; width:auto; left:832px; right:auto; top:72px; }
   .close { position:relative; }
-  .andy-phone { height:280px; width:auto; left:calc(50% + 312px); right:auto; bottom:0; }
+  .andy-phone { height:280px; width:auto; left:calc(50% + 312px); right:auto; top:50%; transform:translateY(-50%); }
   .book-intro { grid-area:intro; }
   .book-offer { grid-area:offer; }
   .book-intro p { font-size:18px; color:#333; max-width:62ch; }
@@ -253,7 +256,7 @@
     .book-cover { max-width:100%; margin-inline:auto; align-self:auto; gap:0; }
     .book-quote { margin:24px 0 0; max-width:none; }
     .book-quote p { font-size:22px; max-width:16em; }
-    .andy-phone { position:static; display:block; height:150px; width:auto; margin:0 auto 16px; }
+    .andy-phone { position:static; display:block; height:150px; width:auto; margin:0 auto 16px; top:auto; transform:none; }
     .faq { margin-top:20px; }
     .faq summary { font-size:17px; padding:16px 0; }
     .close { padding:32px 0 40px; }
@@ -507,7 +510,7 @@
 <main>
 <section class="hero" id="hero">
   <div class="wrap">
-    <h1>Grow into every new <em>leadership role</em> life hands you.</h1>
+    <h1>Grow into every new<br class="br-desk"> <em>leadership role</em> life hands you.</h1>
     <p class="sub">Whether you're leading at work or anywhere else life needs you, you get practical tools to lead well right where you are.</p>
     <a class="btn" href="#free-book">Get the free book</a>
   </div>
@@ -569,7 +572,7 @@
   <div class="wrap">
     <div class="book-layout">
       <figure class="book-cover">
-        <picture><source type="image/webp" srcset="/assets/responsive/book-spread-b2-480.webp 480w, /assets/responsive/book-spread-b2-720.webp 720w, /assets/responsive/book-spread-b2-960.webp 960w, /assets/responsive/book-spread-b2-1200.webp 1200w" sizes="(max-width: 760px) 92vw, 520px"><img src="/assets/responsive/book-spread-b2-720.png" srcset="/assets/responsive/book-spread-b2-480.png 480w, /assets/responsive/book-spread-b2-720.png 720w, /assets/responsive/book-spread-b2-960.png 960w, /assets/responsive/book-spread-b2-1200.png 1200w" sizes="(max-width: 760px) 92vw, 520px" width="1200" height="900" alt="Book spread: Congratulations! You've Just Become a Manager. Now What? by Andy Lee, open to the contents and the Influence Pyramid" loading="lazy" decoding="async"></picture>
+        <picture><source type="image/webp" srcset="/assets/responsive/book-spread-0325037243b8-480.webp 480w, /assets/responsive/book-spread-0f49a45c39cf-720.webp 720w, /assets/responsive/book-spread-f778e82680e4-960.webp 960w, /assets/responsive/book-spread-f0f3a55b27f8-1200.webp 1200w" sizes="(max-width: 760px) 92vw, 520px"><img src="/assets/responsive/book-spread-4f05853504b5-720.png" srcset="/assets/responsive/book-spread-ab49519fc971-480.png 480w, /assets/responsive/book-spread-4f05853504b5-720.png 720w, /assets/responsive/book-spread-a4714e29dd51-960.png 960w, /assets/responsive/book-spread-d504c6f40e3f-1200.png 1200w" sizes="(max-width: 760px) 92vw, 520px" width="1200" height="900" alt="Book spread: Congratulations! You've Just Become a Manager. Now What? by Andy Lee, open to the contents and the Influence Pyramid" loading="lazy" decoding="async"></picture>
         <blockquote class="book-quote">
           <div class="mark" aria-hidden="true">&ldquo;</div>
           <p>Authority comes with your role. Influence has to be earned.</p>

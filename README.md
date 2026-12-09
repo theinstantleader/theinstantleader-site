@@ -47,6 +47,10 @@ python3 -m http.server 8787
 
 Then open http://127.0.0.1:8787/
 
+## When an image changes
+
+Stylesheets and scripts get a `?v=` content hash, so a changed file is a new address. Images and fonts are cached for a year under the filename itself. Replacing an image in place leaves browsers on the old file. Save the new image under a new name that includes its 12-character content hash, for example `book-spread-4f05853504b5-720.png`, and point the page at that name. `node scripts/check-asset-versions.js --check` fails if one of those hashes does not match the file.
+
 ## Booking link
 
 Every "Book a free 20-minute call" button goes to:
