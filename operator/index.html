@@ -175,10 +175,10 @@
   .fit.no li::before { background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'><path d='M5 5l10 10M15 5L5 15' fill='none' stroke='%23ef4444' stroke-width='2.4' stroke-linecap='round'/></svg>"); }
   .close-grid { display:grid; grid-template-columns:minmax(0,1.1fr) minmax(180px,.7fr); gap:24px; align-items:center; text-align:left; }
   .close-grid .btn { display:inline-block; width:auto; }
-  .phone-art { position:relative; }
-  .phone-art img { width:min(220px, 100%); height:auto; margin-left:auto; }
-  .say { position:absolute; left:0; top:8px; max-width:180px; background:#111; color:#F6E7C1; border:1.5px solid #FBB016; border-radius:16px; padding:10px 12px; font-weight:700; font-size:14px; }
-  .say::after { content:""; position:absolute; right:-14px; bottom:12px; border:7px solid transparent; border-left-color:#FBB016; }
+  .phone-art { position:relative; min-height:280px; }
+  .phone-art picture, .phone-art img { width:180px; height:auto; margin-left:auto; margin-top:78px; display:block; }
+  .close .say { position:absolute; left:0; top:0; width:176px; max-width:176px; margin:0; padding:10px 12px; background:#FFF8E8; color:#111; border:1.5px solid #111; border-radius:16px; font-size:14px; font-weight:700; line-height:1.35; text-align:left; z-index:2; }
+  .close .say::after { content:""; position:absolute; right:22px; bottom:-12px; width:0; height:0; border:7px solid transparent; border-top-color:#111; }
 
   .split { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin-top:28px; }
   .fit { background:#262626; border:0; border-radius:18px; padding:26px 24px; }
@@ -210,9 +210,9 @@
   .faq details p { font-size:16.5px; line-height:1.6; color:#ccc; padding:0 46px 18px 2px; max-width:68ch; }
   .faq details strong { color:#fff; }
 
-  .close { background:var(--gold); text-align:center; padding:96px 0; }
-  .close h2 { max-width:16em; margin-left:auto; margin-right:auto; }
-  .close p { font-size:18px; color:var(--black); max-width:38em; margin:0 auto 16px; }
+  .close { background:var(--gold); text-align:left; padding:96px 0; color:#111; }
+  .close h2 { max-width:16em; margin-left:0; margin-right:0; color:#111; }
+  .close p { font-size:18px; color:#111; max-width:38em; margin:0 0 16px; }
   .close .btn { margin-top:12px; }
 
   footer { background:var(--black); color:#A0A0A0; padding:48px 0; font-size:14px; }
@@ -221,6 +221,10 @@
   footer .links a { color:#fff; text-decoration:none; }
   footer .links a:hover { color:var(--gold); }
 
+  @media (max-width:1180px) {
+    .hero-art picture, .hero-art img { width:220px; }
+    .bubble { max-width:128px; font-size:13px; }
+  }
   @media (max-width:1000px) {
     h1 { font-size:46px; }
     .hero-grid, .price-options, .split, .quotes, .about-grid, .promises, .bubbles { grid-template-columns:1fr; }
@@ -252,8 +256,9 @@
     .flow li:not(:last-child)::after { right:auto; left:18px; top:auto; bottom:-14px; transform:rotate(90deg); }
     .trail { right:auto; left:24px; bottom:-18px; }
     .close-grid .btn { display:block; width:100%; }
-    .say { position:static; max-width:100%; margin-bottom:10px; }
-    .say::after { display:none; }
+    .phone-art { min-height:0; }
+    .phone-art picture, .phone-art img { width:170px; margin:6px 0 0 28px; }
+    .close .say { position:relative; top:auto; left:auto; display:inline-block; width:auto; max-width:240px; margin:0 0 2px; }
     h2 { font-size:30px; }
     .prose, .ticks li, .plain li { font-size:17px; }
     .faq details p { padding:0 0 16px; }
