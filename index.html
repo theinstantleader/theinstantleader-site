@@ -103,7 +103,11 @@
   nav a.navlink:hover { color:var(--gold); }
   .spotify-mark { width:16px; height:16px; flex:none; display:block; }
 
-  .hero { background:var(--black); color:#fff; padding:108px 0 116px; }
+  .hero { background:var(--black); color:#fff; padding:72px 0 80px; }
+  .hero-grid { display:grid; grid-template-columns:minmax(0,1.15fr) minmax(240px,0.75fr); gap:12px; align-items:center; }
+  .hero-art { display:flex; align-items:center; justify-content:flex-start; }
+  .hero-art picture { width:300px; max-width:100%; }
+  .hero-art img { width:100%; height:auto; object-fit:contain; display:block; }
   h1 { font-size:58px; line-height:1.08; letter-spacing:-0.025em; font-weight:800; margin-bottom:26px; max-width:16em; }
   h1 em { font-style:normal; color:var(--gold); }
   @media (max-width:699px) {
@@ -237,6 +241,9 @@
     .logo img { height:16px; width:128px; }
     header .btn-sm { padding:7px 8px; font-size:11px; white-space:nowrap; }
     .hero { padding:48px 0 32px; }
+    .hero-grid { grid-template-columns:1fr; }
+    .hero-art { justify-content:center; margin-top:28px; }
+    .hero-art picture { width:min(220px, 62%); margin:0 auto; }
     .letter p:last-child { margin-bottom:0; }
     h1 { font-size:38px; line-height:1.1; margin-bottom:20px; }
     .sub { font-size:18px; margin-bottom:28px; }
@@ -509,10 +516,18 @@
 
 <main>
 <section class="hero" id="hero">
-  <div class="wrap">
-    <h1>Grow into every new<br class="br-desk"> <em>leadership role</em> life hands you.</h1>
-    <p class="sub">Whether you're leading at work or anywhere else life needs you, you get practical tools to lead well right where you are.</p>
-    <a class="btn" href="#free-book">Get the free book</a>
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Grow into every new<br class="br-desk"> <em>leadership role</em> life hands you.</h1>
+      <p class="sub">Whether you're leading at work or anywhere else life needs you, you get practical tools to lead well right where you are.</p>
+      <a class="btn" href="#free-book">Get the free book</a>
+    </div>
+    <div class="hero-art">
+      <picture>
+        <source type="image/webp" srcset="/assets/responsive/andy-welcome-2f901e5f8971-480.webp 480w, /assets/responsive/andy-welcome-a3a9b8b89cff-720.webp 720w, /assets/responsive/andy-welcome-942f0af97576-864.webp 864w" sizes="(max-width: 760px) 220px, 300px">
+        <img src="/assets/responsive/andy-welcome-32621770ee9d-720.png" srcset="/assets/responsive/andy-welcome-1b231f37c83d-480.png 480w, /assets/responsive/andy-welcome-32621770ee9d-720.png 720w, /assets/responsive/andy-welcome-c26e94f34cbb-864.png 864w" sizes="(max-width: 760px) 220px, 300px" width="864" height="1152" alt="Cartoon of Andy Lee welcoming you" decoding="async" fetchpriority="high">
+      </picture>
+    </div>
   </div>
 </section>
 
