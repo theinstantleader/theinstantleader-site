@@ -54,24 +54,18 @@
   .spotify-mark { width:16px; height:16px; flex:none; display:block; }
 
   .hero { position:relative; background:#111; color:#fff; padding:88px 0 72px; overflow:hidden; }
-  .hero-grid { display:grid; grid-template-columns:minmax(0,1.05fr) minmax(300px,0.95fr); gap:28px; align-items:center; }
+  .hero-grid { display:grid; grid-template-columns:minmax(0,1.25fr) minmax(220px,0.7fr); gap:8px; align-items:center; }
   .eyebrow { font-size:13px; font-weight:800; letter-spacing:0.12em; text-transform:uppercase; color:var(--gold); margin-bottom:18px; }
   h1 { font-size:44px; line-height:1.12; letter-spacing:-0.03em; font-weight:800; margin-bottom:22px; max-width:14em; }
+  h1 .you { color:var(--gold); }
+  h1 .keep { white-space:nowrap; }
   .mark { position:relative; display:inline-block; }
   .squiggle { position:absolute; left:0; right:0; bottom:-8px; width:100%; height:10px; }
   .sub { font-size:20px; color:#D9D9D9; max-width:36em; margin-bottom:22px; }
   .cap { font-size:16px; color:#C8C8C8; max-width:40em; margin-bottom:28px; }
   .micro { margin-top:14px; font-size:15px; color:#B5B5B5; max-width:36em; }
-  .hero-art { position:relative; min-height:460px; }
-  .hero-art picture, .hero-art img { width:300px; height:auto; margin-left:auto; display:block; }
-  .bubble { position:absolute; z-index:2; max-width:168px; margin:0; padding:10px 12px; border:1.5px solid #FBB016; border-radius:16px; background:#161616; color:#F6E7C1; font-size:14px; font-weight:600; line-height:1.35; }
-  .bubble::after { content:""; position:absolute; width:0; height:0; border:8px solid transparent; }
-  .b1 { top:18px; left:0; }
-  .b1::after { right:-15px; top:16px; border-left-color:#FBB016; }
-  .b2 { top:38%; left:0; }
-  .b2::after { right:-15px; bottom:14px; border-left-color:#FBB016; }
-  .b3 { bottom:46px; left:8px; }
-  .b3::after { right:-15px; top:14px; border-left-color:#FBB016; }
+  .hero-art { position:relative; min-height:0; display:flex; align-items:center; justify-content:flex-start; }
+  .hero-art picture, .hero-art img { width:280px; height:auto; margin:0; display:block; }
   .spark { position:absolute; width:28px; height:28px; pointer-events:none; }
   .spark-hero { top:28px; right:36px; }
   .spark-cream { top:22px; right:28px; }
@@ -133,13 +127,27 @@
   .trail i:nth-child(1) { width:8px; height:8px; left:8px; top:0; }
   .trail i:nth-child(2) { width:13px; height:13px; left:5px; top:16px; }
   .trail i:nth-child(3) { width:20px; height:20px; left:1px; top:32px; }
-  .days { list-style:none; margin:8px 0 0; border-left:2px solid #3a3a3a; }
-  .days li { position:relative; padding:0 0 22px 22px; }
-  .days li::before { content:""; position:absolute; left:-7px; top:6px; width:12px; height:12px; border-radius:50%; background:var(--gold); }
-  .days strong { display:block; color:var(--gold); font-size:13px; letter-spacing:0.06em; text-transform:uppercase; margin-bottom:4px; }
-  .days p { margin:0; color:#ddd; }
-  .lane { margin:18px 0 8px; }
-  .lane svg { width:100%; height:auto; display:block; }
+  .week-cards { list-style:none; display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:18px 0 12px; }
+  .week-cards li { background:#262626; border-radius:16px; padding:16px 18px; }
+  .week-cards strong, .week-close h3 { display:block; color:var(--gold); font-size:13px; letter-spacing:0.06em; text-transform:uppercase; margin:0 0 6px; }
+  .week-cards p, .week-close p { margin:0; color:#ddd; }
+  .week-close { display:grid; gap:12px; }
+  .week-close article { background:#2a2418; border-left:4px solid var(--gold); border-radius:14px; padding:16px 18px; }
+  .week-close p { color:#fff; }
+  .letter-band { background:#111; padding:12px 0 88px; }
+  .letter { max-width:800px; margin:0 auto; background:#FDF6E8; color:#1A1A1A; border-radius:18px; border-top:6px solid var(--gold); padding:36px 42px 32px; box-shadow:0 18px 40px rgba(0,0,0,.28); }
+  .letter h2 { color:#1A1A1A; font-size:34px; max-width:16em; }
+  .letter .salute { font-weight:700; }
+  .letter p { font-size:17.5px; line-height:1.65; margin:0 0 14px; color:#2a2418; }
+  .letter .eyebrow { color:var(--gold); }
+  .letter-bubbles { display:grid; grid-template-columns:1fr 1fr; gap:16px 14px; margin:6px 0 28px; }
+  .letter-bubbles p { position:relative; margin:0; padding:12px 14px; border:1.5px solid #FBB016; border-radius:16px; background:#161616; color:#F6E7C1; font-weight:600; font-size:15.5px; line-height:1.35; }
+  .letter .sign { font-family:"Homemade Apple", cursive; font-size:40px; line-height:1.2; font-weight:400; color:#1A1A1A; margin:18px 0 0; }
+  @font-face { font-family:"Homemade Apple"; src:url("/assets/fonts/homemade-apple-bbaa96c741ca.woff2") format("woff2"); font-weight:400; font-style:normal; font-display:swap; }
+  .lanes { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin:22px 0 8px; }
+  .lane-card { background:#1a1a1a; border-radius:18px; padding:16px 16px 14px; }
+  .lane-card svg { width:100%; height:auto; display:block; }
+  .lane-card p { margin:10px 0 0; color:#FBB016; font-weight:800; font-size:15px; letter-spacing:0.02em; }
   .corner { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:22px; }
   .corner article { border-radius:20px; padding:24px 22px; }
   .corner .in { background:#123524; color:#e9fff3; }
@@ -175,10 +183,8 @@
   .fit.no li::before { background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'><path d='M5 5l10 10M15 5L5 15' fill='none' stroke='%23ef4444' stroke-width='2.4' stroke-linecap='round'/></svg>"); }
   .close-grid { display:grid; grid-template-columns:minmax(0,1.1fr) minmax(180px,.7fr); gap:24px; align-items:center; text-align:left; }
   .close-grid .btn { display:inline-block; width:auto; }
-  .phone-art { position:relative; min-height:280px; }
-  .phone-art picture, .phone-art img { width:180px; height:auto; margin-left:auto; margin-top:78px; display:block; }
-  .close .say { position:absolute; left:0; top:0; width:176px; max-width:176px; margin:0; padding:10px 12px; background:#FFF8E8; color:#111; border:1.5px solid #111; border-radius:16px; font-size:14px; font-weight:700; line-height:1.35; text-align:left; z-index:2; }
-  .close .say::after { content:""; position:absolute; right:22px; bottom:-12px; width:0; height:0; border:7px solid transparent; border-top-color:#111; }
+  .phone-art { position:relative; min-height:0; display:flex; align-items:center; justify-content:flex-start; }
+  .phone-art picture, .phone-art img { width:168px; height:auto; margin:0; display:block; }
 
   .split { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin-top:28px; }
   .fit { background:#262626; border:0; border-radius:18px; padding:26px 24px; }
@@ -186,19 +192,26 @@
   .fit.no { box-shadow:inset 0 4px 0 #5a5a5a; }
   .fit h3 { margin-top:0; }
   .fit ul { list-style:none; }
-  .fit li { position:relative; padding:7px 0 7px 22px; font-size:16.5px; color:#ddd; }
-  .fit.yes li::before { content:"+"; position:absolute; left:0; color:var(--gold); font-weight:800; }
-  .fit.no li::before { content:"\2212"; position:absolute; left:0; color:#aaa; font-weight:800; }
+  .fit li { position:relative; padding:7px 0; font-size:16.5px; color:#ddd; }
 
   .quotes { display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-top:28px; }
-  .quote { background:#262626; border:0; border-radius:18px; padding:26px 24px 22px; display:flex; flex-direction:column; }
+  .quote { border:0; border-radius:18px; border-top:5px solid var(--gold); padding:22px 22px 18px; display:flex; flex-direction:column; background:#2a2214; }
+  .quote:nth-child(2) { background:#14241c; border-top-color:#4ade80; }
+  .quote:nth-child(3) { background:#2a1c14; border-top-color:#fb923c; }
+  .quote:nth-child(4) { background:#1c1828; border-top-color:#c084fc; }
   .quote blockquote { margin:0 0 18px; font-size:17px; line-height:1.45; flex:1; color:#eee; }
-  .quote .who { font-weight:800; font-size:15px; color:#fff; }
-  .quote .role { display:block; margin-top:2px; font-size:14px; font-weight:500; color:#b5b5b5; }
+  .quote blockquote::before { content:"\201C"; display:block; font-family:Georgia, "Times New Roman", serif; font-size:64px; line-height:.7; color:var(--gold); margin:0 0 8px; }
+  .quote figcaption { display:flex; align-items:center; gap:12px; }
+  .avatar { width:46px; height:46px; flex:none; border-radius:50%; background:#3a3328; display:block; }
+  .avatar svg { width:46px; height:46px; display:block; }
+  .quote .who { font-weight:800; font-size:15px; color:#fff; margin:0; }
+  .quote .role { display:block; margin-top:2px; font-size:14px; font-weight:500; color:#d2d2d2; }
   .kicker { font-size:16px; color:#c8c8c8; margin:-6px 0 0; }
 
-  .about-grid { display:grid; grid-template-columns:minmax(260px,0.8fr) minmax(0,1.2fr); gap:48px; align-items:center; }
-  .about-photo { width:100%; height:auto; border-radius:16px; }
+  #about { background:#3a342e; }
+  .about-grid { display:grid; grid-template-columns:minmax(240px,0.72fr) minmax(0,1.28fr); gap:40px; align-items:center; }
+  .about-photo { width:100%; height:auto; border-radius:24px 24px 24px 72px; box-shadow:16px 16px 0 #FBB016; }
+  .about-copy { border-left:4px solid var(--gold); padding:6px 4px 6px 22px; }
 
   .faq { max-width:820px; margin:8px 0 0; }
   .faq details { border-bottom:1px solid #333; }
@@ -222,8 +235,7 @@
   footer .links a:hover { color:var(--gold); }
 
   @media (max-width:1180px) {
-    .hero-art picture, .hero-art img { width:220px; }
-    .bubble { max-width:128px; font-size:13px; }
+    .hero-art picture, .hero-art img { width:240px; }
   }
   @media (max-width:1080px) and (min-width:1001px) {
     h1 { font-size:40px; }
@@ -231,11 +243,8 @@
   @media (max-width:1000px) {
     h1 { font-size:46px; }
     .hero-grid, .price-options, .split, .quotes, .about-grid, .promises, .bubbles { grid-template-columns:1fr; }
-    .hero-art { min-height:0; display:flex; flex-direction:column; align-items:center; gap:10px; }
-    .hero-art picture { order:1; }
+    .hero-art { min-height:0; display:flex; justify-content:center; }
     .hero-art picture, .hero-art img { width:min(240px, 70%); margin:8px auto; }
-    .bubble { position:static; order:2; max-width:100%; width:100%; }
-    .bubble::after { display:none; }
   }
   @media (max-width:760px) {
     body { font-size:16px; }
@@ -250,20 +259,22 @@
     h1 { font-size:36px; line-height:1.12; margin-bottom:16px; }
     .sub { font-size:18px; }
     .hero .btn, .close .btn { display:block; width:100%; }
-    .hero-art { min-height:0; display:flex; flex-direction:column; align-items:center; margin-top:28px; padding:0; }
-    .hero-art picture, .hero-art img { width:220px; margin:0 auto 12px; }
-    .bubble { position:static; max-width:100%; width:100%; }
+    .hero-art { min-height:0; display:flex; justify-content:center; margin-top:28px; padding:0; }
+    .hero-art picture, .hero-art img { width:220px; margin:0 auto; }
     section { padding:72px 0; }
-    .tried, .owner-stage, .corner, .lighten, .month, .options, .close-grid { grid-template-columns:1fr; }
+    .tried, .owner-stage, .corner, .lighten, .month, .options, .close-grid, .letter-bubbles, .week-cards, .lanes { grid-template-columns:1fr; }
+    .about-photo { box-shadow:0 12px 0 #FBB016; border-radius:20px; }
+    .letter { padding:26px 18px 22px; }
+    .letter h2 { font-size:28px; }
+    .letter p { font-size:16.5px; }
     .flow { flex-direction:column; }
     .flow li:not(:last-child)::after { right:auto; left:18px; top:auto; bottom:-14px; transform:rotate(90deg); }
     .cloud { width:100%; margin:0 0 58px 0; }
     .trail { right:auto; left:52%; bottom:-52px; }
     .owner-stage { max-width:none; }
     .close-grid .btn { display:block; width:100%; }
-    .phone-art { min-height:0; }
-    .phone-art picture, .phone-art img { width:170px; margin:6px 0 0 28px; }
-    .close .say { position:relative; top:auto; left:auto; display:inline-block; width:auto; max-width:240px; margin:0 0 2px; }
+    .phone-art { min-height:0; justify-content:center; }
+    .phone-art picture, .phone-art img { width:160px; margin:4px auto 0; }
     h2 { font-size:30px; }
     .prose, .ticks li, .plain li { font-size:17px; }
     .faq details p { padding:0 0 16px; }
@@ -315,7 +326,7 @@
         <svg class="spotify-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#1DB954" d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>
         Podcast
       </a>
-      <a class="btn btn-sm" href="https://book.andylee.me/lite/discovery-call">Book a free 15-minute call</a>
+      <a class="btn btn-sm" href="https://book.andylee.me/lite/operator-application">Apply to work with me</a>
     </nav>
   </div>
 </header>
@@ -325,15 +336,12 @@
   <div class="wrap hero-grid">
     <div>
       <p class="eyebrow">Operator in Your Corner</p>
-      <h1>Everything still comes back to you.<br>And you can't <span class="mark">switch off<svg class="squiggle" viewBox="0 0 140 12" aria-hidden="true" focusable="false"><path d="M2 7c14-4 22 4 36-1 12-4 20 4 34 0 12-3 18 3 32-1" fill="none" stroke="#FBB016" stroke-width="2" stroke-linecap="round"/></svg></span>.</h1>
+      <h1>Everything still comes <span class="keep">back to <span class="you">YOU</span>.</span><br>And you can't <span class="mark">switch off<svg class="squiggle" viewBox="0 0 140 12" aria-hidden="true" focusable="false"><path d="M2 7c14-4 22 4 36-1 12-4 20 4 34 0 12-3 18 3 32-1" fill="none" stroke="#FBB016" stroke-width="2" stroke-linecap="round"/></svg></span>.</h1>
       <p class="sub">That's what happens when a business grows faster than the way it runs. Operator in Your Corner is 1:1 support for business owners, to help you step back from more of the day to day.</p>
       <a class="btn" href="https://book.andylee.me/lite/operator-application">Apply to work with me</a>
-      <p class="micro">Answer a few short questions as you book a free 20-minute call.</p>
+      <p class="micro">Answer a few short questions, then pick a time for a free 20-minute call.</p>
     </div>
     <div class="hero-art">
-      <p class="bubble b1">"It's quicker if I just do it myself."</p>
-      <p class="bubble b2">"I couldn't tell you what they're all working on."</p>
-      <p class="bubble b3">"If I stepped away for a week, what would break?"</p>
       <picture>
         <source type="image/webp" srcset="/assets/responsive/operator-hero-d00f40a579f8-480.webp 480w, /assets/responsive/operator-hero-b7d6347a1991-720.webp 720w, /assets/responsive/operator-hero-b163fbc1e36b-960.webp 960w" sizes="(max-width: 1000px) 260px, 360px">
         <img src="/assets/responsive/operator-hero-01dce706223b-720.png" srcset="/assets/responsive/operator-hero-e504b0d9edd2-480.png 480w, /assets/responsive/operator-hero-01dce706223b-720.png 720w, /assets/responsive/operator-hero-51a807e303dd-960.png 960w" sizes="(max-width: 1000px) 260px, 360px" width="2120" height="3070" alt="Cartoon of Andy Lee seated on a stool with a mug" decoding="async" fetchpriority="high">
@@ -341,6 +349,40 @@
     </div>
   </div>
   <svg class="spark spark-hero" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 2l2 8 8 2-8 2-2 8-2-8-8-2 8-2z" fill="#FBB016"/></svg>
+</section>
+
+<section class="letter-band" id="letter">
+  <div class="wrap">
+    <article class="letter">
+      <p class="eyebrow">A letter for you</p>
+      <h2>I think I know how the last few months have felt.</h2>
+      <p class="salute">Dear business owner,</p>
+      <p>You started this because you were good at something. People wanted it, so they paid you. Then more people did. Somewhere along the way you stopped doing the work and started running the place where the work gets done.</p>
+      <p>Nobody trains you for that part.</p>
+      <p>From the outside, it looks like it's going well. Leads are coming in. You've hired good people. There's a team chat with plenty of channels and a board full of tasks.</p>
+      <p>And still, the small stuff stops at you. Someone needs a login that only you have. Someone can't finish until you've chosen a name. A big job is ready to go apart from one thing, and that one thing is waiting for your yes. A client starts talking about money, and the person looking after them goes quiet and passes it up.</p>
+      <p>I once sat down with an owner and counted. In two days, fourteen decisions had landed on him.</p>
+      <p>You have delegated. You've given people proper roles. You've written the steps down. You've even recorded videos showing how it's done. Then something comes back marked "done", and it isn't. A date slips, and nobody mentions it until the client does. You've told someone it'll be ready on Friday, and now you're not sure it will be.</p>
+      <p>A customer gets passed from one person to the next, until they reach you at half six in the evening, already upset.</p>
+      <p>So you check. The more you check, the more you find.</p>
+      <p>Then comes a late weekend night. Everyone else has stopped, and you're on the laptop, going through the work yourself, line by line, because you can't stand the thought of a client being the one who finds the problem. You're more confused than angry. Everyone told you it had been checked.</p>
+      <p>Some things you only hear about late. The team had doubts about something for weeks, and nobody said a word to you. You can't tell whether they didn't feel able to, or didn't think it was their place. Either way, it stings.</p>
+      <p>The business keeps growing, and so does the pile. Each new client adds a bit more to the week. You can see you need another pair of hands, but a hire feels like a gamble and the timing never looks right. So the team stretches, and you fill the gaps. One person knows how it all works, so even small fixes wait for them. Sales still lean on you too. You'd rather spend your days on them, but you keep being pulled back to check the same things.</p>
+      <p>And then there are the thoughts you keep to yourself.</p>
+      <div class="letter-bubbles">
+        <p>"Why did nobody tell me sooner?"</p>
+        <p>"Am I paying good people to bring me questions?"</p>
+        <p>"I feel like I'm making sales up as I go."</p>
+        <p>"Maybe the problem is me."</p>
+      </div>
+      <p>It gets lonely. Your team needs you steady, and your family has heard plenty about work already. When you do lose patience with the team, you feel bad about it afterwards. They're good people, and they're trying.</p>
+      <p>If you recognise any of this, it doesn't mean you've got it wrong. Most of it comes from a few things nobody has had time to set up.</p>
+      <p>Here's what I've noticed, sitting beside owners in this spot. Working harder rarely fixes it. What usually helps is a small number of things: who can decide what without asking you, and how the team shows a piece of work is finished before a client sees it.</p>
+      <p>That's the work I do. I sit in your corner and look at where things keep piling up on you. Then I help your team take them on, in a way that sticks. You stay in charge. You just stop being the only one holding it all together.</p>
+      <p>If any of this sounds like your week, this page is for you.</p>
+      <p class="sign">Andy</p>
+    </article>
+  </div>
 </section>
 
 <section class="band-char" id="reframe">
@@ -407,41 +449,76 @@
       </picture>
     </div>
     <div class="prose"><p>Here's how a week can go.</p></div>
-    <ol class="days">
-      <li><strong>Monday</strong><p>Monday starts with a queue. Three people need a decision, and each is waiting on you. None of the questions is big. Together, they're your whole morning.</p></li>
-      <li><strong>Lunchtime</strong><p>By lunchtime you've answered something you've answered before. You've reopened a task the team sent back, because fixing it is quicker than explaining it again. It's a sensible choice. It's also the third time this week.</p></li>
-      <li><strong>The picture</strong><p>You can't quite see the whole picture. The team look busy. Leads are coming in. Whether it was a good month, you'll find out when the accountant tells you.</p></li>
-      <li><strong>Sunday</strong><p>So the real thinking happens at night. After dinner, or on Sunday evening, when the house finally goes quiet. You're at the table, but you're not really there. Someone asks how your day was, and you say "fine".</p></li>
-      <li><strong>Night</strong><p>You might not be sleeping as well as you'd like. You wake early, already running it through. You're tired in a way a weekend doesn't quite fix.</p></li>
-      <li><strong>Your team</strong><p>Your team can feel it too. Good people wait on your answers. Some of them may stop bringing ideas, because they've learned it all comes back to you anyway.</p></li>
-      <li><strong>The limit</strong><p>And at the back of your mind sits the big one. The business can only grow as fast as you can answer. If it gets bigger, more lands on you, not less.</p></li>
-      <li><strong>What rarely gets said</strong><p>You didn't set out to build a business that needs you for everything. It grew, one sensible decision at a time, and the way it runs didn't have the chance to catch up. That's very common at this stage. It's usually fixable. And it's often fewer things than it feels like.</p></li>
+    <ol class="week-cards">
+      <li><strong>Monday morning</strong><p>Monday starts with a queue. Three people need a decision, and each is waiting on you. None of the questions is big. Together, they're your whole morning.</p></li>
+      <li><strong>Monday lunchtime</strong><p>By lunchtime you've answered something you've answered before. You've reopened a task the team sent back, because fixing it is quicker than explaining it again. It's a sensible choice. You'll make it a few more times before the week is out.</p></li>
+      <li><strong>Wednesday</strong><p>By midweek you can't quite see the whole picture. The team look busy. Leads are coming in. Whether it was a good month, you'll find out when the accountant tells you.</p></li>
+      <li><strong>Friday</strong><p>By Friday, your team can feel it too. Good people wait on your answers. Some of them may stop bringing ideas, because they've learned it all comes back to you anyway.</p></li>
+      <li><strong>Sunday evening</strong><p>So the real thinking happens on Sunday evening, when the house finally goes quiet. You're at the table, but you're not really there. Someone asks how your weekend was, and you say "fine".</p></li>
+      <li><strong>Sunday night</strong><p>You might not be sleeping as well as you'd like. You wake early, already running Monday through in your head. You're tired in a way a weekend doesn't quite fix.</p></li>
     </ol>
+    <div class="week-close">
+      <article><h3>The bigger worry</h3><p>And at the back of your mind sits the big one. The business can only grow as fast as you can answer. If it gets bigger, more lands on you, not less.</p></article>
+      <article><h3>What rarely gets said</h3><p>You didn't set out to build a business that needs you for everything. It grew, one sensible decision at a time. This is very common at this stage, and it's usually fixable. It's often fewer things than it feels like.</p></article>
+    </div>
   </div>
 </section>
 
 <section id="stakes">
   <div class="wrap">
     <h2>One lane works, until the traffic grows</h2>
-    <div class="lane" aria-hidden="true">
-      <svg viewBox="0 0 760 140">
-        <path d="M20 96h720" stroke="#3a3a3a" stroke-width="28" stroke-linecap="round"/>
-        <path d="M30 96h80M140 96h40M210 96h70M310 96h30M370 96h50M450 96h40M520 96h60M610 96h40M680 96h40" stroke="#FBB016" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 0"/>
-        <g>
-          <rect x="70" y="62" width="54" height="26" rx="6" fill="#FBB016"/>
-          <circle cx="84" cy="90" r="6" fill="#111"/><circle cx="110" cy="90" r="6" fill="#111"/>
-          <rect x="150" y="58" width="62" height="30" rx="6" fill="#38bdf8"/>
-          <circle cx="166" cy="90" r="6" fill="#111"/><circle cx="196" cy="90" r="6" fill="#111"/>
-          <rect x="240" y="64" width="48" height="24" rx="6" fill="#f87171"/>
-          <circle cx="254" cy="90" r="6" fill="#111"/><circle cx="274" cy="90" r="6" fill="#111"/>
-          <rect x="314" y="56" width="70" height="32" rx="6" fill="#4ade80"/>
-          <circle cx="332" cy="90" r="6" fill="#111"/><circle cx="366" cy="90" r="6" fill="#111"/>
-          <rect x="410" y="62" width="50" height="26" rx="6" fill="#c084fc"/>
-          <circle cx="424" cy="90" r="6" fill="#111"/><circle cx="446" cy="90" r="6" fill="#111"/>
-          <rect x="486" y="60" width="58" height="28" rx="6" fill="#fb923c"/>
-          <circle cx="502" cy="90" r="6" fill="#111"/><circle cx="528" cy="90" r="6" fill="#111"/>
-        </g>
-      </svg>
+    <div class="lanes">
+      <div class="lane-card">
+        <svg viewBox="0 0 320 210" role="img" aria-label="Tasks funnelling onto one person">
+          <rect x="18" y="16" width="78" height="32" rx="8" fill="#FBB016"/>
+          <rect x="121" y="16" width="78" height="32" rx="8" fill="#38bdf8"/>
+          <rect x="224" y="16" width="78" height="32" rx="8" fill="#fb923c"/>
+          <path d="M57 48v28M160 48v18M263 48v28" fill="none" stroke="#FBB016" stroke-width="2" stroke-linecap="round"/>
+          <path d="M57 76h206" fill="none" stroke="#FBB016" stroke-width="2" stroke-linecap="round"/>
+          <path d="M160 76v22" fill="none" stroke="#FBB016" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M152 92l8 8 8-8" fill="none" stroke="#FBB016" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="108" y="108" width="104" height="14" rx="4" fill="#3a3a3a"/>
+          <rect x="116" y="126" width="88" height="10" rx="3" fill="#4a4a4a"/>
+          <circle cx="160" cy="164" r="12" fill="#FBB016"/>
+          <path d="M140 198c2-14 10-20 20-20s18 6 20 20" fill="#FBB016"/>
+        </svg>
+        <p>Everything waits on you</p>
+      </div>
+      <div class="lane-card">
+        <svg viewBox="0 0 320 210" role="img" aria-label="Work flowing through the team">
+          <g>
+            <rect x="16" y="22" width="64" height="28" rx="8" fill="#FBB016"/>
+            <path d="M80 36h28" fill="none" stroke="#FBB016" stroke-width="2" stroke-linecap="round"/>
+            <path d="M102 30l8 6-8 6" fill="none" stroke="#FBB016" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="128" cy="36" r="10" fill="#F6E7C1"/>
+            <path d="M114 58c1-10 7-14 14-14s13 4 14 14" fill="#F6E7C1"/>
+            <path d="M148 36h36" fill="none" stroke="#4ade80" stroke-width="2" stroke-linecap="round"/>
+            <path d="M176 30l8 6-8 6" fill="none" stroke="#4ade80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M196 30l6 6 12-12" fill="none" stroke="#4ade80" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+          <g>
+            <rect x="16" y="90" width="64" height="28" rx="8" fill="#38bdf8"/>
+            <path d="M80 104h28" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
+            <path d="M102 98l8 6-8 6" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="128" cy="104" r="10" fill="#F6E7C1"/>
+            <path d="M114 126c1-10 7-14 14-14s13 4 14 14" fill="#F6E7C1"/>
+            <path d="M148 104h36" fill="none" stroke="#4ade80" stroke-width="2" stroke-linecap="round"/>
+            <path d="M176 98l8 6-8 6" fill="none" stroke="#4ade80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M196 98l6 6 12-12" fill="none" stroke="#4ade80" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+          <g>
+            <rect x="16" y="158" width="64" height="28" rx="8" fill="#fb923c"/>
+            <path d="M80 172h28" fill="none" stroke="#fb923c" stroke-width="2" stroke-linecap="round"/>
+            <path d="M102 166l8 6-8 6" fill="none" stroke="#fb923c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="128" cy="172" r="10" fill="#F6E7C1"/>
+            <path d="M114 194c1-10 7-14 14-14s13 4 14 14" fill="#F6E7C1"/>
+            <path d="M148 172h36" fill="none" stroke="#4ade80" stroke-width="2" stroke-linecap="round"/>
+            <path d="M176 166l8 6-8 6" fill="none" stroke="#4ade80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M196 166l6 6 12-12" fill="none" stroke="#4ade80" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+        </svg>
+        <p>The work moves through the team</p>
+      </div>
     </div>
     <div class="prose">
       <p>When the business was small, you were the fastest route for everything. That made sense. One lane is fine when there are only a few cars.</p>
@@ -592,7 +669,6 @@
           <li>You're still at the idea stage, or not yet making sales. It's too early.</li>
           <li>You need a full-time operations manager. I'm not that. The Founder Review will tell you if that's what you need.</li>
           <li>You're looking for guaranteed revenue numbers. I can't promise those, and nobody can.</li>
-          <li>You need someone on US hours.</li>
           <li>You compete with a client I already work with. I'll tell you on the call.</li>
         </ul>
       </div>
@@ -608,29 +684,41 @@
       <figure class="quote">
         <blockquote>"I know a big part of the success of my company is because of Andy walking with me through this journey."</blockquote>
         <figcaption>
-          <p class="who">Jay Tran</p>
-          <span class="role">Creative Director</span>
+          <span class="avatar" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="24" fill="#3a3328"/><circle cx="24" cy="18" r="7" fill="#d9c7a4"/><path d="M10 40c2-9 8-13 14-13s12 4 14 13" fill="#d9c7a4"/></svg></span>
+          <div>
+            <p class="who">Jay Tran</p>
+            <span class="role">Creative Director</span>
+          </div>
         </figcaption>
       </figure>
       <figure class="quote">
         <blockquote>"I would recommend Andy without hesitation. He is an outstanding business coach, trustworthy, reliable and honest."</blockquote>
         <figcaption>
-          <p class="who">Tim Lynas</p>
-          <span class="role">Chartered Surveyor</span>
+          <span class="avatar" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="24" fill="#243028"/><circle cx="24" cy="18" r="7" fill="#d9c7a4"/><path d="M10 40c2-9 8-13 14-13s12 4 14 13" fill="#d9c7a4"/></svg></span>
+          <div>
+            <p class="who">Tim Lynas</p>
+            <span class="role">Chartered Surveyor</span>
+          </div>
         </figcaption>
       </figure>
       <figure class="quote">
         <blockquote>"He has a lot to offer and I would definitely recommend him to anyone who wants a coach."</blockquote>
         <figcaption>
-          <p class="who">Cathy Bates</p>
-          <span class="role">Managing Director</span>
+          <span class="avatar" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="24" fill="#3a2c24"/><circle cx="24" cy="18" r="7" fill="#d9c7a4"/><path d="M10 40c2-9 8-13 14-13s12 4 14 13" fill="#d9c7a4"/></svg></span>
+          <div>
+            <p class="who">Cathy Bates</p>
+            <span class="role">Managing Director</span>
+          </div>
         </figcaption>
       </figure>
       <figure class="quote">
         <blockquote>"To be coached by Andy is to be in safe hands, which makes courage seem more possible. I'm very pleased to commend him to individual clients and any organisation would be lucky to have him."</blockquote>
         <figcaption>
-          <p class="who">Dr. Robert Nettleton</p>
-          <span class="role">Nurse, health visitor and educator</span>
+          <span class="avatar" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="24" fill="#2a2638"/><circle cx="24" cy="18" r="7" fill="#d9c7a4"/><path d="M10 40c2-9 8-13 14-13s12 4 14 13" fill="#d9c7a4"/></svg></span>
+          <div>
+            <p class="who">Dr. Robert Nettleton</p>
+            <span class="role">Nurse, health visitor and educator</span>
+          </div>
         </figcaption>
       </figure>
     </div>
@@ -641,7 +729,7 @@
   <div class="wrap">
     <div class="about-grid">
       <picture><source type="image/webp" srcset="/assets/responsive/andy-family-yellow-640.webp 640w, /assets/responsive/andy-family-yellow-960.webp 960w, /assets/responsive/andy-family-yellow-1280.webp 1280w, /assets/responsive/andy-family-yellow-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 420px"><img class="about-photo" src="/assets/responsive/andy-family-yellow-960.jpg" srcset="/assets/responsive/andy-family-yellow-640.jpg 640w, /assets/responsive/andy-family-yellow-960.jpg 960w, /assets/responsive/andy-family-yellow-1280.jpg 1280w, /assets/responsive/andy-family-yellow-1600.jpg 1600w" sizes="(max-width: 760px) 92vw, 420px" width="1600" height="1200" alt="Andy Lee with his wife and son" loading="lazy" decoding="async"></picture>
-      <div>
+        <div class="about-copy">
         <h2>Who you'd be working with</h2>
         <div class="prose">
           <p>I'm Andy Lee. I'm a business and leadership coach, and I run The Instant Leader. I've spent my working life alongside people at every level of a company, including a good number of business owners. With owners, I work as the experienced operator beside them. I find what's slowing the business down and help the team fix it, so you can step back from more of the day to day.</p>
@@ -721,7 +809,6 @@
       <p class="micro" style="color:#3a2400;">It takes about five minutes, and you'll pick a time for your call as you go.</p>
     </div>
     <div class="phone-art">
-      <p class="say">Pull up a chair. What's on your desk?</p>
       <picture>
         <source type="image/webp" srcset="/assets/responsive/operator-phone-166d134728aa-480.webp 480w, /assets/responsive/operator-phone-3c2b7388e026-720.webp 720w, /assets/responsive/operator-phone-db63958c94c7-960.webp 960w" sizes="220px">
         <img src="/assets/responsive/operator-phone-2370f1b32bd7-720.png" srcset="/assets/responsive/operator-phone-dde4cc8a1d32-480.png 480w, /assets/responsive/operator-phone-2370f1b32bd7-720.png 720w, /assets/responsive/operator-phone-eb15a434f062-960.png 960w" sizes="220px" width="1532" height="3456" alt="Cartoon of Andy Lee on the phone, hand open" loading="lazy" decoding="async">
