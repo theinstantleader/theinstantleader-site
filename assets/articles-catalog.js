@@ -1,6 +1,5 @@
 /* Article directory. Edit labels and the articles in each theme here.
    Each article belongs to exactly one theme.
-   excerpt is the card hook. tag is the section it belongs to.
    words and minutes are written by scripts/reading-times.js. */
 const ARTICLE_THEMES = [
   {
@@ -24,7 +23,7 @@ const ARTICLE_THEMES = [
         excerpt: "Why \"Do you understand?\" rarely tells you whether they did",
         tag: "Communicating at work",
         icon: "message-square",
-        words: 530,
+        words: 532,
         minutes: 3
       },
       {
@@ -116,7 +115,7 @@ const ARTICLE_THEMES = [
         excerpt: "How to treat the voice of self-doubt as a thought, not the truth",
         tag: "Confidence from within",
         icon: "cloud",
-        words: 341,
+        words: 327,
         minutes: 2
       },
       {
@@ -146,7 +145,7 @@ const ARTICLE_THEMES = [
         excerpt: "Feeling like a fraud? Here's why that can be a sign you're growing",
         tag: "Confidence from within",
         icon: "crown",
-        words: 728,
+        words: 727,
         minutes: 4
       }
     ]
@@ -212,7 +211,7 @@ const ARTICLE_THEMES = [
         excerpt: "How to stay steady under pressure and give hard feedback without crushing someone's spirit",
         tag: "Emotional intelligence",
         icon: "target",
-        words: 726,
+        words: 737,
         minutes: 4
       }
     ]
@@ -304,7 +303,7 @@ const ARTICLE_THEMES = [
         excerpt: "What happens to leaders who decide their learning days are behind them",
         tag: "Leading wherever you stand",
         icon: "graduation-cap",
-        words: 794,
+        words: 770,
         minutes: 4
       },
       {
@@ -354,7 +353,7 @@ const ARTICLE_THEMES = [
         excerpt: "How to settle into a new workplace and still be yourself",
         tag: "Leading wherever you stand",
         icon: "building",
-        words: 1072,
+        words: 1085,
         minutes: 5
       },
       {
