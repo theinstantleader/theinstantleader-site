@@ -133,11 +133,24 @@
   .trail i:nth-child(1) { width:8px; height:8px; left:8px; top:0; }
   .trail i:nth-child(2) { width:13px; height:13px; left:5px; top:16px; }
   .trail i:nth-child(3) { width:20px; height:20px; left:1px; top:32px; }
-  .days { list-style:none; margin:8px 0 0; border-left:2px solid #3a3a3a; }
-  .days li { position:relative; padding:0 0 22px 22px; }
-  .days li::before { content:""; position:absolute; left:-7px; top:6px; width:12px; height:12px; border-radius:50%; background:var(--gold); }
-  .days strong { display:block; color:var(--gold); font-size:13px; letter-spacing:0.06em; text-transform:uppercase; margin-bottom:4px; }
-  .days p { margin:0; color:#ddd; }
+  .week-cards { list-style:none; display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:18px 0 12px; }
+  .week-cards li { background:#262626; border-radius:16px; padding:16px 18px; }
+  .week-cards strong, .week-close h3 { display:block; color:var(--gold); font-size:13px; letter-spacing:0.06em; text-transform:uppercase; margin:0 0 6px; }
+  .week-cards p, .week-close p { margin:0; color:#ddd; }
+  .week-close { display:grid; gap:12px; }
+  .week-close article { background:#2a2418; border-left:4px solid var(--gold); border-radius:14px; padding:16px 18px; }
+  .week-close p { color:#fff; }
+  .letter-band { background:#111; padding:12px 0 88px; }
+  .letter { max-width:680px; margin:0 auto; background:#FDF6E8; color:#1A1A1A; border-radius:18px; border-top:6px solid var(--gold); padding:36px 42px 32px; box-shadow:0 18px 40px rgba(0,0,0,.28); }
+  .letter h2 { color:#1A1A1A; font-size:34px; max-width:16em; }
+  .letter .salute { font-weight:700; }
+  .letter p { font-size:17.5px; line-height:1.65; margin:0 0 14px; color:#2a2418; }
+  .letter .eyebrow { color:var(--gold); }
+  .letter-bubbles { display:grid; grid-template-columns:1fr 1fr; gap:16px 14px; margin:6px 0 28px; }
+  .letter-bubbles p { position:relative; margin:0; padding:12px 14px 14px; border:1.5px solid #FBB016; border-radius:16px; background:#161616; color:#F6E7C1; font-weight:600; font-size:15.5px; line-height:1.35; }
+  .letter-bubbles p::after { content:""; position:absolute; left:18px; bottom:-10px; width:0; height:0; border:8px solid transparent; border-top-color:#FBB016; }
+  .letter .sign { font-family:"Homemade Apple", cursive; font-size:40px; line-height:1.2; font-weight:400; color:#1A1A1A; margin:18px 0 0; }
+  @font-face { font-family:"Homemade Apple"; src:url("/assets/fonts/homemade-apple-bbaa96c741ca.woff2") format("woff2"); font-weight:400; font-style:normal; font-display:swap; }
   .lane { margin:18px 0 8px; }
   .lane svg { width:100%; height:auto; display:block; }
   .corner { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:22px; }
@@ -254,7 +267,10 @@
     .hero-art picture, .hero-art img { width:220px; margin:0 auto 12px; }
     .bubble { position:static; max-width:100%; width:100%; }
     section { padding:72px 0; }
-    .tried, .owner-stage, .corner, .lighten, .month, .options, .close-grid { grid-template-columns:1fr; }
+    .tried, .owner-stage, .corner, .lighten, .month, .options, .close-grid, .letter-bubbles, .week-cards { grid-template-columns:1fr; }
+    .letter { padding:26px 18px 22px; }
+    .letter h2 { font-size:28px; }
+    .letter p { font-size:16.5px; }
     .flow { flex-direction:column; }
     .flow li:not(:last-child)::after { right:auto; left:18px; top:auto; bottom:-14px; transform:rotate(90deg); }
     .cloud { width:100%; margin:0 0 58px 0; }
@@ -343,6 +359,40 @@
   <svg class="spark spark-hero" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 2l2 8 8 2-8 2-2 8-2-8-8-2 8-2z" fill="#FBB016"/></svg>
 </section>
 
+<section class="letter-band" id="letter">
+  <div class="wrap">
+    <article class="letter">
+      <p class="eyebrow">A letter for you</p>
+      <h2>I think I know how the last few months have felt.</h2>
+      <p class="salute">Dear business owner,</p>
+      <p>You started this because you were good at something. People wanted it, so they paid you. Then more people did. Somewhere along the way you stopped doing the work and started running the place where the work gets done.</p>
+      <p>Nobody trains you for that part.</p>
+      <p>From the outside, it looks like it's going well. Leads are coming in. You've hired good people. There's a team chat with plenty of channels and a board full of tasks.</p>
+      <p>And still, the small stuff stops at you. Someone needs a login that only you have. Someone can't finish until you've chosen a name. A big job is ready to go apart from one thing, and that one thing is waiting for your yes. A client starts talking about money, and the person looking after them goes quiet and passes it up.</p>
+      <p>I once sat down with an owner and counted. In two days, fourteen decisions had landed on him.</p>
+      <p>You have delegated. You've given people proper roles. You've written the steps down. You've even recorded videos showing how it's done. Then something comes back marked "done", and it isn't. A date slips, and nobody mentions it until the client does. You've told someone it'll be ready on Friday, and now you're not sure it will be.</p>
+      <p>A customer gets passed from one person to the next, until they reach you at half six in the evening, already upset.</p>
+      <p>So you check. The more you check, the more you find.</p>
+      <p>Then comes a late weekend night. Everyone else has stopped, and you're on the laptop, going through the work yourself, line by line, because you can't stand the thought of a client being the one who finds the problem. You're more confused than angry. Everyone told you it had been checked.</p>
+      <p>Some things you only hear about late. The team had doubts about something for weeks, and nobody said a word to you. You can't tell whether they didn't feel able to, or didn't think it was their place. Either way, it stings.</p>
+      <p>The business keeps growing, and so does the pile. Each new client adds a bit more to the week. You can see you need another pair of hands, but a hire feels like a gamble and the timing never looks right. So the team stretches, and you fill the gaps. One person knows how it all works, so even small fixes wait for them. Sales still lean on you too. You'd rather spend your days on them, but you keep being pulled back to check the same things.</p>
+      <p>And then there are the thoughts you keep to yourself.</p>
+      <div class="letter-bubbles">
+        <p>"Why did nobody tell me sooner?"</p>
+        <p>"Am I paying good people to bring me questions?"</p>
+        <p>"I feel like I'm making sales up as I go."</p>
+        <p>"Maybe the problem is me."</p>
+      </div>
+      <p>It gets lonely. Your team needs you steady, and your family has heard plenty about work already. When you do lose patience with the team, you feel bad about it afterwards. They're good people, and they're trying.</p>
+      <p>If you recognise any of this, it doesn't mean you've got it wrong. Most of it comes from a few things nobody has had time to set up.</p>
+      <p>Here's what I've noticed, sitting beside owners in this spot. Working harder rarely fixes it. What usually helps is a small number of things: who can decide what without asking you, and how the team shows a piece of work is finished before a client sees it.</p>
+      <p>That's the work I do. I sit in your corner and look at where things keep piling up on you. Then I help your team take them on, in a way that sticks. You stay in charge. You just stop being the only one holding it all together.</p>
+      <p>If any of this sounds like your week, this page is for you.</p>
+      <p class="sign">Andy</p>
+    </article>
+  </div>
+</section>
+
 <section class="band-char" id="reframe">
   <div class="wrap">
     <h2 class="h-small">Let me guess what you've tried already</h2>
@@ -407,16 +457,18 @@
       </picture>
     </div>
     <div class="prose"><p>Here's how a week can go.</p></div>
-    <ol class="days">
-      <li><strong>Monday</strong><p>Monday starts with a queue. Three people need a decision, and each is waiting on you. None of the questions is big. Together, they're your whole morning.</p></li>
-      <li><strong>Lunchtime</strong><p>By lunchtime you've answered something you've answered before. You've reopened a task the team sent back, because fixing it is quicker than explaining it again. It's a sensible choice. It's also the third time this week.</p></li>
-      <li><strong>The picture</strong><p>You can't quite see the whole picture. The team look busy. Leads are coming in. Whether it was a good month, you'll find out when the accountant tells you.</p></li>
-      <li><strong>Sunday</strong><p>So the real thinking happens at night. After dinner, or on Sunday evening, when the house finally goes quiet. You're at the table, but you're not really there. Someone asks how your day was, and you say "fine".</p></li>
-      <li><strong>Night</strong><p>You might not be sleeping as well as you'd like. You wake early, already running it through. You're tired in a way a weekend doesn't quite fix.</p></li>
-      <li><strong>Your team</strong><p>Your team can feel it too. Good people wait on your answers. Some of them may stop bringing ideas, because they've learned it all comes back to you anyway.</p></li>
-      <li><strong>The limit</strong><p>And at the back of your mind sits the big one. The business can only grow as fast as you can answer. If it gets bigger, more lands on you, not less.</p></li>
-      <li><strong>What rarely gets said</strong><p>You didn't set out to build a business that needs you for everything. It grew, one sensible decision at a time, and the way it runs didn't have the chance to catch up. That's very common at this stage. It's usually fixable. And it's often fewer things than it feels like.</p></li>
+    <ol class="week-cards">
+      <li><strong>Monday morning</strong><p>Monday starts with a queue. Three people need a decision, and each is waiting on you. None of the questions is big. Together, they're your whole morning.</p></li>
+      <li><strong>Monday lunchtime</strong><p>By lunchtime you've answered something you've answered before. You've reopened a task the team sent back, because fixing it is quicker than explaining it again. It's a sensible choice. You'll make it a few more times before the week is out.</p></li>
+      <li><strong>Wednesday</strong><p>By midweek you can't quite see the whole picture. The team look busy. Leads are coming in. Whether it was a good month, you'll find out when the accountant tells you.</p></li>
+      <li><strong>Friday</strong><p>By Friday, your team can feel it too. Good people wait on your answers. Some of them may stop bringing ideas, because they've learned it all comes back to you anyway.</p></li>
+      <li><strong>Sunday evening</strong><p>So the real thinking happens on Sunday evening, when the house finally goes quiet. You're at the table, but you're not really there. Someone asks how your weekend was, and you say "fine".</p></li>
+      <li><strong>Sunday night</strong><p>You might not be sleeping as well as you'd like. You wake early, already running Monday through in your head. You're tired in a way a weekend doesn't quite fix.</p></li>
     </ol>
+    <div class="week-close">
+      <article><h3>The bigger worry</h3><p>And at the back of your mind sits the big one. The business can only grow as fast as you can answer. If it gets bigger, more lands on you, not less.</p></article>
+      <article><h3>What rarely gets said</h3><p>You didn't set out to build a business that needs you for everything. It grew, one sensible decision at a time. This is very common at this stage, and it's usually fixable. It's often fewer things than it feels like.</p></article>
+    </div>
   </div>
 </section>
 
