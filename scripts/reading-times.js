@@ -65,8 +65,12 @@ function countWords(slug) {
     html
       .slice(start, end)
       .replace(/<p class="date">[\s\S]*?<\/p>/g, " ")
+      .replace(/<p class="read-time">[\s\S]*?<\/p>/g, " ")
       .replace(/<p class="next">[\s\S]*?<\/p>/g, " ")
       .replace(/<aside[\s\S]*?<\/aside>/g, " ")
+      .replace(/<section class="all-articles">[\s\S]*?<\/section>/g, " ")
+      .replace(/<div class="share">[\s\S]*?<\/div>/g, " ")
+      .replace(/<script[\s\S]*?<\/script>/g, " ")
       .replace(/<img\b[^>]*>/g, " ")
       .replace(/<[^>]+>/g, " ")
       .replace(/\s+/g, " ")
