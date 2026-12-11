@@ -22,7 +22,7 @@
 <link rel="preload" href="/assets/fonts/inter-latin-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-latin-800.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/fonts/inter.css?v=4e4dacfe678d">
-<link rel="stylesheet" href="/assets/pages.css?v=210b6d430839">
+<link rel="stylesheet" href="/assets/pages.css?v=a97af92dcba4">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -67,7 +67,7 @@
 <div class="sheet">
 <p class="read-time">3 min read</p>
 <h1>Eliminating Misunderstandings</h1>
-<img class="shot" loading="lazy" decoding="async" src="/assets/migrated/5cb4f090f2ae.webp" alt="" width="1120" height="588">
+<img class="shot" loading="lazy" decoding="async" src="/assets/migrated/5cb4f090f2ae.webp" alt="Colourful arrows labelled who, what, when, where, why and how" width="1120" height="588">
 <p>A 2008 <a class="in" href="https://cognisco.com/perch/resources/Downloads/idc-white-paper-18-7-billion-counting-the-cost-of-employee-misunderstanding.pdf" target="_blank" rel="noopener">IDC study of 400 UK and US companies</a> estimated that employee misunderstanding cost UK and US businesses £18.7 billion in a single year.</p>
 <p>These misunderstandings create costly delays, duplicated work, and strained relationships. Even minor miscommunications compound over time, gradually eroding trust and productivity.</p>
 <p>When we communicate, we make assumptions about shared understanding.</p>
@@ -104,6 +104,8 @@
     <li><a href="/articles/seeing-beyond-words/">Seeing Beyond Words</a></li>
     <li><a href="/articles/the-one-question-that-resolves-conflict-before-it-begins/">The One Question That Resolves Conflict Before It Begins</a></li>
   </ul>
+  <p class="nudge">Found this useful? Send it to someone who's stepping up right now.</p>
+  <p class="nudge">Want to talk it through? <a href="/book/">Book a free 20 minute call.</a></p>
   <p class="back"><a href="/articles/">Back to all articles</a></p>
 </aside>
 <div class="share">
@@ -119,7 +121,7 @@ document.querySelectorAll(".copy-link").forEach(function (btn) {
   btn.addEventListener("click", function () {
     var text = btn.getAttribute("data-url");
     var label = btn.querySelector("span");
-    var done = function () { label.textContent = "Link copied"; };
+    var done = function () { label.textContent = "Copied. Thanks for passing it on."; };
     var fallback = function () {
       var el = document.createElement("textarea");
       el.value = text;
@@ -146,6 +148,7 @@ document.querySelectorAll(".copy-link").forEach(function (btn) {
       <a href="/privacy/">Privacy</a>
       <a href="/terms/">Terms</a>
     </div>
+    <p class="signoff">Thanks for stopping by. Lead well this week. Andy</p>
     <div>&copy; 2026 The Instant Leader, a trading name of Righteous Business Ltd.</div>
   </div>
 </footer>
