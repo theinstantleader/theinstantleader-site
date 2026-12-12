@@ -159,12 +159,29 @@
 
   footer {
     flex:none;
-    padding:12px 20px 18px;
+    padding:32px 24px 40px;
     text-align:center;
-    font-size:12px;
-    color:#777;
+    font-size:13px;
+    color:#8A8A8A;
   }
-  footer .signoff { margin:0 0 8px; font-weight:700; color:#ddd; }
+  footer .signoff {
+    margin:0 auto 20px;
+    max-width:22em;
+    font-size:15px;
+    font-weight:700;
+    line-height:1.45;
+    color:#fff;
+  }
+  footer .social-row {
+    justify-content:center;
+    gap:16px;
+    margin:0 auto 22px;
+  }
+  footer .social-row a {
+    width:36px;
+    height:36px;
+  }
+  footer .legal { margin:0; line-height:1.5; }
   footer a { color:#A0A0A0; text-decoration:none; }
   footer a:hover { color:var(--gold); }
 
@@ -174,6 +191,8 @@
     .home { padding:8px 10px; font-size:12px; }
     main { padding:12px 8px 8px; }
     .controls button { min-width:72px; padding:10px 12px; }
+    footer { padding:36px 22px 44px; }
+    footer .social-row { gap:14px; }
   }
 </style>
 <link rel="preload" as="image" href="./pages/page-01.webp" type="image/webp" fetchpriority="high">
@@ -295,7 +314,7 @@
 <footer>
   <p class="signoff">Thanks for stopping by. Lead well this week. Andy</p>
   <div class="social-row" data-social-row></div>
-  © The Instant Leader · <a href="/">theinstantleader.com</a>
+  <p class="legal">&copy; The Instant Leader · <a href="/">theinstantleader.com</a></p>
 </footer>
 
 <script src="./vendor/page-flip.browser.js"></script>
