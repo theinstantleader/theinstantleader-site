@@ -114,6 +114,8 @@
     .br-desk { display:none; }
   }
   .sub { font-size:20px; color:#D9D9D9; max-width:36em; margin-bottom:36px; }
+  .fine { margin-top:14px; font-size:15px; line-height:1.45; font-weight:500; }
+  .hero .fine { color:#D9D9D9; }
 
   section { padding:96px 0; }
   h2 { font-size:40px; letter-spacing:-0.02em; line-height:1.15; font-weight:800; margin-bottom:18px; }
@@ -167,6 +169,10 @@
 
   .book-intro .btn { margin-top:22px; }
 
+  .quote-band { background:var(--black); color:#fff; text-align:center; }
+  .quote-band blockquote { max-width:16em; margin:0 auto; font-size:34px; font-weight:800; line-height:1.25; letter-spacing:-0.02em; }
+  .quote-band .by { display:block; margin-top:18px; font-size:16px; font-weight:600; font-style:normal; color:#D9D9D9; }
+
   .letter-col { max-width:680px; margin:0 auto; }
   .letter h2 { margin-bottom:28px; }
   .letter p { font-size:18px; line-height:1.75; color:#333; margin-bottom:18px; }
@@ -213,6 +219,8 @@
   .close { background:var(--gold); text-align:center; padding:96px 0; }
   .close h2 { font-size:42px; margin-bottom:14px; }
   .close p { font-size:20px; font-weight:500; line-height:1.45; color:var(--black); max-width:560px; margin:0 auto 32px; }
+  .close p.fine { margin:18px auto 0; max-width:none; font-size:16px; font-weight:700; }
+  .close p.fine a { color:var(--black); text-decoration:underline; text-underline-offset:3px; }
 
   footer { background:var(--black); color:#A0A0A0; padding:48px 0; font-size:14px; }
   footer .wrap { display:flex; justify-content:space-between; align-items:center; gap:24px; flex-wrap:wrap; }
@@ -227,6 +235,7 @@
   @media (max-width:1000px) {
     h1 { font-size:48px; }
     .cards { gap:16px; }
+    .quote-band blockquote { font-size:28px; }
   }
   @media (max-width:860px) {
     .cards { grid-template-columns:1fr; max-width:560px; }
@@ -355,7 +364,7 @@
       "@id": "https://theinstantleader.com/#podcast",
       "name": "The Instant Leader",
       "url": "https://open.spotify.com/show/2gZTAm0nn2XphJ9BcsnVK3",
-      "description": "Hear leaders talk about what really happens when more is asked of them.",
+      "description": "On The Instant Leader podcast, leaders talk openly about what happens when they're asked to lead more.",
       "inLanguage": "en-GB",
       "author": {
         "@id": "https://theinstantleader.com/#andy-lee"
@@ -397,25 +406,7 @@
       "provider": {
         "@id": "https://theinstantleader.com/#organization"
       },
-      "description": "Private one-to-one coaching for new and recently promoted managers, by message. Text, voice note or short video. £99 a month. Cancel any time. Most replies come within 3 hours, and never later than 24 hours, Monday to Thursday.",
-      "offers": {
-        "@type": "Offer",
-        "price": "99",
-        "priceCurrency": "GBP",
-        "url": "https://theinstantleader.com/coach-in-your-pocket",
-        "description": "£99 a month. Cancel any time. Email within 14 days of the first payment for a full refund."
-      }
-    },
-    {
-      "@type": "Service",
-      "@id": "https://theinstantleader.com/new-managers#service",
-      "name": "New Managers Circle",
-      "serviceType": "Membership for new managers",
-      "url": "https://theinstantleader.com/new-managers",
-      "provider": {
-        "@id": "https://theinstantleader.com/#organization"
-      },
-      "description": "An online membership community for new managers in their first 6 to 12 months, with a leadership resource library, monthly live group coaching and a community of leaders. Book a free 20-minute call."
+      "description": "Private one-to-one coaching for new and recently promoted managers, by message. Text, voice note or short video. Most replies come within 3 hours, and never later than 24 hours, Monday to Thursday."
     },
     {
       "@type": "Service",
@@ -426,78 +417,7 @@
       "provider": {
         "@id": "https://theinstantleader.com/#organization"
       },
-      "description": "1:1 support for founders and CEOs. Andy Lee works beside you, finds the few things holding the business back and helps your team fix them. The price is agreed after the Founder Review: a flat monthly fee, or a lower monthly fee plus a share of the growth."
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://theinstantleader.com/#faq",
-      "url": "https://theinstantleader.com/",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What is The Instant Leader?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The Instant Leader helps people step up when more is being asked of them, and lead well right where they are. It's built on the idea that real leadership is about making a difference right where you are, without waiting for a title or permission. You'll find free resources here, like my book, and a few ways to work with me directly."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Who is it for?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Anyone who's being asked to lead more than they were before. That might be a new team at work, a business that's growing, or more responsibility at home, in your church or in your community. You don't need a job title to start."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How do the different options differ?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Coach in Your Pocket is private 1:1 coaching by message for people managing others, at £99 a month. Operator in Your Corner is for founders and business owners who want less of the business running through them."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Where should I start?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "If you're not sure, start with the free book. If you'd rather talk it through, book a free 20-minute call and we'll work out your next step together."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is the book really free?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. You can read the whole thing online, free, with no sign-up."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What does it cost, and is there a commitment?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "You can start for free with the book. Coach in Your Pocket is £99 a month, with no minimum term, so you can cancel any time. If it isn't right for you, email me within 14 days of your first payment and I'll refund it in full. The cost and terms of the other options are shown on each page."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What experience does Andy bring?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "I've spent over 20 years in the corporate world across a range of industries, and I've had thousands of conversations with leaders across different industries. I've been a first-time manager myself. I've also coached business leaders for over a decade, written a book on leading people and spoken at numerous events."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is this faith-based?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Faith shapes how I treat people. Everything here is open to you whatever you believe, and faith only comes into a conversation if you raise it."
-          }
-        }
-      ]
+      "description": "1:1 support for founders and CEOs. Andy Lee works beside you, finds the few things holding the business back and helps your team fix them."
     }
   ]
 }
@@ -516,7 +436,7 @@
         <svg class="spotify-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#1DB954" d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>
         Podcast
       </a>
-      <a class="btn btn-sm" href="https://book.andylee.me/lite/free-20-minute-call">Book a free 20-minute call</a>
+      <a class="btn btn-sm" href="https://book.andylee.me/lite/free-20-minute-call">Book a free 20 minute call</a>
     </nav>
   </div>
 </header>
@@ -526,8 +446,9 @@
   <div class="wrap hero-grid">
     <div>
       <h1>Grow into every new<br class="br-desk"> <em>leadership role</em> life hands you.</h1>
-      <p class="sub">Whether you're leading at work or anywhere else life needs you, you get practical tools to lead well right where you are.</p>
-      <a class="btn" href="#free-book">Get the free book</a>
+      <p class="sub">Whether you're leading at work or anywhere else life needs you, you'll find simple, practical help along the way.</p>
+      <a class="btn" href="/book/">Read the free book</a>
+      <p class="fine">Free to read online. No sign-up.</p>
     </div>
     <div class="hero-art">
       <picture>
@@ -542,7 +463,7 @@
   <div class="wrap">
     <div class="rule"></div>
     <h2>Raising leaders right where they are.</h2>
-    <p>The Instant Leader helps people step up when more is being asked of them, whether that's a team at work, a business of their own or the people at home. You get simple, practical ways to lead well.</p>
+    <p>The Instant Leader helps people grow as leaders at work, in a business of their own and at home. The free book and podcast are a good place to start, and below you'll find the ways we work together.</p>
   </div>
 </section>
 
@@ -551,17 +472,17 @@
     <img class="andy andy-presenting" src="/assets/cartoons/andy-presenting.webp" width="399" height="760" alt="Cartoon of Andy Lee, gesturing towards his letter" loading="lazy" decoding="async">
     <div class="letter-col">
       <h2>Leadership starts right where you are</h2>
-      <p>Maybe someone at work has just asked you to step up. Perhaps you've been handed a team to look after, or a project to lead that nobody else wanted.</p>
+      <p>Maybe someone at work has just asked you to step up. Perhaps you've been handed a team, and somehow you're still doing half their work.</p>
       <p>The same can happen away from work, at home or at church. People are looking to you, and part of you wonders whether you're up to it.</p>
       <p>Or maybe you've been leading for a while, and a hard conversation you've been putting off has really tested you.</p>
-      <p>When leadership feels out of reach, it's easy to question yourself. Am I ready? Do I have what it takes?</p>
+      <p>When leadership feels out of reach, it's easy to question yourself. Am I ready? Do I have what it takes? If that's you, it doesn't mean you're not cut out for it. Usually, nobody ever showed you how.</p>
       <h3>Where it started</h3>
-      <p>You don't need a job title or anyone's permission to start leading. You can make a difference right where you are, whether that's at work, at home, in your church or in your community.</p>
+      <p>You don't need a job title or anyone's permission to start leading. You can make a difference with the people already around you.</p>
       <p>That's the idea behind The Instant Leader. It was born out of my own experience and conversations with hundreds of other aspiring leaders. There have been many times when I questioned my own leadership, asking myself, "Who am I to lead others?"</p>
       <p>So if you've asked yourself that too, you're in good company.</p>
       <h3>Your next step</h3>
-      <p>A good place to begin is my book, "Congratulations! You've Just Become a Manager. Now What?", which shares five practical frameworks. You can read the whole thing free, with no sign-up.</p>
-      <p>If more is being asked of you right now, don't wait until you feel ready. Start where you are. We'd be glad to have you with us.</p>
+      <p>A good place to begin is my free book, just below.</p>
+      <p>If more is being asked of you right now, don't wait until you feel ready. We'd be glad to have you with us.</p>
     </div>
   </div>
 </section>
@@ -569,15 +490,15 @@
 <section class="ways" id="ways">
   <div class="wrap">
     <div class="ways-head">
-      <h2>Find the support that fits where you are</h2>
-      <p class="lead">Maybe life has just handed you more responsibility. You might have stepped into your first management role, or you run a business and too much of it still comes back to you. Here are three ways to get practical help from someone who's been there.</p>
+      <h2>Which one sounds like you?</h2>
+      <p class="lead">Here are the ways we work together. Each one has its own page, so you can read the details in your own time.</p>
       <img class="andy andy-pointing" src="/assets/cartoons/andy-pointing.webp" width="365" height="760" alt="Cartoon of Andy Lee pointing to the support options" loading="lazy" decoding="async">
     </div>
     <div class="cards">
       <a class="card" href="/coach-in-your-pocket/">
         <h3>Coach in Your Pocket</h3>
         <p><strong>For you if:</strong> you're managing people and want someone experienced to ask when something at work leaves you unsure.</p>
-        <p class="outcome"><strong>What you get:</strong> private 1:1 coaching by message, so you go into the hard conversations knowing what to say. £99 a month.</p>
+        <p class="outcome"><strong>What you get:</strong> private 1:1 coaching by message, so you go into the hard conversation knowing what to say.</p>
         <span class="go">See how it works</span>
       </a>
       <a class="card" href="/operator">
@@ -587,6 +508,16 @@
         <span class="go">Find out more</span>
       </a>
     </div>
+    <p class="more"><a class="textlink" href="/book/">Not ready to talk yet? Start with the free book.</a></p>
+  </div>
+</section>
+
+<section class="quote-band" id="quote">
+  <div class="wrap">
+    <blockquote>
+      <p>To be coached by Andy is to be in safe hands, which makes courage seem more possible.</p>
+      <cite class="by">Dr. Robert Nettleton, Nurse, health visitor and educator</cite>
+    </blockquote>
   </div>
 </section>
 
@@ -595,14 +526,10 @@
     <div class="book-layout">
       <figure class="book-cover">
         <picture><source type="image/webp" srcset="/assets/responsive/book-spread-0325037243b8-480.webp 480w, /assets/responsive/book-spread-0f49a45c39cf-720.webp 720w, /assets/responsive/book-spread-f778e82680e4-960.webp 960w, /assets/responsive/book-spread-f0f3a55b27f8-1200.webp 1200w" sizes="(max-width: 760px) 92vw, 520px"><img src="/assets/responsive/book-spread-4f05853504b5-720.png" srcset="/assets/responsive/book-spread-ab49519fc971-480.png 480w, /assets/responsive/book-spread-4f05853504b5-720.png 720w, /assets/responsive/book-spread-a4714e29dd51-960.png 960w, /assets/responsive/book-spread-d504c6f40e3f-1200.png 1200w" sizes="(max-width: 760px) 92vw, 520px" width="1200" height="900" alt="Book spread: Congratulations! You've Just Become a Manager. Now What? by Andy Lee, open to the contents and the Influence Pyramid" loading="lazy" decoding="async"></picture>
-        <blockquote class="book-quote">
-          <div class="mark" aria-hidden="true">&ldquo;</div>
-          <p>Authority comes with your role. Influence has to be earned.</p>
-        </blockquote>
       </figure>
       <div class="book-intro">
-        <h2>Stepping up to lead people? Start with the book.</h2>
-        <p>"Congratulations! You've Just Become a Manager. Now What?" is a short, free book for anyone stepping up to lead people for the first time. Inside are five simple frameworks you can use straight away, from handling the conversations you've been putting off to knowing what to focus on first. You can read the whole thing here, free, with no sign-up.</p>
+        <h2>Leading people for the first time? Start with the free book.</h2>
+        <p>My book, "Congratulations! You've Just Become a Manager. Now What?", is short and free to read online. It gives you five simple frameworks you can use straight away, from that first hard conversation to knowing what to focus on each week.</p>
         <a class="btn" href="/book/">Read the free book</a>
       </div>
       <div class="book-offer">
@@ -625,12 +552,12 @@
       <picture><source type="image/webp" srcset="/assets/responsive/andy-family-yellow-640.webp 640w, /assets/responsive/andy-family-yellow-960.webp 960w, /assets/responsive/andy-family-yellow-1280.webp 1280w, /assets/responsive/andy-family-yellow-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 480px"><img src="/assets/responsive/andy-family-yellow-960.jpg" srcset="/assets/responsive/andy-family-yellow-640.jpg 640w, /assets/responsive/andy-family-yellow-960.jpg 960w, /assets/responsive/andy-family-yellow-1280.jpg 1280w, /assets/responsive/andy-family-yellow-1600.jpg 1600w" sizes="(max-width: 760px) 92vw, 480px" width="1600" height="1200" alt="Andy Lee with his wife and son" loading="lazy" decoding="async" class="about-photo"></picture>
       <div>
         <h2>Hi, I'm Andy Lee</h2>
-        <p>This is us. I'm Andy, and that's my wife Lisa and our son Jaxon. I feel truly blessed to share life with these two. Our family is precious to me, and so much of what I believe about leading well starts at home.</p>
+        <p>This is us. I'm Andy, and that's my wife Lisa and our son Jaxon. I feel truly blessed to share life with these two. Our family is precious to me, and so much of what I believe about leading well starts at home. My Christian faith is at the root of those beliefs, and it shapes how I treat people. Everything here is open to you, whatever you believe.</p>
         <p>I'm a business and leadership coach and the founder of The Instant Leader.</p>
-        <h3>Where it started for me</h3>
+        <h3>How I got here</h3>
         <p>Over the years I've had all sorts of job titles, and I've been unemployed too. I've also stepped into managing people for the first time myself, with good intentions and very little guidance on how to actually lead people.</p>
-        <p>Through a lot of that, I kept asking myself, "Who am I to lead others?" At The Instant Leader, we help people answer that question for themselves and lead well right where they are, wherever life needs them.</p>
-        <p class="hear">Hear leaders talk about what really happens when more is asked of them, on <a class="faq-link" href="https://open.spotify.com/show/2gZTAm0nn2XphJ9BcsnVK3?si=7fb5364aac334cf3" target="_blank" rel="noopener"><svg class="spotify-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#1DB954" d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>The Instant Leader podcast</a>.</p>
+        <p>At The Instant Leader, we help people lead well, wherever life needs them.</p>
+        <p class="hear">On <a class="faq-link" href="https://open.spotify.com/show/2gZTAm0nn2XphJ9BcsnVK3?si=7fb5364aac334cf3" target="_blank" rel="noopener"><svg class="spotify-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#1DB954" d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>The Instant Leader podcast</a>, leaders talk openly about what happens when they're asked to lead more. Guests have included a chief executive who moved from the classroom to the boardroom, and a learning and development manager in the public sector.</p>
       </div>
     </div>
   </div>
@@ -647,11 +574,6 @@
       </figure>
       <figure class="quote">
         <div class="mark" aria-hidden="true">&ldquo;</div>
-        <blockquote>To be coached by Andy is to be in safe hands, which makes courage seem more possible. I'm very pleased to commend him to individual clients and any organisation would be lucky to have him.</blockquote>
-        <figcaption><div class="who">Dr. Robert Nettleton</div><div class="role">Nurse, health visitor and educator</div></figcaption>
-      </figure>
-      <figure class="quote">
-        <div class="mark" aria-hidden="true">&ldquo;</div>
         <blockquote>Working with Andy constantly felt like I had a cheerleader and someone to challenge me in the right ways.</blockquote>
         <figcaption><div class="who">Junelle Ayetty</div><div class="role">Trainee Solicitor</div></figcaption>
       </figure>
@@ -660,47 +582,16 @@
         <blockquote>I would recommend Andy without hesitation. He is an outstanding business coach, trustworthy, reliable and honest.</blockquote>
         <figcaption><div class="who">Tim Lynas</div><div class="role">Chartered Surveyor</div></figcaption>
       </figure>
-    </div>
-  </div>
-</section>
-
-<section class="questions" id="faq">
-  <div class="wrap">
-    <img class="andy andy-thinking" src="/assets/cartoons/andy-thinking.webp" width="256" height="760" alt="Cartoon of Andy Lee thinking, hand on chin" loading="lazy" decoding="async">
-    <h2>Questions</h2>
-    <div class="faq">
-      <details>
-        <summary>What is The Instant Leader?</summary>
-        <p>The Instant Leader helps people step up when more is being asked of them, and lead well right where they are. It's built on the idea that real leadership is about making a difference right where you are, without waiting for a title or permission. You'll find free resources here, like my book, and a few ways to work with me directly.</p>
-      </details>
-      <details>
-        <summary>Who is it for?</summary>
-        <p>Anyone who's being asked to lead more than they were before. That might be a new team at work, a business that's growing, or more responsibility at home, in your church or in your community. You don't need a job title to start.</p>
-      </details>
-      <details>
-        <summary>How do the different options differ?</summary>
-        <p>Coach in Your Pocket is private 1:1 coaching by message for people managing others, at £99 a month. Operator in Your Corner is for founders and business owners who want less of the business running through them.</p>
-      </details>
-      <details>
-        <summary>Where should I start?</summary>
-        <p>If you're not sure, start with <a class="faq-link" href="#free-book">the free book</a>. If you'd rather talk it through, <a class="faq-link" href="https://book.andylee.me/lite/free-20-minute-call">book a free 20-minute call</a> and we'll work out your next step together.</p>
-      </details>
-      <details>
-        <summary>Is the book really free?</summary>
-        <p>Yes. You can read the whole thing online, free, with no sign-up.</p>
-      </details>
-      <details>
-        <summary>What does it cost, and is there a commitment?</summary>
-        <p>You can start for free with the book. Coach in Your Pocket is £99 a month, with no minimum term, so you can cancel any time. If it isn't right for you, email me within 14 days of your first payment and I'll refund it in full. The cost and terms of the other options are shown on each page.</p>
-      </details>
-      <details>
-        <summary>What experience does Andy bring?</summary>
-        <p>I've spent over 20 years in the corporate world across a range of industries, and I've had thousands of conversations with leaders across different industries. I've been a first-time manager myself. I've also coached business leaders for over a decade, written a book on leading people and spoken at numerous events.</p>
-      </details>
-      <details>
-        <summary>Is this faith-based?</summary>
-        <p>Faith shapes how I treat people. Everything here is open to you whatever you believe, and faith only comes into a conversation if you raise it.</p>
-      </details>
+      <figure class="quote">
+        <div class="mark" aria-hidden="true">&ldquo;</div>
+        <blockquote>He coached me on how to improve people skills such as communication, presentation, people management. I would highly recommend him as a management guru.</blockquote>
+        <figcaption><div class="who">Dheeraj Kumar</div><div class="role">Mechanical Design Engineer</div></figcaption>
+      </figure>
+      <figure class="quote">
+        <div class="mark" aria-hidden="true">&ldquo;</div>
+        <blockquote>He has a lot to offer and I would definitely recommend him to anyone who wants a coach.</blockquote>
+        <figcaption><div class="who">Cathy Bates</div><div class="role">Managing Director</div></figcaption>
+      </figure>
     </div>
   </div>
 </section>
@@ -708,9 +599,10 @@
 <section class="close" id="close">
   <img class="andy andy-phone" src="/assets/cartoons/andy-phone.webp" width="363" height="760" alt="Cartoon of Andy Lee holding up his phone, ready for a call" loading="lazy" decoding="async">
   <div class="wrap">
-    <h2>Not sure where to start?</h2>
-    <p>Book a free 20-minute call. Tell me what's going on, and we'll work out your next step together.</p>
-    <a class="btn btn-dark" href="https://book.andylee.me/lite/free-20-minute-call">Book a free 20-minute call</a>
+    <h2>What would you most like help with right now?</h2>
+    <p>You don't have to have it all worked out first. Book a free 20 minute call, tell me what's going on, and we'll work out your next step together.</p>
+    <a class="btn btn-dark" href="https://book.andylee.me/lite/free-20-minute-call">Book a free 20 minute call</a>
+    <p class="fine"><a href="/book/">Or start with the free book.</a></p>
   </div>
 </section>
 </main>
@@ -721,7 +613,8 @@
     <div class="links">
       <a href="/articles/">Articles</a>
       <a href="mailto:andy@theinstantleader.com">Contact</a>
-      <a href="/operator">Working with founders</a>
+      <a href="/coach-in-your-pocket/">Coach in Your Pocket</a>
+      <a href="/operator">Operator in Your Corner</a>
       <a href="/privacy/">Privacy</a>
       <a href="/terms/">Terms</a>
     </div>
