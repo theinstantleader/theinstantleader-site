@@ -7,33 +7,37 @@
   <meta name="robots" content="noindex">
   <link rel="icon" href="/assets/favicon.png" type="image/png" sizes="32x32">
   <link rel="preload" href="/assets/fonts/inter-latin-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/fonts/inter-latin-800.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/fonts/inter.css?v=4e4dacfe678d">
+  <link rel="preload" href="/assets/fonts/inter-latin-800.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/fonts/inter.css?v=4e4dacfe678d">
   <style>
-    :root { --gold:#FBB016; --black:#111111; --ink:#1A1A1A; --grey:#595959; }
+    :root { --gold:#FBB016; --black:#111111; }
     * { box-sizing:border-box; margin:0; padding:0; }
     body { font-family: Inter, "Inter Fallback", Arial, system-ui, sans-serif; color:#fff; background:var(--black); line-height:1.6; min-height:100vh; display:flex; flex-direction:column; -webkit-font-smoothing:antialiased; }
     img { max-width:100%; height:auto; display:block; }
     header { padding:18px 0; }
-    header .bar { max-width:1120px; margin:0 auto; padding:0 28px; }
-    header .bar { display:flex; justify-content:space-between; align-items:center; gap:16px; }
+    header .bar { max-width:1120px; margin:0 auto; padding:0 28px; display:flex; justify-content:space-between; align-items:center; gap:16px; }
     header img { height:28px; width:224px; aspect-ratio:575 / 72; }
     header a.home { color:#fff; text-decoration:none; font-weight:600; font-size:15px; }
     header a.home:hover { color:var(--gold); }
     main { flex:1; display:flex; align-items:center; }
-    .wrap { max-width:640px; margin:0 auto; padding:48px 28px 80px; }
-    p.eyebrow { color:var(--gold); font-weight:700; letter-spacing:.08em; text-transform:uppercase; font-size:13px; margin-bottom:16px; }
-    h1 { font-size:42px; letter-spacing:-0.02em; line-height:1.15; font-weight:800; margin-bottom:16px; }
-    h1 span { color:var(--gold); }
-    p.lead { font-size:19px; color:#D0D0D0; margin-bottom:32px; }
-    .actions { display:flex; flex-wrap:wrap; gap:14px; margin-bottom:28px; }
-    .btn { display:inline-block; font-weight:700; font-size:16px; line-height:1.2; text-decoration:none; padding:16px 28px; border-radius:8px; border:2px solid var(--gold); background:var(--gold); color:var(--black); text-align:center; }
-    .btn-ghost { background:transparent; color:#fff; border-color:#fff; }
-    .links { font-size:15px; color:#B0B0B0; }
-    .links a { color:#fff; }
-    .links a:hover { color:var(--gold); }
-    @media (max-width:700px) {
-      h1 { font-size:32px; }
+    .lost { max-width:1080px; margin:0 auto; padding:36px 28px 64px; display:grid; grid-template-columns:minmax(0, 1.15fr) minmax(240px, 0.85fr); gap:28px 40px; align-items:center; }
+    p.eyebrow { color:var(--gold); font-weight:800; letter-spacing:.12em; text-transform:uppercase; font-size:13px; margin-bottom:14px; }
+    h1 { font-size:46px; letter-spacing:-0.03em; line-height:1.12; font-weight:800; margin-bottom:16px; }
+    .copy p { font-size:18px; color:#E4E4E4; margin:0 0 12px; }
+    .actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:22px; }
+    .btn { display:inline-flex; align-items:center; justify-content:center; font-weight:800; font-size:16px; line-height:1.2; text-decoration:none; padding:16px 22px; border-radius:8px; border:2px solid var(--gold); background:var(--gold); color:var(--black); text-align:center; }
+    .btn:hover { background:#e0a010; }
+    .andy { width:auto; height:auto; max-width:100%; max-height:640px; margin:0 auto; aspect-ratio:518 / 1118; object-fit:contain; }
+    footer { padding:28px; color:#cfcfcf; }
+    footer .signoff { color:#fff; font-weight:700; margin:0 0 12px; }
+    .social-row { display:flex; gap:12px; align-items:center; }
+    .social-row:empty { display:none; }
+    .social-row a { display:inline-flex; width:36px; height:36px; border-radius:50%; border:1.5px solid var(--gold); align-items:center; justify-content:center; }
+    .social-row svg { width:18px; height:18px; fill:#fff; }
+    @media (max-width:800px) {
+      .lost { grid-template-columns:1fr; padding-top:20px; }
+      .andy { max-height:420px; margin-top:8px; }
+      h1 { font-size:34px; }
       .btn { width:100%; }
     }
   </style>
@@ -46,18 +50,23 @@
     </div>
   </header>
   <main>
-    <div class="wrap">
-      <p class="eyebrow">404</p>
-      <h1>This page isn't <span>here.</span></h1>
-      <p class="lead">The link may be old, or the address might be mistyped. You can head back to the homepage, or book a free 20-minute call if you were trying to get in touch.</p>
-      <div class="actions">
-        <a class="btn" href="/">Back to the homepage</a>
-        <a class="btn btn-ghost" href="https://book.andylee.me/lite/free-20-minute-call">Book a free 20-minute call</a>
+    <div class="lost">
+      <div class="copy">
+        <p class="eyebrow">404</p>
+        <h1>Took a wrong turn? Happens to the best of us.</h1>
+        <p>The page you were after has moved or never existed. Let's get you back on track.</p>
+        <p>Every leader gets lost now and then. The trick is picking the next step.</p>
+        <div class="actions">
+          <a class="btn" href="/">Take me home</a>
+          <a class="btn" href="/articles/">Read the articles</a>
+          <a class="btn" href="/book/">Book a free 20 minute call</a>
+        </div>
       </div>
-      <p class="links">Or go to <a href="/coach-in-your-pocket">Coach in Your Pocket</a>, or <a href="/operator">Operator in Your Corner</a>.</p>
+      <img class="andy" src="/assets/cartoons/andy-404-lost-23e01ce51192.webp" width="518" height="1118" alt="Cartoon of Andy scratching his head over a map" decoding="async">
     </div>
   </main>
   <footer>
+    <p class="signoff">Thanks for stopping by. Lead well this week. Andy</p>
     <div class="social-row" data-social-row></div>
   </footer>
   <script src="/assets/social-links.js?v=1fc39b7d3b31"></script>
