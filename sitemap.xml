@@ -6,12 +6,12 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://theinstantleader.com/operator</loc>
+    <loc>https://theinstantleader.com/operator/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://theinstantleader.com/coach-in-your-pocket</loc>
+    <loc>https://theinstantleader.com/coach-in-your-pocket/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -19,16 +19,6 @@
     <loc>https://theinstantleader.com/book/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://theinstantleader.com/privacy</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://theinstantleader.com/terms</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
   </url>
   <url>
     <loc>https://theinstantleader.com/success/</loc>
