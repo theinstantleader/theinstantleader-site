@@ -155,8 +155,9 @@
   .andy-pointing { height:260px; width:auto; left:776px; right:auto; bottom:0; }
   #faq .wrap { position:relative; }
   .andy-thinking { height:320px; width:auto; left:832px; right:auto; top:72px; }
-  .close { position:relative; }
-  .andy-phone { height:280px; width:auto; left:calc(50% + 312px); right:auto; top:50%; transform:translateY(-50%); }
+  .close-layout { display:grid; grid-template-columns:minmax(0,1fr) auto; column-gap:40px; align-items:center; }
+  .close-copy { min-width:0; }
+  .andy-phone { position:static; height:280px; width:auto; max-width:none; object-fit:contain; object-position:center; justify-self:center; }
   .book-intro { grid-area:intro; }
   .book-offer { grid-area:offer; }
   .book-intro p { font-size:18px; color:#333; max-width:62ch; }
@@ -229,7 +230,7 @@
   footer .links a:hover { color:var(--gold); }
 
   @media (max-width:1099px) {
-    .andy-presenting, .andy-pointing, .andy-thinking, .andy-phone { display:none; }
+    .andy-presenting, .andy-pointing, .andy-thinking { display:none; }
   }
   @media (max-width:1000px) {
     h1 { font-size:48px; }
@@ -272,7 +273,8 @@
     .book-cover { max-width:100%; margin-inline:auto; align-self:auto; gap:0; }
     .book-quote { margin:24px 0 0; max-width:none; }
     .book-quote p { font-size:22px; max-width:16em; }
-    .andy-phone { position:static; display:block; height:150px; width:auto; margin:0 auto 16px; top:auto; transform:none; }
+    .close-layout { grid-template-columns:1fr; row-gap:20px; justify-items:center; }
+    .andy-phone { display:block; height:150px; width:auto; margin:0 auto; }
     .faq { margin-top:20px; }
     .faq summary { font-size:17px; padding:16px 0; }
     .close { padding:32px 0 40px; }
@@ -595,12 +597,14 @@
 </section>
 
 <section class="close" id="close">
-  <img class="andy andy-phone" src="/assets/cartoons/andy-phone.webp" width="363" height="760" alt="Cartoon of Andy Lee holding up his phone, ready for a call" loading="lazy" decoding="async">
-  <div class="wrap">
-    <h2>What would you most like help with right now?</h2>
-    <p>You don't have to have it all worked out first. Book a free 20 minute call, tell me what's going on, and we'll work out your next step together.</p>
-    <a class="btn btn-dark" href="https://book.andylee.me/lite/free-20-minute-call">Book a free 20 minute call</a>
-    <p class="fine"><a href="/book/">Or start with the free book.</a></p>
+  <div class="wrap close-layout">
+    <div class="close-copy">
+      <h2>What would you most like help with right now?</h2>
+      <p>You don't have to have it all worked out first. Book a free 20 minute call, tell me what's going on, and we'll work out your next step together.</p>
+      <a class="btn btn-dark" href="https://book.andylee.me/lite/free-20-minute-call">Book a free 20 minute call</a>
+      <p class="fine"><a href="/book/">Or start with the free book.</a></p>
+    </div>
+    <img class="andy andy-phone" src="/assets/cartoons/andy-phone.webp" width="363" height="760" alt="Cartoon of Andy Lee holding up his phone, ready for a call" loading="lazy" decoding="async">
   </div>
 </section>
 </main>
