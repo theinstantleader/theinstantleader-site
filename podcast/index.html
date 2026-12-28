@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Instant Leader Podcast | Andy Lee</title>
+<meta name="description" content="The Instant Leader podcast. Andy Lee talks with guests about what happened when more was asked of them, and how they handled it. Practical ideas for new managers and small business owners.">
+<meta name="theme-color" content="#111111">
+<link rel="canonical" href="https://theinstantleader.com/podcast/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://theinstantleader.com/podcast/">
+<meta property="og:title" content="The Instant Leader Podcast | Andy Lee">
+<meta property="og:description" content="The Instant Leader podcast. Andy Lee talks with guests about what happened when more was asked of them, and how they handled it. Practical ideas for new managers and small business owners.">
+<meta property="og:image" content="https://theinstantleader.com/assets/og/cards/page-podcast-ddbc28b8cd12.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Instant Leader Podcast. Conversations with people who were asked to lead before they felt ready.">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Instant Leader Podcast | Andy Lee">
+<meta name="twitter:description" content="The Instant Leader podcast. Andy Lee talks with guests about what happened when more was asked of them, and how they handled it. Practical ideas for new managers and small business owners.">
+<meta name="twitter:image" content="https://theinstantleader.com/assets/og/cards/page-podcast-ddbc28b8cd12.png">
+<meta name="twitter:image:alt" content="The Instant Leader Podcast. Conversations with people who were asked to lead before they felt ready.">
+<link rel="icon" href="/assets/favicon.png" type="image/png" sizes="32x32">
+<link rel="icon" href="/assets/favicons/favicon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/inter-latin-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-latin-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/fonts/inter.css?v=4e4dacfe678d">
+<style>
+  :root { --gold:#FBB016; --black:#111111; --ink:#1A1A1A; --grey:#595959; --line:#EAEAEA; --soft:#FDF6E8; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html { scroll-behavior:smooth; }
+  body { font-family: Inter, "Inter Fallback", Arial, system-ui, sans-serif; color:var(--ink); background:#fff; line-height:1.6; font-size:17px; -webkit-font-smoothing:antialiased; }
+  img { max-width:100%; height:auto; display:block; }
+  picture { display:block; max-width:100%; }
+  .wrap { max-width:1120px; margin:0 auto; padding:0 40px; }
+  a { color:inherit; }
+  :focus-visible { outline:2px solid var(--gold); outline-offset:3px; }
+
+  .btn { display:inline-block; font-weight:700; font-size:16px; line-height:1.2; text-decoration:none; padding:16px 28px; border-radius:8px; border:2px solid var(--gold); background:var(--gold); color:var(--black); text-align:center; cursor:pointer; font-family:inherit; transition:transform .15s ease, box-shadow .15s ease; }
+  .btn:hover { transform:translateY(-1px); box-shadow:0 6px 18px rgba(251,176,22,.35); }
+  .btn-sm { padding:10px 18px; font-size:14px; }
+  .btn-dark { background:var(--black); color:#fff; border-color:var(--black); }
+  .btn-dark:hover { box-shadow:0 6px 18px rgba(0,0,0,.25); }
+
+  header { background:var(--black); color:#fff; }
+  header .wrap { display:flex; align-items:center; justify-content:space-between; gap:24px; min-height:76px; }
+  .logo { display:flex; align-items:center; text-decoration:none; flex:none; }
+  .logo img { height:28px; width:224px; aspect-ratio:575 / 72; }
+  nav { display:flex; gap:28px; align-items:center; font-size:15px; font-weight:500; }
+  nav a.navlink { color:#fff; text-decoration:none; opacity:.9; display:inline-flex; align-items:center; gap:8px; }
+  nav a.navlink:hover, nav a.navlink[aria-current="page"] { color:var(--gold); opacity:1; }
+  .spotify-mark { width:16px; height:16px; flex:none; display:block; }
+
+  .hero { background:var(--black); color:#fff; padding:72px 0 80px; }
+  .eyebrow { font-size:13px; font-weight:800; letter-spacing:0.1em; text-transform:uppercase; color:var(--gold); margin-bottom:18px; }
+  h1 { font-size:46px; line-height:1.12; letter-spacing:-0.025em; font-weight:800; margin-bottom:22px; max-width:18em; }
+  .sub { font-size:20px; color:#D9D9D9; max-width:40em; margin-bottom:28px; }
+  .listen-links { margin-top:16px; font-size:15px; color:#D9D9D9; }
+  .listen-links a { color:#fff; font-weight:600; text-decoration:underline; text-underline-offset:3px; }
+  .listen-links a:hover { color:var(--gold); }
+  .listen-links span { margin:0 8px; color:#777; }
+
+  section { padding:80px 0; }
+  h2 { font-size:36px; letter-spacing:-0.02em; line-height:1.15; font-weight:800; margin-bottom:18px; }
+  .lead { font-size:19px; color:var(--grey); max-width:680px; }
+
+  .who { background:var(--soft); }
+  .who-list { list-style:none; margin:28px 0 0; max-width:720px; }
+  .who-list li { position:relative; padding:0 0 16px 22px; font-size:18px; color:#333; }
+  .who-list li:last-child { padding-bottom:0; }
+  .who-list li::before { content:""; position:absolute; left:0; top:0.55em; width:8px; height:8px; border-radius:50%; background:var(--gold); }
+
+  .player { background:#fff; }
+  .embed { margin-top:28px; max-width:720px; border-radius:12px; overflow:hidden; background:#111; }
+  .embed iframe { display:block; width:100%; height:352px; border:0; }
+
+  .next { background:#F6F6F4; }
+  .next-grid { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin-top:28px; }
+  .next-card { display:flex; flex-direction:column; text-decoration:none; color:var(--ink); border:1px solid var(--line); border-top:5px solid var(--gold); border-radius:12px; padding:28px 26px 24px; background:#fff; }
+  .next-card:hover { box-shadow:0 10px 28px rgba(0,0,0,.08); }
+  .next-card h3 { font-size:22px; font-weight:800; line-height:1.3; margin-bottom:12px; }
+  .next-card p { font-size:16.5px; color:var(--grey); }
+  .next-card .go { margin-top:auto; padding-top:20px; font-weight:700; font-size:15px; color:var(--black); }
+  .next-card .go::after { content:" \2192"; color:var(--gold); }
+
+  footer { background:var(--black); color:#A0A0A0; padding:48px 0; font-size:14px; }
+  footer .wrap { display:flex; justify-content:space-between; align-items:center; gap:24px; flex-wrap:wrap; }
+  footer .signoff { flex-basis:100%; margin:0; font-weight:700; color:#fff; }
+  footer .links { display:flex; flex-wrap:wrap; gap:22px; }
+  footer .links a { color:#fff; text-decoration:none; }
+  footer .links a:hover { color:var(--gold); }
+
+  @media (max-width:760px) {
+    body { font-size:16px; }
+    .wrap { padding:0 22px; }
+    header .wrap { min-height:64px; gap:8px; padding-left:12px; padding-right:12px; }
+    nav { gap:10px; }
+    .articles-link, .podcast-link { font-size:12px; gap:5px; white-space:nowrap; }
+    .spotify-mark { width:14px; height:14px; }
+    .logo img { height:16px; width:128px; }
+    header .btn-sm { padding:7px 8px; font-size:11px; white-space:nowrap; }
+    .hero { padding:48px 0 40px; }
+    h1 { font-size:32px; line-height:1.15; margin-bottom:18px; }
+    .sub { font-size:18px; margin-bottom:24px; }
+    .hero .btn { display:block; width:100%; }
+    section { padding:40px 0; }
+    h2 { font-size:28px; }
+    .who-list li, .lead { font-size:17px; }
+    .next-grid { grid-template-columns:1fr; }
+    footer .wrap { flex-direction:column; align-items:flex-start; }
+  }
+  @media (max-width:400px) {
+    header .wrap { gap:6px; padding-left:10px; padding-right:10px; }
+    nav { gap:8px; }
+    .articles-link, .podcast-link { font-size:11px; }
+    .logo img { height:13px; width:104px; }
+    header .btn-sm { padding:6px 6px; font-size:10px; }
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://theinstantleader.com/#organization",
+      "name": "The Instant Leader",
+      "url": "https://theinstantleader.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://theinstantleader.com/assets/til-logo.png",
+        "width": 575,
+        "height": 72
+      },
+      "email": "andy@theinstantleader.com",
+      "founder": {
+        "@id": "https://theinstantleader.com/#andy-lee"
+      },
+      "sameAs": [
+        "https://open.spotify.com/show/2gZTAm0nn2XphJ9BcsnVK3",
+        "https://podcasts.apple.com/us/podcast/the-instant-leader/id1854213247",
+        "https://theinstantleader.substack.com",
+        "https://www.youtube.com/@TheInstantLeader",
+        "https://www.facebook.com/theinstantleader",
+        "https://www.instagram.com/theinstantleaderig",
+        "https://www.tiktok.com/@instantleader",
+        "https://www.linkedin.com/company/the-instant-leader",
+        "https://x.com/instantleader"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://theinstantleader.com/#andy-lee",
+      "name": "Andy Lee",
+      "jobTitle": [
+        "Founder",
+        "Business and leadership coach",
+        "Author",
+        "Podcast host"
+      ],
+      "url": "https://theinstantleader.com/",
+      "image": "https://theinstantleader.com/assets/portraits/andy-beige-blazer.jpg",
+      "email": "andy@theinstantleader.com",
+      "worksFor": {
+        "@id": "https://theinstantleader.com/#organization"
+      },
+      "sameAs": [
+        "https://open.spotify.com/show/2gZTAm0nn2XphJ9BcsnVK3",
+        "https://podcasts.apple.com/us/podcast/the-instant-leader/id1854213247",
+        "https://theinstantleader.substack.com"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://theinstantleader.com/#website",
+      "name": "The Instant Leader",
+      "url": "https://theinstantleader.com/",
+      "inLanguage": "en-GB",
+      "publisher": {
+        "@id": "https://theinstantleader.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://theinstantleader.com/podcast/#webpage",
+      "url": "https://theinstantleader.com/podcast/",
+      "name": "The Instant Leader Podcast",
+      "description": "The Instant Leader podcast. Andy Lee talks with guests about what happened when more was asked of them, and how they handled it. Practical ideas for new managers and small business owners.",
+      "inLanguage": "en-GB",
+      "isPartOf": {
+        "@id": "https://theinstantleader.com/#website"
+      },
+      "about": {
+        "@id": "https://theinstantleader.com/#podcast"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://theinstantleader.com/assets/og/cards/page-podcast-ddbc28b8cd12.png",
+        "width": 1200,
+        "height": 630
+      }
+    },
+    {
+      "@type": "PodcastSeries",
+      "@id": "https://theinstantleader.com/#podcast",
+      "name": "The Instant Leader",
+      "url": "https://theinstantleader.com/podcast/",
+      "description": "In each episode, Andy Lee talks with a guest about what happened when more was asked of them, and how they handled it.",
+      "inLanguage": "en-GB",
+      "author": {
+        "@id": "https://theinstantleader.com/#andy-lee"
+      },
+      "publisher": {
+        "@id": "https://theinstantleader.com/#organization"
+      },
+      "sameAs": [
+        "https://open.spotify.com/show/2gZTAm0nn2XphJ9BcsnVK3",
+        "https://podcasts.apple.com/us/podcast/the-instant-leader/id1854213247",
+        "https://www.youtube.com/channel/UCnv6uICHkZDgb-2P7jNuMCA"
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header id="top">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="The Instant Leader home">
+      <img src="/assets/responsive/til-logo-444.png" srcset="/assets/responsive/til-logo-256.png 256w, /assets/responsive/til-logo-444.png 444w" sizes="(max-width: 340px) 96px, (max-width: 400px) 104px, (max-width: 760px) 128px, 224px" alt="The Instant Leader" width="575" height="72" decoding="async">
+    </a>
+    <nav>
+      <a class="navlink articles-link" href="/articles/">Articles</a>
+      <a class="navlink podcast-link" href="/podcast/" aria-current="page" aria-label="The Instant Leader podcast">
+        <svg class="spotify-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#1DB954" d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>
+        Podcast
+      </a>
+      <a class="btn btn-sm" href="https://book.andylee.me/lite/free-20-minute-call">Book a free 20 minute call</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="hero">
+  <div class="wrap">
+    <p class="eyebrow">The Instant Leader podcast</p>
+    <h1>Conversations with people who were asked to lead before they felt ready</h1>
+    <p class="sub">In each episode, Andy Lee talks with a guest about what happened when more was asked of them, and how they handled it. You'll come away with practical ideas you can use in your own work this week.</p>
+    <a class="btn" href="https://open.spotify.com/show/2gZTAm0nn2XphJ9BcsnVK3" target="_blank" rel="noopener">Listen on Spotify</a>
+    <p class="listen-links">
+      <a href="https://podcasts.apple.com/us/podcast/the-instant-leader/id1854213247" target="_blank" rel="noopener">Apple Podcasts</a>
+      <span aria-hidden="true">·</span>
+      <a href="https://www.youtube.com/channel/UCnv6uICHkZDgb-2P7jNuMCA" target="_blank" rel="noopener">YouTube</a>
+    </p>
+  </div>
+</section>
+
+<section class="who" id="who">
+  <div class="wrap">
+    <h2>Who it's for</h2>
+    <p class="lead">The Instant Leader podcast is for new managers and small business owners who want practical ideas from real conversations.</p>
+    <ul class="who-list">
+      <li>You've been handed more responsibility and you're working it out as you go.</li>
+      <li>You already lead people and want to hear how others have handled the hard moments.</li>
+      <li>You'd rather learn from people's stories than from theory.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="player" id="listen">
+  <div class="wrap">
+    <h2>Listen to the show</h2>
+    <p class="lead">Play recent episodes here, or open the show on Spotify, Apple Podcasts or YouTube.</p>
+    <div class="embed">
+      <iframe src="https://open.spotify.com/embed/show/2gZTAm0nn2XphJ9BcsnVK3" title="The Instant Leader podcast on Spotify" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+    </div>
+  </div>
+</section>
+
+<section class="next" id="next">
+  <div class="wrap">
+    <h2>Where to go next</h2>
+    <div class="next-grid">
+      <a class="next-card" href="/coach-in-your-pocket/">
+        <h3>Coach in Your Pocket</h3>
+        <p>Want help with your own situation? Coach in Your Pocket is 1:1 coaching by message, so you can ask when the moment comes up.</p>
+        <span class="go">See how Coach in Your Pocket works</span>
+      </a>
+      <a class="next-card" href="/book/">
+        <h3>The free book</h3>
+        <p>Prefer to read first? Get the free book, with five frameworks you can try at work.</p>
+        <span class="go">Get the free book</span>
+      </a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="social-row" data-social-row></div>
+    <div class="links">
+      <a href="/articles/">Articles</a>
+      <a href="/podcast/">Podcast</a>
+      <a href="mailto:andy@theinstantleader.com">Contact</a>
+      <a href="/coach-in-your-pocket/">Coach in Your Pocket</a>
+      <a href="/operator/">Operator in Your Corner</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="/terms/">Terms</a>
+    </div>
+    <p class="signoff">Thanks for stopping by. Lead well this week. Andy</p>
+    <div>&copy; 2026 The Instant Leader, a trading name of Righteous Business Ltd.</div>
+  </div>
+</footer>
+
+<script src="/assets/social-links.js?v=75e79e3be42f"></script>
+</body>
+</html>

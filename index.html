@@ -149,6 +149,7 @@
   .book-quote .by { display:block; margin-top:4px; font-size:13px; font-weight:500; }
 
   .andy { position:absolute; pointer-events:none; width:auto; max-width:none; z-index:1; }
+  .andy img { width:auto; max-width:none; height:100%; display:block; }
   #origin .wrap { position:relative; }
   .andy-presenting { height:300px; right:calc(50% + 340px + 32px); top:0; }
   .ways-head { position:relative; }
@@ -157,7 +158,8 @@
   .andy-thinking { height:320px; width:auto; left:832px; right:auto; top:72px; }
   .close-layout { display:grid; grid-template-columns:minmax(0,1fr) auto; column-gap:40px; align-items:center; }
   .close-copy { min-width:0; }
-  .andy-phone { position:static; height:280px; width:auto; max-width:none; object-fit:contain; object-position:center; justify-self:center; }
+  .andy-phone { position:static; height:280px; width:auto; max-width:none; justify-self:center; }
+  .andy-phone img { height:280px; width:auto; object-fit:contain; object-position:center; }
   .book-intro { grid-area:intro; }
   .book-offer { grid-area:offer; }
   .book-intro p { font-size:18px; color:#333; max-width:62ch; }
@@ -275,6 +277,7 @@
     .book-quote p { font-size:22px; max-width:16em; }
     .close-layout { grid-template-columns:1fr; row-gap:20px; justify-items:center; }
     .andy-phone { display:block; height:150px; width:auto; margin:0 auto; }
+    .andy-phone img { height:150px; }
     .faq { margin-top:20px; }
     .faq summary { font-size:17px; padding:16px 0; }
     .close { padding:32px 0 40px; }
@@ -364,8 +367,8 @@
       "@type": "PodcastSeries",
       "@id": "https://theinstantleader.com/#podcast",
       "name": "The Instant Leader",
-      "url": "https://open.spotify.com/show/2gZTAm0nn2XphJ9BcsnVK3",
-      "description": "On The Instant Leader podcast, leaders talk openly about what happens when they're asked to lead more.",
+      "url": "https://theinstantleader.com/podcast/",
+      "description": "In each episode, Andy Lee talks with a guest about what happened when more was asked of them, and how they handled it.",
       "inLanguage": "en-GB",
       "author": {
         "@id": "https://theinstantleader.com/#andy-lee"
@@ -433,7 +436,7 @@
     </a>
     <nav>
       <a class="navlink articles-link" href="/articles/">Articles</a>
-      <a class="navlink podcast-link" href="https://open.spotify.com/show/2gZTAm0nn2XphJ9BcsnVK3?si=7fb5364aac334cf3" target="_blank" rel="noopener" aria-label="The Instant Leader podcast on Spotify">
+      <a class="navlink podcast-link" href="/podcast/" aria-label="The Instant Leader podcast">
         <svg class="spotify-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#1DB954" d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>
         Podcast
       </a>
@@ -470,7 +473,10 @@
 
 <section class="letter" id="origin">
   <div class="wrap">
-    <img class="andy andy-presenting" src="/assets/cartoons/andy-presenting.webp" width="399" height="760" alt="Cartoon of Andy Lee, gesturing towards his letter" loading="lazy" decoding="async">
+    <picture class="andy andy-presenting">
+      <source type="image/webp" srcset="/assets/responsive/andy-presenting-f8ab5294e7f3-158.webp 158w, /assets/responsive/andy-presenting-981b35d8a8c8-316.webp 316w, /assets/responsive/andy-presenting-36b84ca53f7d-399.webp 399w" sizes="158px">
+      <img src="/assets/responsive/andy-presenting-b67894fd8f9e-316.png" srcset="/assets/responsive/andy-presenting-7326f28cb4f6-158.png 158w, /assets/responsive/andy-presenting-b67894fd8f9e-316.png 316w, /assets/responsive/andy-presenting-5babb01a5c8b-399.png 399w" sizes="158px" width="399" height="760" alt="Cartoon of Andy Lee, gesturing towards his letter" loading="lazy" decoding="async">
+    </picture>
     <div class="letter-col">
       <h2>Leadership starts right where you are</h2>
       <p>Maybe someone at work has just asked you to step up. Perhaps you've been handed a team, and somehow you're still doing half their work.</p>
@@ -493,7 +499,10 @@
     <div class="ways-head">
       <h2>Which one sounds like you?</h2>
       <p class="lead">Here are the ways we work together. Each one has its own page, so you can read the details in your own time.</p>
-      <img class="andy andy-pointing" src="/assets/cartoons/andy-pointing.webp" width="365" height="760" alt="Cartoon of Andy Lee pointing to the support options" loading="lazy" decoding="async">
+      <picture class="andy andy-pointing">
+        <source type="image/webp" srcset="/assets/responsive/andy-pointing-ac4577a9c6a9-125.webp 125w, /assets/responsive/andy-pointing-bf929651b0cd-250.webp 250w, /assets/responsive/andy-pointing-78d44ab2feb3-365.webp 365w" sizes="125px">
+        <img src="/assets/responsive/andy-pointing-3977332fe4ab-250.png" srcset="/assets/responsive/andy-pointing-f6b8af3bc769-125.png 125w, /assets/responsive/andy-pointing-3977332fe4ab-250.png 250w, /assets/responsive/andy-pointing-14ffdc3c3ffc-365.png 365w" sizes="125px" width="365" height="760" alt="Cartoon of Andy Lee pointing to the support options" loading="lazy" decoding="async">
+      </picture>
     </div>
     <div class="cards">
       <a class="card" href="/coach-in-your-pocket/">
@@ -553,11 +562,11 @@
       <div>
         <h2>Hi, I'm Andy Lee</h2>
         <p>This is us. I'm Andy, and that's my wife Lisa and our son Jaxon. I feel truly blessed to share life with these two. Our family is precious to me, and so much of what I believe about leading well starts at home. My Christian faith is at the root of those beliefs, and it shapes how I treat people. Everything here is open to you, whatever you believe.</p>
-        <p>I'm a business and leadership coach and the founder of The Instant Leader.</p>
+        <p>I'm Andy Lee, founder of The Instant Leader, a business and leadership coach, and host of The Instant Leader podcast.</p>
         <h3>How I got here</h3>
         <p>Over the years I've had all sorts of job titles, and I've been unemployed too. I've also stepped into managing people for the first time myself, with good intentions and very little guidance on how to actually lead people.</p>
         <p>At The Instant Leader, we help people lead well, wherever life needs them.</p>
-        <p class="hear">On <a class="faq-link" href="https://open.spotify.com/show/2gZTAm0nn2XphJ9BcsnVK3?si=7fb5364aac334cf3" target="_blank" rel="noopener"><svg class="spotify-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#1DB954" d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>The Instant Leader podcast</a>, leaders talk openly about what happens when they're asked to lead more. Guests have included a chief executive who moved from the classroom to the boardroom, and a learning and development manager in the public sector.</p>
+        <p class="hear">On <a class="faq-link" href="/podcast/"><svg class="spotify-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#1DB954" d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>The Instant Leader podcast</a>, leaders talk openly about what happens when they're asked to lead more. Guests have included a chief executive who moved from the classroom to the boardroom, and a learning and development manager in the public sector.</p>
       </div>
     </div>
   </div>
@@ -604,7 +613,10 @@
       <a class="btn btn-dark" href="https://book.andylee.me/lite/free-20-minute-call">Book a free 20 minute call</a>
       <p class="fine"><a href="/book/">Or start with the free book.</a></p>
     </div>
-    <img class="andy andy-phone" src="/assets/cartoons/andy-phone-7933eeaab60d.webp" width="363" height="760" alt="Cartoon of Andy Lee holding up his phone, ready for a call" loading="lazy" decoding="async">
+    <picture class="andy andy-phone">
+      <source type="image/webp" srcset="/assets/responsive/andy-phone-c91b90f74d19-72.webp 72w, /assets/responsive/andy-phone-d8646cf65c4d-144.webp 144w, /assets/responsive/andy-phone-0c666032ad44-216.webp 216w, /assets/responsive/andy-phone-8bb5da9e2c1e-268.webp 268w, /assets/responsive/andy-phone-d381603a16b4-363.webp 363w" sizes="(max-width: 760px) 72px, 134px">
+      <img src="/assets/responsive/andy-phone-8323203add58-268.png" srcset="/assets/responsive/andy-phone-2631e7edf646-72.png 72w, /assets/responsive/andy-phone-b33b594d1a1e-144.png 144w, /assets/responsive/andy-phone-7903acd67909-216.png 216w, /assets/responsive/andy-phone-8323203add58-268.png 268w, /assets/responsive/andy-phone-f14b6c79bbfa-363.png 363w" sizes="(max-width: 760px) 72px, 134px" width="363" height="760" alt="Cartoon of Andy Lee holding up his phone, ready for a call" loading="lazy" decoding="async">
+    </picture>
   </div>
 </section>
 </main>
@@ -614,6 +626,7 @@
     <div class="social-row" data-social-row></div>
     <div class="links">
       <a href="/articles/">Articles</a>
+      <a href="/podcast/">Podcast</a>
       <a href="mailto:andy@theinstantleader.com">Contact</a>
       <a href="/coach-in-your-pocket/">Coach in Your Pocket</a>
       <a href="/operator/">Operator in Your Corner</a>
@@ -625,6 +638,6 @@
   </div>
 </footer>
 
-<script src="/assets/social-links.js?v=1fc39b7d3b31"></script>
+<script src="/assets/social-links.js?v=75e79e3be42f"></script>
 </body>
 </html>
