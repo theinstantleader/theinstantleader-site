@@ -21,11 +21,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://theinstantleader.com/success/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://theinstantleader.com/articles/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -91,7 +86,22 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://theinstantleader.com/articles/how-to-build-trust-as-a-new-manager/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://theinstantleader.com/articles/how-to-command-the-room-chairing-meetings-where-everyone-else-outranks-you/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://theinstantleader.com/articles/how-to-have-difficult-conversations-as-a-new-manager/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://theinstantleader.com/articles/how-to-set-clear-expectations-as-a-new-manager/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

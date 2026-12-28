@@ -7,6 +7,26 @@ const ARTICLE_THEMES = [
     label: "Communicating at work",
     articles: [
       {
+        slug: "how-to-have-difficult-conversations-as-a-new-manager",
+        title: "How to Have Difficult Conversations as a New Manager",
+        date: "28 Dec 2026",
+        excerpt: "A calm way into the conversation you've been putting off, using C.A.R.E.",
+        tag: "Communicating at work",
+        icon: "messages-square",
+        words: 2441,
+        minutes: 11
+      },
+      {
+        slug: "how-to-set-clear-expectations-as-a-new-manager",
+        title: "How to Set Clear Expectations as a New Manager",
+        date: "28 Dec 2026",
+        excerpt: "Say what good looks like, then ask them to say it back in their own words",
+        tag: "Communicating at work",
+        icon: "list-checks",
+        words: 2062,
+        minutes: 9
+      },
+      {
         slug: "the-foundation-of-workplace-communication",
         title: "The Foundation of Workplace Communication",
         date: "25 Nov 2025",
@@ -59,7 +79,7 @@ const ARTICLE_THEMES = [
         excerpt: "The feedback question that beats \"How am I doing?\"",
         tag: "Giving and receiving feedback",
         icon: "reply",
-        words: 675,
+        words: 674,
         minutes: 3
       },
       {
@@ -78,6 +98,16 @@ const ARTICLE_THEMES = [
     id: "confidence",
     label: "Confidence from within",
     articles: [
+      {
+        slug: "how-to-build-trust-as-a-new-manager",
+        title: "How to Build Trust as a New Manager",
+        date: "28 Dec 2026",
+        excerpt: "Keep your word, be open about what you don't know, and give credit",
+        tag: "Confidence from within",
+        icon: "shield",
+        words: 2132,
+        minutes: 10
+      },
       {
         slug: "building-your-internal-authority",
         title: "Building Your Internal Authority",
