@@ -306,11 +306,93 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "WebPage",
-  "name": "Business Owner Support UK | Operator in Your Corner",
-  "url": "https://theinstantleader.com/operator/",
-  "description": "Does everything still come back to you? 1:1 support for business owners from Andy Lee. Find what's holding the business back and get your team fixing it.",
-  "isPartOf": { "@type": "WebSite", "name": "The Instant Leader", "url": "https://theinstantleader.com/" }
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://theinstantleader.com/#organization",
+      "name": "The Instant Leader",
+      "url": "https://theinstantleader.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://theinstantleader.com/assets/til-logo.png",
+        "width": 575,
+        "height": 72
+      },
+      "email": "andy@theinstantleader.com",
+      "founder": {
+        "@id": "https://theinstantleader.com/#andy-lee"
+      },
+      "sameAs": [
+        "https://open.spotify.com/show/2gZTAm0nn2XphJ9BcsnVK3",
+        "https://podcasts.apple.com/us/podcast/the-instant-leader/id1854213247",
+        "https://theinstantleader.substack.com",
+        "https://www.youtube.com/@TheInstantLeader",
+        "https://www.facebook.com/theinstantleader",
+        "https://www.instagram.com/theinstantleaderig",
+        "https://www.tiktok.com/@instantleader",
+        "https://www.linkedin.com/company/the-instant-leader",
+        "https://x.com/instantleader"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://theinstantleader.com/#andy-lee",
+      "name": "Andy Lee",
+      "jobTitle": [
+        "Founder",
+        "Business and leadership coach"
+      ],
+      "url": "https://theinstantleader.com/",
+      "image": "https://theinstantleader.com/assets/portraits/andy-beige-blazer.jpg",
+      "email": "andy@theinstantleader.com",
+      "worksFor": {
+        "@id": "https://theinstantleader.com/#organization"
+      },
+      "sameAs": [
+        "https://open.spotify.com/show/2gZTAm0nn2XphJ9BcsnVK3",
+        "https://podcasts.apple.com/us/podcast/the-instant-leader/id1854213247",
+        "https://theinstantleader.substack.com"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://theinstantleader.com/#website",
+      "name": "The Instant Leader",
+      "url": "https://theinstantleader.com/",
+      "inLanguage": "en-GB",
+      "publisher": {
+        "@id": "https://theinstantleader.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://theinstantleader.com/operator/#webpage",
+      "name": "Business Owner Support UK | Operator in Your Corner",
+      "url": "https://theinstantleader.com/operator/",
+      "description": "Does everything still come back to you? 1:1 support for business owners from Andy Lee. Find what's holding the business back and get your team fixing it.",
+      "isPartOf": {
+        "@id": "https://theinstantleader.com/#website"
+      },
+      "about": {
+        "@id": "https://theinstantleader.com/operator/#service"
+      },
+      "publisher": {
+        "@id": "https://theinstantleader.com/#organization"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://theinstantleader.com/operator/#service",
+      "name": "Operator in Your Corner",
+      "serviceType": "1:1 support for business owners",
+      "url": "https://theinstantleader.com/operator/",
+      "provider": {
+        "@id": "https://theinstantleader.com/#organization"
+      },
+      "areaServed": "GB",
+      "description": "1:1 support for business owners from Andy Lee. He works beside you, finds what is holding the business back and helps your team fix it, so you can step back from more of the day to day."
+    }
+  ]
 }
 </script>
 </head>
@@ -345,7 +427,7 @@
     <div class="hero-art">
       <picture>
         <source type="image/webp" srcset="/assets/responsive/operator-hero-d00f40a579f8-480.webp 480w, /assets/responsive/operator-hero-b7d6347a1991-720.webp 720w, /assets/responsive/operator-hero-b163fbc1e36b-960.webp 960w" sizes="(max-width: 1000px) 260px, 360px">
-        <img src="/assets/responsive/operator-hero-01dce706223b-720.png" srcset="/assets/responsive/operator-hero-e504b0d9edd2-480.png 480w, /assets/responsive/operator-hero-01dce706223b-720.png 720w, /assets/responsive/operator-hero-51a807e303dd-960.png 960w" sizes="(max-width: 1000px) 260px, 360px" width="2120" height="3070" alt="Cartoon of Andy Lee seated on a stool with a mug" decoding="async" fetchpriority="high">
+        <img src="/assets/responsive/operator-hero-64f4b027302e-720.png" srcset="/assets/responsive/operator-hero-e504b0d9edd2-480.png 480w, /assets/responsive/operator-hero-64f4b027302e-720.png 720w, /assets/responsive/operator-hero-dcad07721715-960.png 960w" sizes="(max-width: 1000px) 260px, 360px" width="2120" height="3070" alt="Cartoon of Andy Lee seated on a stool with a mug" decoding="async" fetchpriority="high">
       </picture>
     </div>
   </div>
@@ -446,7 +528,7 @@
       </div>
       <picture>
         <source type="image/webp" srcset="/assets/responsive/operator-owner-c2c1f73ca2c4-480.webp 480w, /assets/responsive/operator-owner-cb407caac24c-720.webp 720w, /assets/responsive/operator-owner-287e3e1afb0d-975.webp 975w" sizes="(max-width: 760px) 92vw, 680px">
-        <img src="/assets/responsive/operator-owner-e945431fbf5c-720.png" srcset="/assets/responsive/operator-owner-ba06dfcf31b9-480.png 480w, /assets/responsive/operator-owner-e945431fbf5c-720.png 720w, /assets/responsive/operator-owner-493698a79185-975.png 975w" sizes="(max-width: 760px) 92vw, 680px" width="975" height="781" alt="Cartoon of a frustrated man at his crowded desk" loading="lazy" decoding="async">
+        <img src="/assets/responsive/operator-owner-a64ff09cb1fc-720.png" srcset="/assets/responsive/operator-owner-ba06dfcf31b9-480.png 480w, /assets/responsive/operator-owner-a64ff09cb1fc-720.png 720w, /assets/responsive/operator-owner-64df7b6277e6-975.png 975w" sizes="(max-width: 760px) 92vw, 680px" width="975" height="781" alt="Cartoon of a frustrated man at his crowded desk" loading="lazy" decoding="async">
       </picture>
     </div>
     <div class="prose"><p>Here's how a week can go.</p></div>
@@ -614,7 +696,7 @@
     </div>
     <picture>
       <source type="image/webp" srcset="/assets/responsive/operator-call-baff7d851825-480.webp 480w, /assets/responsive/operator-call-e6a6ade0b541-720.webp 720w, /assets/responsive/operator-call-ac0f98431f6c-960.webp 960w" sizes="(max-width: 760px) 92vw, 420px">
-      <img src="/assets/responsive/operator-call-bd1787c52bdc-720.png" srcset="/assets/responsive/operator-call-2a908fb0d5dd-480.png 480w, /assets/responsive/operator-call-bd1787c52bdc-720.png 720w, /assets/responsive/operator-call-e5025c94b61d-960.png 960w" sizes="(max-width: 760px) 92vw, 420px" width="2974" height="2394" alt="A video call between Andy Lee and a client" loading="lazy" decoding="async">
+      <img src="/assets/responsive/operator-call-70c51afcd56a-720.png" srcset="/assets/responsive/operator-call-2a908fb0d5dd-480.png 480w, /assets/responsive/operator-call-70c51afcd56a-720.png 720w, /assets/responsive/operator-call-0df27939d4e4-960.png 960w" sizes="(max-width: 760px) 92vw, 420px" width="2974" height="2394" alt="A video call between Andy Lee and a client" loading="lazy" decoding="async">
     </picture>
     </div>
   </div>
@@ -812,7 +894,7 @@
     <div class="phone-art">
       <picture>
         <source type="image/webp" srcset="/assets/responsive/operator-phone-166d134728aa-480.webp 480w, /assets/responsive/operator-phone-3c2b7388e026-720.webp 720w, /assets/responsive/operator-phone-db63958c94c7-960.webp 960w" sizes="220px">
-        <img src="/assets/responsive/operator-phone-2370f1b32bd7-720.png" srcset="/assets/responsive/operator-phone-dde4cc8a1d32-480.png 480w, /assets/responsive/operator-phone-2370f1b32bd7-720.png 720w, /assets/responsive/operator-phone-eb15a434f062-960.png 960w" sizes="220px" width="1532" height="3456" alt="Cartoon of Andy Lee on the phone, hand open" loading="lazy" decoding="async">
+        <img src="/assets/responsive/operator-phone-5683cba86be0-720.png" srcset="/assets/responsive/operator-phone-5bde8d36f364-480.png 480w, /assets/responsive/operator-phone-5683cba86be0-720.png 720w, /assets/responsive/operator-phone-5bc8bffb2cca-960.png 960w" sizes="220px" width="1532" height="3456" alt="Cartoon of Andy Lee on the phone, hand open" loading="lazy" decoding="async">
       </picture>
     </div>
   </div>

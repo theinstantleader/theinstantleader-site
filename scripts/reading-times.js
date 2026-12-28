@@ -12,12 +12,15 @@ const root = path.join(__dirname, "..");
 const catalogPath = path.join(root, "assets", "articles-catalog.js");
 
 const TOPICS = {
+  "how-to-have-difficult-conversations-as-a-new-manager": ["Communicating at work", "messages-square"],
+  "how-to-set-clear-expectations-as-a-new-manager": ["Communicating at work", "list-checks"],
   "the-foundation-of-workplace-communication": ["Communicating at work", "messages-square"],
   "eliminating-misunderstandings": ["Communicating at work", "message-square"],
   "seeing-beyond-words": ["Communicating at work", "eye"],
   "the-one-question-that-resolves-conflict-before-it-begins": ["Communicating at work", "scale"],
   "the-power-of-feedback": ["Giving and receiving feedback", "reply"],
   "how-do-i-give-feedback-to-my-boss": ["Giving and receiving feedback", "message-square"],
+  "how-to-build-trust-as-a-new-manager": ["Confidence from within", "shield"],
   "building-your-internal-authority": ["Confidence from within", "shield"],
   "overcoming-leadership-hesitation": ["Confidence from within", "hourglass"],
   "the-mirror-of-self-worth": ["Confidence from within", "user-round"],
