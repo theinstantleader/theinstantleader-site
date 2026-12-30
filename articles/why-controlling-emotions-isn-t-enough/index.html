@@ -20,7 +20,59 @@
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/inter-latin-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-latin-800.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/fonts/inter.css?v=4e4dacfe678d">
+<style>
+/* Self-hosted Inter (latin). font-display: swap, with an Arial fallback sized to Inter so the swap does not move the hero. */
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-500.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-600.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-700.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-800.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-500-italic.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Inter Fallback";
+  src: local("Arial"), local("Liberation Sans");
+  size-adjust: 107.4%;
+  ascent-override: 90.2%;
+  descent-override: 22.46%;
+  line-gap-override: 0%;
+}
+</style>
 <link rel="stylesheet" href="/assets/pages.css?v=bd90858aa321">
 <script type="application/ld+json">
 {
@@ -66,7 +118,7 @@
 <div class="sheet">
 <p class="read-time">2 min read</p>
 <h1>Why &quot;Controlling&quot; Emotions Isn&#x27;t Enough</h1>
-<img class="shot" loading="lazy" decoding="async" src="/assets/migrated/c26564e4e1c6.webp" alt="Two sad yellow emoji cushions sitting in a tin covered with emoji faces" width="1120" height="588">
+<img class="shot" decoding="async" src="/assets/migrated/c26564e4e1c6.webp" alt="Two sad yellow emoji cushions sitting in a tin covered with emoji faces" width="1120" height="588" fetchpriority="high" loading="eager">
 <p>In the theatre of professional life, we&#x27;ve all witnessed the scene: a colleague abruptly leaves a meeting, jaw clenched, insisting &quot;everything&#x27;s fine.&quot; Hours later, the passive-aggressive emails begin.</p>
 <p>Or perhaps we&#x27;ve been that person ourselves, believing that swallowing our frustrations demonstrates emotional strength.</p>
 <p>For decades, conventional wisdom has praised emotional control as the hallmark of workplace maturity. But what if that&#x27;s only half the equation?</p>

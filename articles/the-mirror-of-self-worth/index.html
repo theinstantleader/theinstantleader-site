@@ -20,7 +20,59 @@
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/inter-latin-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-latin-800.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/fonts/inter.css?v=4e4dacfe678d">
+<style>
+/* Self-hosted Inter (latin). font-display: swap, with an Arial fallback sized to Inter so the swap does not move the hero. */
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-500.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-600.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-700.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-800.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-500-italic.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Inter Fallback";
+  src: local("Arial"), local("Liberation Sans");
+  size-adjust: 107.4%;
+  ascent-override: 90.2%;
+  descent-override: 22.46%;
+  line-gap-override: 0%;
+}
+</style>
 <link rel="stylesheet" href="/assets/pages.css?v=bd90858aa321">
 <script type="application/ld+json">
 {
@@ -66,7 +118,7 @@
 <div class="sheet">
 <p class="read-time">2 min read</p>
 <h1>The Mirror of Self-Worth</h1>
-<img class="shot" loading="lazy" decoding="async" src="/assets/migrated/df6fff6d461d.webp" alt="Two hands in black and white, fingertips almost touching" width="1120" height="588">
+<img class="shot" decoding="async" src="/assets/migrated/df6fff6d461d.webp" alt="Two hands in black and white, fingertips almost touching" width="1120" height="588" fetchpriority="high" loading="eager">
 <p>Understanding your value isn&#x27;t about ego; it&#x27;s about accuracy. Many professionals consistently undervalue their contributions, expertise, and potential. This misalignment between actual value and perceived value creates a leadership deficit that affects not just the individual but entire teams and organisations.</p>
 <p>Consider how many innovations have been lost, how many solutions have remained unspoken, and how many positive changes have never materialised simply because someone who had the insight lacked the self-perception to share it. Your unique combination of experiences, skills, and perspective creates value that no one else can offer in quite the same way.</p>
 <p>Think of your professional value like an iceberg. What others immediately recognise as your title, formal responsibilities, or official achievements represents just the visible portion above the waterline. Beneath the surface lies the vast majority: your problem-solving approaches, interpersonal skills, emotional intelligence, creativity, resilience, and countless other dimensions that make your contribution unique and valuable.</p>

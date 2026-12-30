@@ -21,7 +21,59 @@
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/inter-latin-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-latin-800.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/fonts/inter.css?v=4e4dacfe678d">
+<style>
+/* Self-hosted Inter (latin). font-display: swap, with an Arial fallback sized to Inter so the swap does not move the hero. */
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-500.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-600.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-700.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-800.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-500-italic.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Inter Fallback";
+  src: local("Arial"), local("Liberation Sans");
+  size-adjust: 107.4%;
+  ascent-override: 90.2%;
+  descent-override: 22.46%;
+  line-gap-override: 0%;
+}
+</style>
 <link rel="stylesheet" href="/assets/pages.css?v=bd90858aa321">
 <script type="application/ld+json">
 {
@@ -39,7 +91,7 @@
   },
   "mainEntity": {
     "@type": "ItemList",
-    "numberOfItems": 36,
+    "numberOfItems": 39,
     "itemListElement": [
       {
         "@type": "ListItem",
@@ -80,180 +132,198 @@
       {
         "@type": "ListItem",
         "position": 7,
+        "url": "https://theinstantleader.com/articles/how-to-give-feedback-as-a-new-manager/",
+        "name": "How to Give Feedback as a New Manager"
+      },
+      {
+        "@type": "ListItem",
+        "position": 8,
         "url": "https://theinstantleader.com/articles/the-power-of-feedback/",
         "name": "The Power of Feedback"
       },
       {
         "@type": "ListItem",
-        "position": 8,
+        "position": 9,
         "url": "https://theinstantleader.com/articles/how-do-i-give-feedback-to-my-boss/",
         "name": "How Do I Give Feedback to My Boss?"
       },
       {
         "@type": "ListItem",
-        "position": 9,
+        "position": 10,
+        "url": "https://theinstantleader.com/articles/how-to-motivate-your-team-as-a-new-manager/",
+        "name": "How to Motivate Your Team as a New Manager"
+      },
+      {
+        "@type": "ListItem",
+        "position": 11,
         "url": "https://theinstantleader.com/articles/how-to-build-trust-as-a-new-manager/",
         "name": "How to Build Trust as a New Manager"
       },
       {
         "@type": "ListItem",
-        "position": 10,
+        "position": 12,
         "url": "https://theinstantleader.com/articles/building-your-internal-authority/",
         "name": "Building Your Internal Authority"
       },
       {
         "@type": "ListItem",
-        "position": 11,
+        "position": 13,
         "url": "https://theinstantleader.com/articles/overcoming-leadership-hesitation/",
         "name": "Overcoming Leadership Hesitation"
       },
       {
         "@type": "ListItem",
-        "position": 12,
+        "position": 14,
         "url": "https://theinstantleader.com/articles/the-mirror-of-self-worth/",
         "name": "The Mirror of Self-Worth"
       },
       {
         "@type": "ListItem",
-        "position": 13,
+        "position": 15,
         "url": "https://theinstantleader.com/articles/the-shadow-that-follows/",
         "name": "The Shadow That Follows"
       },
       {
         "@type": "ListItem",
-        "position": 14,
+        "position": 16,
         "url": "https://theinstantleader.com/articles/silence-your-inner-critic/",
         "name": "Silence Your Inner Critic"
       },
       {
         "@type": "ListItem",
-        "position": 15,
+        "position": 17,
         "url": "https://theinstantleader.com/articles/overcome-the-fear-of-speaking-up/",
         "name": "Overcome the Fear of Speaking Up"
       },
       {
         "@type": "ListItem",
-        "position": 16,
+        "position": 18,
         "url": "https://theinstantleader.com/articles/the-invisible-crown-do-you-feel-like-a-leader-yet/",
         "name": "The Invisible Crown: Do You Feel Like a Leader Yet?"
       },
       {
         "@type": "ListItem",
-        "position": 17,
+        "position": 19,
         "url": "https://theinstantleader.com/articles/beyond-technical-expertise/",
         "name": "Beyond Technical Expertise"
       },
       {
         "@type": "ListItem",
-        "position": 18,
+        "position": 20,
         "url": "https://theinstantleader.com/articles/intentional-learning-vs-incidental-acquisition/",
         "name": "Intentional Learning vs. Incidental Acquisition"
       },
       {
         "@type": "ListItem",
-        "position": 19,
+        "position": 21,
         "url": "https://theinstantleader.com/articles/integrating-emotional-growth-into-daily-life/",
         "name": "Integrating Emotional Growth into Daily Life"
       },
       {
         "@type": "ListItem",
-        "position": 20,
+        "position": 22,
         "url": "https://theinstantleader.com/articles/the-myth-of-the-born-emotionally-intelligent/",
         "name": "The Myth of the \"Born Emotionally Intelligent\""
       },
       {
         "@type": "ListItem",
-        "position": 21,
+        "position": 23,
         "url": "https://theinstantleader.com/articles/why-controlling-emotions-isn-t-enough/",
         "name": "Why \"Controlling\" Emotions Isn't Enough"
       },
       {
         "@type": "ListItem",
-        "position": 22,
+        "position": 24,
         "url": "https://theinstantleader.com/articles/emotional-mastery-for-leaders/",
         "name": "Emotional Mastery for Leaders"
       },
       {
         "@type": "ListItem",
-        "position": 23,
+        "position": 25,
         "url": "https://theinstantleader.com/articles/from-initiative-to-influence/",
         "name": "From Initiative to Influence"
       },
       {
         "@type": "ListItem",
-        "position": 24,
+        "position": 26,
         "url": "https://theinstantleader.com/articles/how-do-i-delegate-tasks-to-others-when-they-don-t-report-to-me/",
         "name": "How Do I Delegate Tasks to Others When They Don't Report to Me?"
       },
       {
         "@type": "ListItem",
-        "position": 25,
+        "position": 27,
         "url": "https://theinstantleader.com/articles/how-to-command-the-room-chairing-meetings-where-everyone-else-outranks-you/",
         "name": "How to Command the Room: Chairing Meetings Where Everyone Else Outranks You"
       },
       {
         "@type": "ListItem",
-        "position": 26,
+        "position": 28,
+        "url": "https://theinstantleader.com/articles/how-to-stop-avoiding-hard-decisions-as-a-new-manager/",
+        "name": "How to Stop Avoiding Hard Decisions as a New Manager"
+      },
+      {
+        "@type": "ListItem",
+        "position": 29,
         "url": "https://theinstantleader.com/articles/redefining-success-in-leadership/",
         "name": "Redefining Success in Leadership"
       },
       {
         "@type": "ListItem",
-        "position": 27,
+        "position": 30,
         "url": "https://theinstantleader.com/articles/the-leadership-mindset-shift/",
         "name": "The Leadership Mindset Shift"
       },
       {
         "@type": "ListItem",
-        "position": 28,
+        "position": 31,
         "url": "https://theinstantleader.com/articles/the-art-of-decisive-leadership/",
         "name": "The Art of Decisive Leadership"
       },
       {
         "@type": "ListItem",
-        "position": 29,
+        "position": 32,
         "url": "https://theinstantleader.com/articles/everyday-leadership-opportunities/",
         "name": "Everyday Leadership Opportunities"
       },
       {
         "@type": "ListItem",
-        "position": 30,
+        "position": 33,
         "url": "https://theinstantleader.com/articles/never-stop-learning/",
         "name": "Never Stop Learning"
       },
       {
         "@type": "ListItem",
-        "position": 31,
+        "position": 34,
         "url": "https://theinstantleader.com/articles/democratising-leadership/",
         "name": "Democratising Leadership"
       },
       {
         "@type": "ListItem",
-        "position": 32,
+        "position": 35,
         "url": "https://theinstantleader.com/articles/actions-speak-louder/",
         "name": "Actions Speak Louder"
       },
       {
         "@type": "ListItem",
-        "position": 33,
+        "position": 36,
         "url": "https://theinstantleader.com/articles/the-unexpected-leader-in-everyone/",
         "name": "The Unexpected Leader in Everyone"
       },
       {
         "@type": "ListItem",
-        "position": 34,
+        "position": 37,
         "url": "https://theinstantleader.com/articles/creating-impact-where-you-stand/",
         "name": "Creating Impact Where You Stand"
       },
       {
         "@type": "ListItem",
-        "position": 35,
+        "position": 38,
         "url": "https://theinstantleader.com/articles/fitting-into-a-new-organisational-culture-without-losing-your-individuality/",
         "name": "Fitting into a New Organisational Culture Without Losing Your Individuality"
       },
       {
         "@type": "ListItem",
-        "position": 36,
+        "position": 39,
         "url": "https://theinstantleader.com/articles/think-you-can-t-make-a-difference/",
         "name": "Think You Can't Make A Difference?"
       }
@@ -299,7 +369,7 @@
     <div>&copy; 2026 The Instant Leader, a trading name of Righteous Business Ltd.</div>
   </div>
 </footer>
-<script src="/assets/articles-catalog.js?v=6e7aed039175"></script>
+<script src="/assets/articles-catalog.js?v=9c5ccb4ef5a9"></script>
 <script src="/assets/article-icons.js?v=a1f8a3f1c5d5"></script>
 <script>
 (function () {

@@ -20,7 +20,59 @@
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/inter-latin-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-latin-800.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/fonts/inter.css?v=4e4dacfe678d">
+<style>
+/* Self-hosted Inter (latin). font-display: swap, with an Arial fallback sized to Inter so the swap does not move the hero. */
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-500.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-600.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-700.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-800.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-500-italic.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Inter Fallback";
+  src: local("Arial"), local("Liberation Sans");
+  size-adjust: 107.4%;
+  ascent-override: 90.2%;
+  descent-override: 22.46%;
+  line-gap-override: 0%;
+}
+</style>
 <link rel="stylesheet" href="/assets/pages.css?v=bd90858aa321">
 <script type="application/ld+json">
 {
@@ -66,7 +118,7 @@
 <div class="sheet">
 <p class="read-time">4 min read</p>
 <h1>The Invisible Crown: Do You Feel Like a Leader Yet?</h1>
-<img class="shot" loading="lazy" decoding="async" src="/assets/migrated/64b77099e04f.jpg" alt="Two sticky notes on a notebook reading IMPOSTER and SYNDROME" width="1120" height="630">
+<img class="shot" decoding="async" src="/assets/migrated/64b77099e04f.jpg" alt="Two sticky notes on a notebook reading IMPOSTER and SYNDROME" width="1120" height="630" fetchpriority="high" loading="eager">
 <p>Have you ever felt like a fraud in your own life? Like at any moment, someone might pull back the curtain and reveal that you&#x27;re not who you claim to be – especially when it comes to leadership.</p>
 <p>You&#x27;re not alone. This feeling, my friends, is known as &quot;imposter syndrome,&quot; and it&#x27;s more common than you might think. It&#x27;s like having a persistent, niggling voice in your head that constantly asks, &quot;I don&#x27;t feel like a leader, so am I even one?&quot;</p>
 <p>So you&#x27;ve just been handed a project at work. Instead of feeling empowered, you&#x27;re inwardly panicking. &quot;Why me? What do they see that I don&#x27;t?&quot; you wonder. Accompanying these doubts are palpable emotions – anxiety, fear, and a sense of being out of your depth.</p>

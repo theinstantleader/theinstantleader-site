@@ -21,7 +21,59 @@
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/inter-latin-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-latin-800.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/fonts/inter.css?v=4e4dacfe678d">
+<style>
+/* Self-hosted Inter (latin). font-display: swap, with an Arial fallback sized to Inter so the swap does not move the hero. */
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-500.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-600.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-700.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-800.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-500-italic.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Inter Fallback";
+  src: local("Arial"), local("Liberation Sans");
+  size-adjust: 107.4%;
+  ascent-override: 90.2%;
+  descent-override: 22.46%;
+  line-gap-override: 0%;
+}
+</style>
 <link rel="stylesheet" href="/assets/pages.css?v=bd90858aa321">
 <script type="application/ld+json">
 {
@@ -67,7 +119,7 @@
 <div class="sheet">
 <p class="read-time">3 min read</p>
 <h1>Eliminating Misunderstandings</h1>
-<img class="shot" loading="lazy" decoding="async" src="/assets/migrated/5cb4f090f2ae.webp" alt="Colourful arrows labelled who, what, when, where, why and how" width="1120" height="588">
+<img class="shot" decoding="async" src="/assets/migrated/5cb4f090f2ae.webp" alt="Colourful arrows labelled who, what, when, where, why and how" width="1120" height="588" fetchpriority="high" loading="eager">
 <p>A 2008 <a class="in" href="https://cognisco.com/perch/resources/Downloads/idc-white-paper-18-7-billion-counting-the-cost-of-employee-misunderstanding.pdf" target="_blank" rel="noopener">IDC study of 400 UK and US companies</a> estimated that employee misunderstanding cost UK and US businesses £18.7 billion in a single year.</p>
 <p>These misunderstandings create costly delays, duplicated work, and strained relationships. Even minor miscommunications compound over time, gradually eroding trust and productivity.</p>
 <p>When we communicate, we make assumptions about shared understanding.</p>

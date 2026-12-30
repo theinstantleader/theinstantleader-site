@@ -20,7 +20,59 @@
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/inter-latin-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-latin-800.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/fonts/inter.css?v=4e4dacfe678d">
+<style>
+/* Self-hosted Inter (latin). font-display: swap, with an Arial fallback sized to Inter so the swap does not move the hero. */
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-500.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-600.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-700.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-800.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-500-italic.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Inter Fallback";
+  src: local("Arial"), local("Liberation Sans");
+  size-adjust: 107.4%;
+  ascent-override: 90.2%;
+  descent-override: 22.46%;
+  line-gap-override: 0%;
+}
+</style>
 <link rel="stylesheet" href="/assets/pages.css?v=bd90858aa321">
 <script type="application/ld+json">
 {
@@ -66,7 +118,7 @@
 <div class="sheet">
 <p class="read-time">4 min read</p>
 <h1>How to Command the Room: Chairing Meetings Where Everyone Else Outranks You</h1>
-<img class="shot" loading="lazy" decoding="async" src="/assets/migrated/0074fee6a197.jpg" alt="An empty boardroom with a long table, tan chairs and tall windows" width="1120" height="746">
+<img class="shot" decoding="async" src="/assets/migrated/0074fee6a197.jpg" alt="An empty boardroom with a long table, tan chairs and tall windows" width="1120" height="746" fetchpriority="high" loading="eager">
 <h2>A David Among Goliaths</h2>
 <p>It&#x27;s Monday morning, and you&#x27;re staring down a boardroom table lined with years of experience and titles that could intimidate anyone. You&#x27;re the David in a room full of corporate Goliaths. The pressure&#x27;s mounting, and in the pit of your stomach, there’s a battle going on between butterflies and a sense of impostor syndrome. It&#x27;s your turn to lead the meeting, and every pair of eyes, attached to formidable minds and impressive CVs, is fixed on you.</p>
 <p>You&#x27;re doing your best to hide your nerves but to say it&#x27;s distracting is an understatement. You&#x27;ve suddenly become extremely self-conscious, thinking about your posture, your voice, where you look and how you look. All this while doing your best to focus on the task at hand - running an effective and productive meeting that doesn&#x27;t end up labelled as a waste of time by those in attendance.</p>

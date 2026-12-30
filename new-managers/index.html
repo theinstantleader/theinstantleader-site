@@ -26,7 +26,59 @@
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/inter-latin-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-latin-800.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/fonts/inter.css?v=4e4dacfe678d">
+<style>
+/* Self-hosted Inter (latin). font-display: swap, with an Arial fallback sized to Inter so the swap does not move the hero. */
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-500.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-600.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-700.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-800.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-500-italic.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Inter Fallback";
+  src: local("Arial"), local("Liberation Sans");
+  size-adjust: 107.4%;
+  ascent-override: 90.2%;
+  descent-override: 22.46%;
+  line-gap-override: 0%;
+}
+</style>
 <style>
   :root {
     --gold:#FBB016;
@@ -534,7 +586,7 @@
       </div>
       <div class="diff">
         <h3>Simple frameworks you can use straight away</h3>
-        <p>You get access to The 5 Signature Frameworks, proprietary methodologies developed over 20+ years of coaching real managers through real challenges. These are step-by-step systems that give you clarity and confidence when you need it most.</p>
+        <p>You get access to The 5 Signature Frameworks, practical systems for real managers facing real challenges. These are step-by-step systems that give you clarity and confidence when you need it most.</p>
       </div>
       <div class="diff">
         <h3>Live coaching, not just content</h3>
@@ -562,8 +614,8 @@
     <div>
       <p class="eyebrow">About</p>
       <h2>Hey there, I am <span class="gold">Andy Lee</span></h2>
-      <p>I am the founder of The Instant Leader and a certified Master Coach with over 20 years of leadership experience, including my own journey as an &ldquo;accidental manager.&rdquo;</p>
-      <p>I know what it is like to be promoted without a roadmap. I have made the mistakes, learned the hard lessons, and spent the last decade coaching hundreds of leaders through the exact challenges you are facing right now. My background as a Master Practitioner of NLP means I understand not just what works, but why it works and how to help you apply it in your situation.</p>
+      <p>I am the founder of The Instant Leader and a certified Master Coach, including my own journey as an &ldquo;accidental manager.&rdquo;</p>
+      <p>I know what it is like to be promoted without a roadmap. I have made the mistakes, learned the hard lessons, and coached hundreds of leaders through the exact challenges you are facing right now. My background as a Master Practitioner of NLP means I understand not just what works, but why it works and how to help you apply it in your situation.</p>
       <p>I created The New Managers Circle because I was tired of seeing talented, caring people struggle in silence, held back by a lack of support and a broken system that expects you to figure it out on your own. My mission is simple: to give you the system, the support and the confidence you need to succeed as a new manager, without the trial and error that causes most people to fail.</p>
     </div>
   </div>

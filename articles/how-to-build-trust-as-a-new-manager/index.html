@@ -20,7 +20,59 @@
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/inter-latin-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-latin-800.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/fonts/inter.css?v=4e4dacfe678d">
+<style>
+/* Self-hosted Inter (latin). font-display: swap, with an Arial fallback sized to Inter so the swap does not move the hero. */
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-500.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-600.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-700.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-800.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-500-italic.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Inter Fallback";
+  src: local("Arial"), local("Liberation Sans");
+  size-adjust: 107.4%;
+  ascent-override: 90.2%;
+  descent-override: 22.46%;
+  line-gap-override: 0%;
+}
+</style>
 <link rel="stylesheet" href="/assets/pages.css?v=bd90858aa321">
 <script type="application/ld+json">
 {
@@ -67,7 +119,7 @@
 <p class="read-time">10 min read</p>
 <h1>How to Build Trust With Your Team as a New Manager</h1>
 <p>By Andy Lee, founder of The Instant Leader and host of The Instant Leader podcast</p>
-<picture><source type="image/webp" srcset="/assets/cartoons/andy-cartoon-work-scene.webp"><img class="portrait" loading="lazy" decoding="async" src="/assets/cartoons/andy-cartoon-work-scene.jpg" alt="Cartoon of Andy Lee at work, holding a notebook" width="720" height="1280"></picture>
+<picture><source type="image/webp" srcset="/assets/cartoons/andy-cartoon-work-scene.webp"><img class="portrait" decoding="async" src="/assets/cartoons/andy-cartoon-work-scene.jpg" alt="Cartoon of Andy Lee at work, holding a notebook" width="720" height="1280" fetchpriority="high" loading="eager"></picture>
 
 <p>You build trust as a new manager by keeping the promises you make and being straight with your team about what you know and what you don't. Do that consistently, in small everyday moments, and people start to rely on you. A job title gives you authority on day one. It doesn't give you trust, and that's normal.</p>
 <p>If you've just stepped up to lead people, it can feel like a lot of pressure. I've had hundreds of conversations with leaders across different industries, and I keep coming back to trust, because so much else rests on it. Below I'll cover what trust looks like in a team and what to do from day one to build it.</p>
@@ -151,7 +203,7 @@
 <p>If you'd like private support while you build those habits, <a class="in" href="/coach-in-your-pocket/">Coach in Your Pocket</a> is 1:1 coaching by message. I usually reply within 3 hours, and 24 hours at the very latest. It's £99 a month and you can cancel any time. If you'd rather start on your own, my <a class="in" href="/book/">free book</a> walks through the same ideas for your first weeks as a manager.</p>
 <h2>Where should you start?</h2>
 <p>Pick one thing from this article and do it this week. Maybe it's closing the loop on every "I'll get back to you". Maybe it's protecting your one-to-ones.</p>
-<p>If you'd like all five of my frameworks for your first weeks as a manager, including the Influence Pyramid™ and the Weekly Leadership Rhythm™, my free book is a good place to start. It's called "Congratulations! You've Just Become a Manager, Now What?". I'll send it to you by email, and you'll join my email list too.</p>
+<p>If you'd like all five of my frameworks for your first weeks as a manager, including the Influence Pyramid™ and the Weekly Leadership Rhythm™, my free book is a good place to start. It's called "Congratulations! You've Just Become a Manager, Now What?". You can read the whole book online, free, with no sign-up.</p>
 <p class="cta"><a class="btn" href="/book/">Get the free book</a></p>
 <h2>Frequently asked questions</h2>
 <h3>What is the fastest way to build trust with a new team?</h3>

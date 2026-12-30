@@ -97,7 +97,7 @@
   header { background:var(--black); color:#fff; }
   header .wrap { display:flex; align-items:center; justify-content:space-between; gap:24px; min-height:76px; }
   .logo { display:flex; align-items:center; text-decoration:none; flex:none; }
-  .logo img { height:28px; width:224px; aspect-ratio:575 / 72; }
+  .logo img { height:28px; width:224px; aspect-ratio:575 / 72; object-fit:contain; }
   nav { display:flex; gap:28px; align-items:center; font-size:15px; font-weight:500; }
   nav a.navlink { color:#fff; text-decoration:none; opacity:.9; display:inline-flex; align-items:center; gap:8px; }
   nav a.navlink:hover { color:var(--gold); }
@@ -106,9 +106,9 @@
   .hero { background:var(--black); color:#fff; padding:72px 0 80px; }
   .hero-grid { display:grid; grid-template-columns:minmax(0,1.15fr) minmax(240px,0.75fr); gap:12px; align-items:center; }
   .hero-art { display:flex; align-items:center; justify-content:flex-start; }
-  .hero-art picture { width:300px; max-width:100%; }
-  .hero-art img { width:100%; height:auto; object-fit:contain; display:block; }
-  h1 { font-size:58px; line-height:1.08; letter-spacing:-0.025em; font-weight:800; margin-bottom:26px; max-width:16em; }
+  .hero-art picture { width:300px; max-width:100%; aspect-ratio:864 / 1152; }
+  .hero-art img { width:100%; height:auto; aspect-ratio:864 / 1152; object-fit:contain; display:block; }
+  h1 { font-size:58px; line-height:1.08; letter-spacing:-0.025em; font-weight:800; margin-bottom:26px; max-width:16em; min-height:2.16em; }
   h1 em { font-style:normal; color:var(--gold); }
   @media (max-width:699px) {
     .br-desk { display:none; }
@@ -235,7 +235,7 @@
     .andy-presenting, .andy-pointing, .andy-thinking { display:none; }
   }
   @media (max-width:1000px) {
-    h1 { font-size:48px; }
+    h1 { font-size:48px; min-height:2.16em; }
     .cards { gap:16px; }
     .quote-band blockquote { font-size:28px; }
   }
@@ -257,7 +257,7 @@
     .hero-art { justify-content:center; margin-top:28px; }
     .hero-art picture { width:min(220px, 62%); margin:0 auto; }
     .letter p:last-child { margin-bottom:0; }
-    h1 { font-size:38px; line-height:1.1; margin-bottom:20px; }
+    h1 { font-size:38px; line-height:1.1; margin-bottom:20px; min-height:3.3em; }
     .sub { font-size:18px; margin-bottom:28px; }
     .hero .btn, .close .btn, .book-intro .btn { display:block; width:100%; }
     section { padding:32px 0; }
@@ -384,7 +384,7 @@
     {
       "@type": "Book",
       "@id": "https://theinstantleader.com/book/#book",
-      "name": "Congratulations! You've Just Become a Manager. Now What?",
+      "name": "Congratulations! You've Just Become a Manager, Now What?",
       "author": {
         "@id": "https://theinstantleader.com/#andy-lee"
       },
@@ -422,6 +422,69 @@
         "@id": "https://theinstantleader.com/#organization"
       },
       "description": "1:1 support for founders and CEOs. Andy Lee works beside you, finds the few things holding the business back and helps your team fix them."
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://theinstantleader.com/#faq",
+      "url": "https://theinstantleader.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How can I be a leader in daily life?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You lead in daily life by noticing what's needed and taking one useful action with the people around you. That might be a conversation at work, a decision at home, or speaking up when something is being left unsaid. You don't need a new title to begin. Small, repeated moments count. Read Everyday Leadership Opportunities for more examples you can use this week."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does a new manager need to do first?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Start by getting clear on what good looks like, then talk with each person about their work. The 3 Gears of Management help you notice when you're still doing the job yourself, and when it's time to step back. Trust comes before influence, so keep the promises you make. A practical first read is How to Set Clear Expectations as a New Manager."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I give feedback without damaging the relationship?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Keep the relationship and the issue separate. Use the C.A.R.E. Conversation Model: set the context, share what you've noticed, invite their response, then agree what happens next. Stick to facts rather than labels, and listen before you decide the next step. For a fuller walkthrough, read How to Have Difficult Conversations as a New Manager."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I delegate when it's quicker to do it myself?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Doing it yourself feels faster today and slower every week after that. The S.H.I.F.T. Method is a five-step way to hand work over so it stays handed over, including agreeing check-ins in advance so you stay involved without hovering. Start with one task, not the whole job. If they don't report to you, read How Do I Delegate Tasks to Others When They Don't Report to Me?"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need a job title to lead?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. A title can give you authority, but it doesn't make you a leader on its own. You can lead by taking responsibility, helping the people around you, and following through on what you said you would do. The Influence Pyramid starts with trust, which you can build with or without a title. Read The Invisible Crown if you're still asking whether you're ready."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I build trust with a new team?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Trust grows when people can rely on what you say and see you follow through. Be open about your reasoning, keep your one-to-ones, and don't play favourites. The Influence Pyramid puts trust at the base, with connection and influence above it. For day-one habits, read How to Build Trust With Your Team as a New Manager."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where should I start if I have just become a manager?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Start with the free book, \"Congratulations! You've Just Become a Manager, Now What?\". It's for people who've just become a manager or are stepping up to lead. You get five practical frameworks, including C.A.R.E. and S.H.I.F.T. The book is 58 pages, and you can read it online with no sign-up."
+          }
+        }
+      ]
     }
   ]
 }
@@ -432,7 +495,7 @@
 <header id="top">
   <div class="wrap">
     <a class="logo" href="/" aria-label="The Instant Leader home">
-      <img src="/assets/responsive/til-logo-444.png" srcset="/assets/responsive/til-logo-256.png 256w, /assets/responsive/til-logo-444.png 444w" sizes="(max-width: 340px) 96px, (max-width: 400px) 104px, (max-width: 760px) 128px, 224px" alt="The Instant Leader" width="575" height="72" decoding="async">
+      <img src="/assets/responsive/til-logo-444.png" srcset="/assets/responsive/til-logo-256.png 256w, /assets/responsive/til-logo-444.png 444w" sizes="(max-width: 340px) 96px, (max-width: 400px) 104px, (max-width: 760px) 128px, 224px" alt="The Instant Leader" width="575" height="72" decoding="async" fetchpriority="high">
     </a>
     <nav>
       <a class="navlink articles-link" href="/articles/">Articles</a>
@@ -457,7 +520,7 @@
     <div class="hero-art">
       <picture>
         <source type="image/webp" srcset="/assets/responsive/andy-welcome-2f901e5f8971-480.webp 480w, /assets/responsive/andy-welcome-a3a9b8b89cff-720.webp 720w, /assets/responsive/andy-welcome-942f0af97576-864.webp 864w" sizes="(max-width: 760px) 220px, 300px">
-        <img src="/assets/responsive/andy-welcome-7d43ff64eb32-720.png" srcset="/assets/responsive/andy-welcome-1b231f37c83d-480.png 480w, /assets/responsive/andy-welcome-7d43ff64eb32-720.png 720w, /assets/responsive/andy-welcome-537eddbfe6a0-864.png 864w" sizes="(max-width: 760px) 220px, 300px" width="864" height="1152" alt="Cartoon of Andy Lee welcoming you" decoding="async" fetchpriority="high">
+        <img src="/assets/responsive/andy-welcome-7d43ff64eb32-720.png" srcset="/assets/responsive/andy-welcome-1b231f37c83d-480.png 480w, /assets/responsive/andy-welcome-7d43ff64eb32-720.png 720w, /assets/responsive/andy-welcome-537eddbfe6a0-864.png 864w" sizes="(max-width: 760px) 220px, 300px" width="864" height="1152" alt="Cartoon of Andy Lee welcoming you" loading="eager" decoding="async" fetchpriority="high">
       </picture>
     </div>
   </div>
@@ -534,11 +597,12 @@
   <div class="wrap">
     <div class="book-layout">
       <figure class="book-cover">
-        <picture><source type="image/webp" srcset="/assets/responsive/book-spread-0325037243b8-480.webp 480w, /assets/responsive/book-spread-0f49a45c39cf-720.webp 720w, /assets/responsive/book-spread-f778e82680e4-960.webp 960w, /assets/responsive/book-spread-f0f3a55b27f8-1200.webp 1200w" sizes="(max-width: 760px) 92vw, 520px"><img src="/assets/responsive/book-spread-dea96fd1c3e3-720.png" srcset="/assets/responsive/book-spread-182a39d81aa0-480.png 480w, /assets/responsive/book-spread-dea96fd1c3e3-720.png 720w, /assets/responsive/book-spread-b2e62eee0d0e-960.png 960w, /assets/responsive/book-spread-4054597e1674-1200.png 1200w" sizes="(max-width: 760px) 92vw, 520px" width="1200" height="900" alt="Book spread: Congratulations! You've Just Become a Manager. Now What? by Andy Lee, open to the contents and the Influence Pyramid" loading="lazy" decoding="async"></picture>
+        <picture><source type="image/webp" srcset="/assets/responsive/book-spread-0325037243b8-480.webp 480w, /assets/responsive/book-spread-0f49a45c39cf-720.webp 720w, /assets/responsive/book-spread-f778e82680e4-960.webp 960w, /assets/responsive/book-spread-f0f3a55b27f8-1200.webp 1200w" sizes="(max-width: 760px) 92vw, 520px"><img src="/assets/responsive/book-spread-dea96fd1c3e3-720.png" srcset="/assets/responsive/book-spread-182a39d81aa0-480.png 480w, /assets/responsive/book-spread-dea96fd1c3e3-720.png 720w, /assets/responsive/book-spread-b2e62eee0d0e-960.png 960w, /assets/responsive/book-spread-4054597e1674-1200.png 1200w" sizes="(max-width: 760px) 92vw, 520px" width="1200" height="900" alt="Book spread: Congratulations! You've Just Become a Manager, Now What? by Andy Lee, open to the contents and the Influence Pyramid" loading="lazy" decoding="async"></picture>
       </figure>
       <div class="book-intro">
-        <h2>Leading people for the first time? Start with the free book.</h2>
-        <p>My book, "Congratulations! You've Just Become a Manager. Now What?", is short and free to read online. It gives you five simple frameworks you can use straight away, from that first hard conversation to knowing what to focus on each week.</p>
+        <h2>Just become a manager, or stepping up to lead? Start with the free book.</h2>
+        <p>This book is for people who've just become a manager, or who are stepping up to lead. "Congratulations! You've Just Become a Manager, Now What?" gives you five practical frameworks you can use straight away, from that first hard conversation to knowing what to focus on each week.</p>
+        <p>It is 58 pages, free to read online, with no sign-up. Open the book and you can start straight away.</p>
         <a class="btn" href="/book/">Read the free book</a>
       </div>
       <div class="book-offer">
@@ -562,9 +626,10 @@
       <div>
         <h2>Hi, I'm Andy Lee</h2>
         <p>This is us. I'm Andy, and that's my wife Lisa and our son Jaxon. I feel truly blessed to share life with these two. Our family is precious to me, and so much of what I believe about leading well starts at home. My Christian faith is at the root of those beliefs, and it shapes how I treat people. Everything here is open to you, whatever you believe.</p>
-        <p>I'm Andy Lee, founder of The Instant Leader, a business and leadership coach, and host of The Instant Leader podcast.</p>
+        <p>I'm Andy Lee, founder of The Instant Leader, a business and leadership coach, author of "Congratulations! You've Just Become a Manager, Now What?", and host of <a class="faq-link" href="/podcast/">The Instant Leader podcast</a>.</p>
         <h3>How I got here</h3>
         <p>Over the years I've had all sorts of job titles, and I've been unemployed too. I've also stepped into managing people for the first time myself, with good intentions and very little guidance on how to actually lead people.</p>
+        <p>The book sets out five practical frameworks: the 3 Gears of Management, the C.A.R.E. Conversation Model, the S.H.I.F.T. Method, the Influence Pyramid, and the Weekly Leadership Rhythm. You can <a class="faq-link" href="/book/">read the free book</a> online.</p>
         <p>At The Instant Leader, we help people lead well, wherever life needs them.</p>
         <p class="hear">On <a class="faq-link" href="/podcast/"><svg class="spotify-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#1DB954" d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>The Instant Leader podcast</a>, leaders talk openly about what happens when they're asked to lead more. Guests have included a chief executive who moved from the classroom to the boardroom, and a learning and development manager in the public sector.</p>
       </div>
@@ -601,6 +666,43 @@
         <blockquote>He has a lot to offer and I would definitely recommend him to anyone who wants a coach.</blockquote>
         <figcaption><div class="who">Cathy Bates</div><div class="role">Managing Director</div></figcaption>
       </figure>
+    </div>
+  </div>
+</section>
+
+<section class="questions" id="faq">
+  <div class="wrap">
+    <h2>Everyday leadership questions</h2>
+    <p class="lead">Short answers for the moments that come up when more is being asked of you.</p>
+    <div class="faq">
+      <details>
+        <summary>How can I be a leader in daily life?</summary>
+        <p>You lead in daily life by noticing what's needed and taking one useful action with the people around you. That might be a conversation at work, a decision at home, or speaking up when something is being left unsaid. You don't need a new title to begin. Small, repeated moments count. Read <a class="faq-link" href="/articles/everyday-leadership-opportunities/">Everyday Leadership Opportunities</a> for more examples you can use this week.</p>
+      </details>
+      <details>
+        <summary>What does a new manager need to do first?</summary>
+        <p>Start by getting clear on what good looks like, then talk with each person about their work. The 3 Gears of Management help you notice when you're still doing the job yourself, and when it's time to step back. Trust comes before influence, so keep the promises you make. A practical first read is <a class="faq-link" href="/articles/how-to-set-clear-expectations-as-a-new-manager/">How to Set Clear Expectations as a New Manager</a>.</p>
+      </details>
+      <details>
+        <summary>How do I give feedback without damaging the relationship?</summary>
+        <p>Keep the relationship and the issue separate. Use the C.A.R.E. Conversation Model: set the context, share what you've noticed, invite their response, then agree what happens next. Stick to facts rather than labels, and listen before you decide the next step. For a fuller walkthrough, read <a class="faq-link" href="/articles/how-to-have-difficult-conversations-as-a-new-manager/">How to Have Difficult Conversations as a New Manager</a>.</p>
+      </details>
+      <details>
+        <summary>How do I delegate when it's quicker to do it myself?</summary>
+        <p>Doing it yourself feels faster today and slower every week after that. The S.H.I.F.T. Method is a five-step way to hand work over so it stays handed over, including agreeing check-ins in advance so you stay involved without hovering. Start with one task, not the whole job. If they don't report to you, read <a class="faq-link" href="/articles/how-do-i-delegate-tasks-to-others-when-they-don-t-report-to-me/">How Do I Delegate Tasks to Others When They Don't Report to Me?</a></p>
+      </details>
+      <details>
+        <summary>Do I need a job title to lead?</summary>
+        <p>No. A title can give you authority, but it doesn't make you a leader on its own. You can lead by taking responsibility, helping the people around you, and following through on what you said you would do. The Influence Pyramid starts with trust, which you can build with or without a title. Read <a class="faq-link" href="/articles/the-invisible-crown-do-you-feel-like-a-leader-yet/">The Invisible Crown</a> if you're still asking whether you're ready.</p>
+      </details>
+      <details>
+        <summary>How do I build trust with a new team?</summary>
+        <p>Trust grows when people can rely on what you say and see you follow through. Be open about your reasoning, keep your one-to-ones, and don't play favourites. The Influence Pyramid puts trust at the base, with connection and influence above it. For day-one habits, read <a class="faq-link" href="/articles/how-to-build-trust-as-a-new-manager/">How to Build Trust With Your Team as a New Manager</a>.</p>
+      </details>
+      <details>
+        <summary>Where should I start if I have just become a manager?</summary>
+        <p>Start with the free book, "Congratulations! You've Just Become a Manager, Now What?". It's for people who've just become a manager or are stepping up to lead. You get five practical frameworks, including C.A.R.E. and S.H.I.F.T. The book is 58 pages, and you can <a class="faq-link" href="/book/">read it online</a> with no sign-up.</p>
+      </details>
     </div>
   </div>
 </section>

@@ -20,7 +20,59 @@
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/inter-latin-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-latin-800.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/fonts/inter.css?v=4e4dacfe678d">
+<style>
+/* Self-hosted Inter (latin). font-display: swap, with an Arial fallback sized to Inter so the swap does not move the hero. */
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-500.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-600.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-700.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-800.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-500-italic.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Inter Fallback";
+  src: local("Arial"), local("Liberation Sans");
+  size-adjust: 107.4%;
+  ascent-override: 90.2%;
+  descent-override: 22.46%;
+  line-gap-override: 0%;
+}
+</style>
 <link rel="stylesheet" href="/assets/pages.css?v=bd90858aa321">
 <script type="application/ld+json">
 {
@@ -66,7 +118,7 @@
 <div class="sheet">
 <p class="read-time">4 min read</p>
 <h1>How Do I Delegate Tasks to Others When They Don&#x27;t Report to Me?</h1>
-<img class="shot" loading="lazy" decoding="async" src="/assets/migrated/2d2b4043d1d3.jpg" alt="A person holding a stack of papers up in front of their face" width="1120" height="746">
+<img class="shot" decoding="async" src="/assets/migrated/2d2b4043d1d3.jpg" alt="A person holding a stack of papers up in front of their face" width="1120" height="746" fetchpriority="high" loading="eager">
 <p>&quot;How do I get others to do the work when they don&#x27;t report to me?&quot; Ah, an age-old conundrum in the leadership world. The prospect can seem daunting - and occasionally impossible. But don&#x27;t worry, because you&#x27;re about to become a master of delegation without authority.</p>
 <h2>The Challenge of Delegation Without Authority</h2>
 <p>You might be leading a cross-functional team, or perhaps you&#x27;re in an informal leadership role. Either way, the people you need to delegate to are not your direct subordinates. They don&#x27;t owe you any obligation, and yet, for the success of a project or task, you need their help. It&#x27;s a sticky situation, to say the least.</p>

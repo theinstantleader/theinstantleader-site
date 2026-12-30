@@ -20,7 +20,59 @@
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/inter-latin-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-latin-800.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/fonts/inter.css?v=4e4dacfe678d">
+<style>
+/* Self-hosted Inter (latin). font-display: swap, with an Arial fallback sized to Inter so the swap does not move the hero. */
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-500.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-600.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-700.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-800.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-500-italic.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Inter Fallback";
+  src: local("Arial"), local("Liberation Sans");
+  size-adjust: 107.4%;
+  ascent-override: 90.2%;
+  descent-override: 22.46%;
+  line-gap-override: 0%;
+}
+</style>
 <link rel="stylesheet" href="/assets/pages.css?v=bd90858aa321">
 <script type="application/ld+json">
 {
@@ -66,7 +118,7 @@
 <div class="sheet">
 <p class="read-time">4 min read</p>
 <h1>Emotional Mastery for Leaders</h1>
-<img class="shot" loading="lazy" decoding="async" src="/assets/migrated/f40b7436b6d1.webp" alt="Black cubes with chalk faces, happy, angry and sad, on an orange background" width="1120" height="588">
+<img class="shot" decoding="async" src="/assets/migrated/f40b7436b6d1.webp" alt="Black cubes with chalk faces, happy, angry and sad, on an orange background" width="1120" height="588" fetchpriority="high" loading="eager">
 <p>In the high-stakes arena of professional life, technical skills and strategic thinking often take centre stage. Yet beneath the surface of every successful team interaction, crucial decision, and inspiring leadership moment lies a powerful force many overlook: emotional intelligence.</p>
 <p>The ability to recognise, understand, and effectively manage emotions, both your own and others, isn&#x27;t just a &quot;nice to have&quot; soft skill. It&#x27;s the difference between leading by title and leading by influence. When you walk into a room and can sense the underlying tensions, when you can deliver difficult feedback without crushing someone&#x27;s spirit, when you can remain composed while others lose their cool - that&#x27;s emotional intelligence at work. And it&#x27;s transformative.</p>
 <p>I&#x27;ve seen firsthand how emotionally intelligent leaders consistently outperform their technically brilliant but emotionally tone-deaf counterparts. One senior executive I worked with could solve complex operational problems with ease, but created a wake of damaged relationships wherever he went. His team delivered results, but at the cost of burnout and resentment. Another leader I coached, equally sharp but emotionally attuned, achieved similar outcomes while building loyalty and engagement that lasted years beyond her tenure.</p>

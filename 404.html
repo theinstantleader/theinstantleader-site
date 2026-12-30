@@ -8,7 +8,59 @@
   <link rel="icon" href="/assets/favicon.png" type="image/png" sizes="32x32">
   <link rel="preload" href="/assets/fonts/inter-latin-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/inter-latin-800.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/fonts/inter.css?v=4e4dacfe678d">
+  <style>
+  /* Self-hosted Inter (latin). font-display: swap, with an Arial fallback sized to Inter so the swap does not move the hero. */
+  @font-face {
+    font-family: Inter;
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url("/assets/fonts/inter-latin-400.woff2") format("woff2");
+  }
+  @font-face {
+    font-family: Inter;
+    font-style: normal;
+    font-weight: 500;
+    font-display: swap;
+    src: url("/assets/fonts/inter-latin-500.woff2") format("woff2");
+  }
+  @font-face {
+    font-family: Inter;
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+    src: url("/assets/fonts/inter-latin-600.woff2") format("woff2");
+  }
+  @font-face {
+    font-family: Inter;
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url("/assets/fonts/inter-latin-700.woff2") format("woff2");
+  }
+  @font-face {
+    font-family: Inter;
+    font-style: normal;
+    font-weight: 800;
+    font-display: swap;
+    src: url("/assets/fonts/inter-latin-800.woff2") format("woff2");
+  }
+  @font-face {
+    font-family: Inter;
+    font-style: italic;
+    font-weight: 500;
+    font-display: swap;
+    src: url("/assets/fonts/inter-latin-500-italic.woff2") format("woff2");
+  }
+  @font-face {
+    font-family: "Inter Fallback";
+    src: local("Arial"), local("Liberation Sans");
+    size-adjust: 107.4%;
+    ascent-override: 90.2%;
+    descent-override: 22.46%;
+    line-gap-override: 0%;
+  }
+  </style>
   <style>
     :root { --gold:#FBB016; --black:#111111; }
     * { box-sizing:border-box; margin:0; padding:0; }
@@ -59,10 +111,10 @@
         <div class="actions">
           <a class="btn" href="/">Take me home</a>
           <a class="btn" href="/articles/">Read the articles</a>
-          <a class="btn" href="/book/">Book a free 20 minute call</a>
+          <a class="btn" href="https://book.andylee.me/lite/free-20-minute-call">Book a free 20 minute call</a>
         </div>
       </div>
-      <img class="andy" src="/assets/cartoons/andy-404-lost-23e01ce51192.webp" width="518" height="1118" alt="Cartoon of Andy scratching his head over a map" decoding="async">
+      <img class="andy" src="/assets/cartoons/andy-404-lost-23e01ce51192.webp" width="518" height="1118" alt="Cartoon of Andy scratching his head over a map" loading="eager" decoding="async" fetchpriority="high">
     </div>
   </main>
   <footer>

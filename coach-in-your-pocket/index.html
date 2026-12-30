@@ -26,7 +26,59 @@
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/inter-latin-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-latin-800.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/fonts/inter.css?v=4e4dacfe678d">
+<style>
+/* Self-hosted Inter (latin). font-display: swap, with an Arial fallback sized to Inter so the swap does not move the hero. */
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-500.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-600.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-700.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-800.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-500-italic.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Inter Fallback";
+  src: local("Arial"), local("Liberation Sans");
+  size-adjust: 107.4%;
+  ascent-override: 90.2%;
+  descent-override: 22.46%;
+  line-gap-override: 0%;
+}
+</style>
 <style>
   :root { --gold:#FBB016; --black:#111111; --ink:#1A1A1A; --grey:#595959; --line:#EAEAEA; --soft:#FDF6E8; --tick:#00FA08; --cross:#FF2137; }
   * { box-sizing:border-box; margin:0; padding:0; }
@@ -535,7 +587,7 @@
       <h2>Hey, I'm <span class="gold">Andy Lee</span></h2>
       <p>I created Coach in Your Pocket for people who suddenly find themselves responsible for others, without having been properly shown how to manage.</p>
       <p>Most managers don't struggle because they lack motivation or intelligence. They struggle because they were promoted for being good at the job, then left to figure out leadership by trial and error. That usually leads to avoided conversations, second-guessing decisions and a constant feeling of being behind.</p>
-      <p>I've spent 20+ years in the corporate world across a range of industries, and I've had thousands of conversations with leaders across different industries. I've also been a first-time manager myself. I remember stepping into the role with good intentions, high standards and very little guidance on how to actually lead people.</p>
+      <p>I've worked in the corporate world across a range of industries, and I've had thousands of conversations with leaders across different industries. I've also been a first-time manager myself. I remember stepping into the role with good intentions, high standards and very little guidance on how to actually lead people.</p>
       <p>What people usually want is simple: "I just want to know what to say, what to do, and how to handle this properly."</p>
       <p>That's what this is for. Practical support for the conversations, situations and pressures that show up every week when you're managing people, especially when you're still finding your feet.</p>
       <p>No pretending. No expectation that you already know what you're doing. Just calm, useful help in real time, as you do the job.</p>
