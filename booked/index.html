@@ -15,7 +15,59 @@
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/inter-latin-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-latin-800.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/fonts/inter.css?v=4e4dacfe678d">
+<style>
+/* Self-hosted Inter (latin). font-display: swap, with an Arial fallback sized to Inter so the swap does not move the hero. */
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-500.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-600.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-700.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-800.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-500-italic.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Inter Fallback";
+  src: local("Arial"), local("Liberation Sans");
+  size-adjust: 107.4%;
+  ascent-override: 90.2%;
+  descent-override: 22.46%;
+  line-gap-override: 0%;
+}
+</style>
 <link rel="stylesheet" href="/assets/pages.css?v=bd90858aa321">
 <style>
   .booked { max-width:1080px; padding-top:8px; padding-bottom:12px; }
@@ -70,7 +122,7 @@
       </div>
       <picture>
         <source type="image/webp" srcset="/assets/cartoons/andy-thumbs-0c0ccc378854.webp">
-        <img class="andy" src="/assets/cartoons/andy-thumbs-794097389d9d.png" width="500" height="1148" alt="Cartoon of Andy giving a thumbs up" decoding="async">
+        <img class="andy" src="/assets/cartoons/andy-thumbs-794097389d9d.png" width="500" height="1148" alt="Cartoon of Andy giving a thumbs up" loading="eager" decoding="async" fetchpriority="high">
       </picture>
     </div>
   </div>

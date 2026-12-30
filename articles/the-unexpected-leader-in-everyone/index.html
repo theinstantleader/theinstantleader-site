@@ -20,7 +20,59 @@
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/inter-latin-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-latin-800.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/fonts/inter.css?v=4e4dacfe678d">
+<style>
+/* Self-hosted Inter (latin). font-display: swap, with an Arial fallback sized to Inter so the swap does not move the hero. */
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-500.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-600.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-700.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-800.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-500-italic.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Inter Fallback";
+  src: local("Arial"), local("Liberation Sans");
+  size-adjust: 107.4%;
+  ascent-override: 90.2%;
+  descent-override: 22.46%;
+  line-gap-override: 0%;
+}
+</style>
 <link rel="stylesheet" href="/assets/pages.css?v=bd90858aa321">
 <script type="application/ld+json">
 {
@@ -66,7 +118,7 @@
 <div class="sheet">
 <p class="read-time">2 min read</p>
 <h1>The Unexpected Leader in Everyone</h1>
-<img class="shot" loading="lazy" decoding="async" src="/assets/migrated/e5c28417ee8b.webp" alt="A person on a mountain ridge pointing toward an orange sunset" width="1120" height="588">
+<img class="shot" decoding="async" src="/assets/migrated/e5c28417ee8b.webp" alt="A person on a mountain ridge pointing toward an orange sunset" width="1120" height="588" fetchpriority="high" loading="eager">
 <p>In every meeting, project, and initiative, there&#x27;s always that person whose voice carries weight, not because of their fancy title, but because of how they show up. You know them. They influence outcomes, inspire action, and drive positive change without ever demanding respect through rank. And here&#x27;s the reality that might shift your entire perspective: that person can be you.</p>
 <p>Leadership doesn&#x27;t begin with a promotion; it starts with a decision - your decision to make an impact from exactly where you stand today.</p>
 <p>Traditional assumptions about leadership have created invisible barriers for too many talented individuals. The narrative that one must &quot;wait their turn&quot; or &quot;earn their stripes&quot; before exercising leadership keeps potential locked away like a resource saved for some future emergency.</p>
@@ -76,7 +128,7 @@
 <p>You don&#x27;t need to wait for a future promotion or a change in circumstances to begin leading.</p>
 <p>The journey you’re on isn&#x27;t about becoming someone else or waiting until you feel &quot;ready&quot; to lead. It&#x27;s about recognizing the leadership capacity you already possess and learning to channel it effectively.</p>
 <p>By embracing these principles, you&#x27;ll discover that meaningful leadership impact isn&#x27;t a distant destination—it&#x27;s available to you today, regardless of your title or position on the organizational chart. The only question is whether you&#x27;re ready to claim it.</p>
-<picture><source type="image/webp" srcset="/assets/responsive/c26e73d44dff-640.webp 640w, /assets/responsive/c26e73d44dff-960.webp 960w, /assets/responsive/c26e73d44dff-1024.webp 1024w" sizes="(max-width: 760px) 92vw, 680px"><img src="/assets/responsive/c26e73d44dff-960.jpg" srcset="/assets/responsive/c26e73d44dff-640.jpg 640w, /assets/responsive/c26e73d44dff-960.jpg 960w, /assets/responsive/c26e73d44dff-1024.jpg 1024w" sizes="(max-width: 760px) 92vw, 680px" width="1024" height="538" alt="A gold quote on a dark blue card about leadership and permission, with The Instant Leader logo" loading="eager" decoding="async" fetchpriority="high" class="shot"></picture>
+<picture><source type="image/webp" srcset="/assets/responsive/c26e73d44dff-640.webp 640w, /assets/responsive/c26e73d44dff-960.webp 960w, /assets/responsive/c26e73d44dff-1024.webp 1024w" sizes="(max-width: 760px) 92vw, 680px"><img src="/assets/responsive/c26e73d44dff-960.jpg" srcset="/assets/responsive/c26e73d44dff-640.jpg 640w, /assets/responsive/c26e73d44dff-960.jpg 960w, /assets/responsive/c26e73d44dff-1024.jpg 1024w" sizes="(max-width: 760px) 92vw, 680px" width="1024" height="538" alt="A gold quote on a dark blue card about leadership and permission, with The Instant Leader logo" loading="lazy" decoding="async" class="shot"></picture>
 <aside class="article-end" aria-label="More articles">
   <h2>More on this theme</h2>
   <ul>

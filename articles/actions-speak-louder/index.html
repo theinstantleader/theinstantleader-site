@@ -20,7 +20,59 @@
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/inter-latin-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-latin-800.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/fonts/inter.css?v=4e4dacfe678d">
+<style>
+/* Self-hosted Inter (latin). font-display: swap, with an Arial fallback sized to Inter so the swap does not move the hero. */
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-500.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-600.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-700.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-800.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-500-italic.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Inter Fallback";
+  src: local("Arial"), local("Liberation Sans");
+  size-adjust: 107.4%;
+  ascent-override: 90.2%;
+  descent-override: 22.46%;
+  line-gap-override: 0%;
+}
+</style>
 <link rel="stylesheet" href="/assets/pages.css?v=bd90858aa321">
 <script type="application/ld+json">
 {
@@ -66,7 +118,7 @@
 <div class="sheet">
 <p class="read-time">2 min read</p>
 <h1>Actions Speak Louder</h1>
-<img class="shot" loading="lazy" decoding="async" src="/assets/migrated/b3955d43e6b7.webp" alt="Six people in office clothes sitting in a row on yellow chairs, some looking at phones" width="1120" height="588">
+<img class="shot" decoding="async" src="/assets/migrated/b3955d43e6b7.webp" alt="Six people in office clothes sitting in a row on yellow chairs, some looking at phones" width="1120" height="588" fetchpriority="high" loading="eager">
 <p>Leadership has never been about the titles hanging on your office door. Perhaps you&#x27;ve noticed this already, some of the most influential people in your organisation might not possess impressive titles, yet everyone turns to them when decisions matter.</p>
 <p>In today&#x27;s rapidly evolving professional landscape, traditional leadership hierarchies are crumbling under the weight of their own inefficiency. Those waiting for promotions before demonstrating leadership are being left behind, while those who take initiative and create impact regardless of position are thriving. This fundamental truth forms the cornerstone of transformative leadership:</p>
 <blockquote class="quote">What you do matters infinitely more than what you&#x27;re called.</blockquote>

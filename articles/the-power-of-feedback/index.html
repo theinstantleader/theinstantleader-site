@@ -20,7 +20,59 @@
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/inter-latin-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-latin-800.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/fonts/inter.css?v=4e4dacfe678d">
+<style>
+/* Self-hosted Inter (latin). font-display: swap, with an Arial fallback sized to Inter so the swap does not move the hero. */
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-500.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-600.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-700.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-800.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-500-italic.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Inter Fallback";
+  src: local("Arial"), local("Liberation Sans");
+  size-adjust: 107.4%;
+  ascent-override: 90.2%;
+  descent-override: 22.46%;
+  line-gap-override: 0%;
+}
+</style>
 <link rel="stylesheet" href="/assets/pages.css?v=bd90858aa321">
 <script type="application/ld+json">
 {
@@ -66,7 +118,7 @@
 <div class="sheet">
 <p class="read-time">3 min read</p>
 <h1>The Power of Feedback</h1>
-<img class="shot" loading="lazy" decoding="async" src="/assets/migrated/59a691c610c8.webp" alt="A hand drawn survey with a smile, a straight face, a frown and a ticked box" width="1120" height="588">
+<img class="shot" decoding="async" src="/assets/migrated/59a691c610c8.webp" alt="A hand drawn survey with a smile, a straight face, a frown and a ticked box" width="1120" height="588" fetchpriority="high" loading="eager">
 <p>Leadership, at its core, is about impact. Yet, how can you measure your influence without knowing how others experience it? In my coaching conversations with executives, I&#x27;ve found that many high-potential leaders remain stuck in the same patterns for years. Not because they lack ability, but because they operate in a feedback vacuum. Too often, we convince ourselves that our intentions are perfectly aligned with our actions, while remaining blind to the gap between how we think we lead and how others experience our leadership.</p>
 <p>The ability to solicit, receive, and implement feedback is the foundation of leadership growth. Think of the most transformative moments in your career. I&#x27;d bet many came after someone told you something about yourself that you couldn&#x27;t see. The honest truth is that we all have blind spots, areas where our self-perception doesn&#x27;t match reality. These blind spots don&#x27;t just hinder our development; they can derail our entire leadership journey.</p>
 <p>What separates extraordinary leaders from merely good ones isn&#x27;t natural talent or intelligence; it&#x27;s their capacity for self-awareness and adaptation.</p>

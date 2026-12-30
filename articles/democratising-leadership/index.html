@@ -20,7 +20,59 @@
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/inter-latin-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-latin-800.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/fonts/inter.css?v=4e4dacfe678d">
+<style>
+/* Self-hosted Inter (latin). font-display: swap, with an Arial fallback sized to Inter so the swap does not move the hero. */
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-500.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-600.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-700.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-800.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/fonts/inter-latin-500-italic.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Inter Fallback";
+  src: local("Arial"), local("Liberation Sans");
+  size-adjust: 107.4%;
+  ascent-override: 90.2%;
+  descent-override: 22.46%;
+  line-gap-override: 0%;
+}
+</style>
 <link rel="stylesheet" href="/assets/pages.css?v=bd90858aa321">
 <script type="application/ld+json">
 {
@@ -66,7 +118,7 @@
 <div class="sheet">
 <p class="read-time">2 min read</p>
 <h1>Democratising Leadership</h1>
-<img class="shot" loading="lazy" decoding="async" src="/assets/migrated/e2977cb5373f.webp" alt="Several hands fitting wooden gears together on a table" width="1120" height="588">
+<img class="shot" decoding="async" src="/assets/migrated/e2977cb5373f.webp" alt="Several hands fitting wooden gears together on a table" width="1120" height="588" fetchpriority="high" loading="eager">
 <p>In a world fixated on titles and the corner office, we&#x27;ve forgotten something essential: real leadership has little to do with formal authority. The quiet colleague who speaks up with a critical observation during a chaotic meeting; the community member who organises neighbours to address local challenges; the project team member who sees a different approach, these people are leading, regardless of their position on an organisational chart. What if we&#x27;ve been thinking about leadership all wrong?</p>
 <p>Throughout my years working with organisations of all sizes, I&#x27;ve witnessed the remarkable transformation that occurs when leadership is seen not as a position to attain, but as a mindset and practice available to everyone. This shift, what I call the democratisation of leadership, unlocks potential that remains dormant in hierarchical structures where only those at the top are expected to lead. When leadership becomes accessible to all, innovation flourishes, engagement deepens, and organisations become more resilient in the face of change.</p>
 <p>The traditional narrative around leadership often portrays it as something reserved for a select few. Those with the right title, right background, or right personality traits. This narrow view has created environments where good ideas are suppressed, talent is underutilised, and many people feel powerless to initiate positive change. The cost of this limited perspective is immense: lost opportunities, disengagement, and a sense that leadership is something that happens to us rather than through us.</p>
