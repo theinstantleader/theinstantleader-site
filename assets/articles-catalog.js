@@ -13,7 +13,7 @@ const ARTICLE_THEMES = [
         excerpt: "A calm way into the conversation you've been putting off, using C.A.R.E.",
         tag: "Communicating at work",
         icon: "messages-square",
-        words: 2441,
+        words: 2438,
         minutes: 11
       },
       {
@@ -23,7 +23,7 @@ const ARTICLE_THEMES = [
         excerpt: "Say what good looks like, then ask them to say it back in their own words",
         tag: "Communicating at work",
         icon: "list-checks",
-        words: 2062,
+        words: 2059,
         minutes: 9
       },
       {
@@ -73,6 +73,16 @@ const ARTICLE_THEMES = [
     label: "Giving and receiving feedback",
     articles: [
       {
+        slug: "how-to-give-feedback-as-a-new-manager",
+        title: "How to Give Feedback as a New Manager",
+        date: "30 Dec 2026",
+        excerpt: "Be specific, listen to their side and agree what happens next",
+        tag: "Giving and receiving feedback",
+        icon: "reply",
+        words: 1353,
+        minutes: 6
+      },
+      {
         slug: "the-power-of-feedback",
         title: "The Power of Feedback",
         date: "12 Aug 2025",
@@ -99,13 +109,23 @@ const ARTICLE_THEMES = [
     label: "Confidence from within",
     articles: [
       {
+        slug: "how-to-motivate-your-team-as-a-new-manager",
+        title: "How to Motivate Your Team as a New Manager",
+        date: "30 Dec 2026",
+        excerpt: "Make the work clear, give people ownership and notice their effort",
+        tag: "Confidence from within",
+        icon: "shield",
+        words: 1337,
+        minutes: 6
+      },
+      {
         slug: "how-to-build-trust-as-a-new-manager",
         title: "How to Build Trust as a New Manager",
         date: "28 Dec 2026",
         excerpt: "Keep your word, be open about what you don't know, and give credit",
         tag: "Confidence from within",
         icon: "shield",
-        words: 2132,
+        words: 2129,
         minutes: 10
       },
       {
@@ -286,6 +306,16 @@ const ARTICLE_THEMES = [
     id: "wherever",
     label: "Leading wherever you stand",
     articles: [
+      {
+        slug: "how-to-stop-avoiding-hard-decisions-as-a-new-manager",
+        title: "How to Stop Avoiding Hard Decisions as a New Manager",
+        date: "30 Dec 2026",
+        excerpt: "Know which decisions are yours, decide with what you know and explain why",
+        tag: "Leading wherever you stand",
+        icon: "compass",
+        words: 1336,
+        minutes: 6
+      },
       {
         slug: "redefining-success-in-leadership",
         title: "Redefining Success in Leadership",

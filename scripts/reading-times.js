@@ -14,6 +14,9 @@ const catalogPath = path.join(root, "assets", "articles-catalog.js");
 const TOPICS = {
   "how-to-have-difficult-conversations-as-a-new-manager": ["Communicating at work", "messages-square"],
   "how-to-set-clear-expectations-as-a-new-manager": ["Communicating at work", "list-checks"],
+  "how-to-motivate-your-team-as-a-new-manager": ["Confidence from within", "shield"],
+  "how-to-give-feedback-as-a-new-manager": ["Giving and receiving feedback", "reply"],
+  "how-to-stop-avoiding-hard-decisions-as-a-new-manager": ["Leading wherever you stand", "compass"],
   "the-foundation-of-workplace-communication": ["Communicating at work", "messages-square"],
   "eliminating-misunderstandings": ["Communicating at work", "message-square"],
   "seeing-beyond-words": ["Communicating at work", "eye"],
